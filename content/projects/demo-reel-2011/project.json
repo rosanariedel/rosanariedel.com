@@ -4,7 +4,12 @@
   "placeholder": false,
   "hidden": false,
   "tags": {
-    "demo-reel": 3
+    "motion": 5,
+    "tv": 5,
+    "bbb": 3,
+    "reality-shows": 3,
+    "animation": 3,
+    "design": 3
   },
   "title_en": "Demo Reel 2011",
   "text": "Uma amostra dos trabalhos de novembro de 2010 a abril de 2011 na Rede Globo: BBB, Caldeirão do Huck (Lata Velha e Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão e Show da Virada.",
@@ -19,13 +24,5 @@
       "thumbnail": "https://i.vimeocdn.com/video/154825906-c7b76baa37eaf20e86412a932524fa805118c3f62a722ef321c7aa70a91ab1e5-d_960?region=us"
     }
   ],
-  "links": [],
-  "old_tags": {
-    "motion": 5,
-    "tv": 5,
-    "bbb": 3,
-    "reality-shows": 3,
-    "animation": 3,
-    "design": 3
-  }
+  "links": []
 }

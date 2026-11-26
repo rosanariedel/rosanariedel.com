@@ -408,7 +408,7 @@
   },
   {
    "slug": "disney-ventiladores",
-   "title": "Disney · Vídeos de produto",
+   "title": "Disney · Vídeos de marketing",
    "year": 2024,
    "placeholder": false,
    "tags": {
@@ -418,13 +418,22 @@
     "product": 4,
     "ai": 3,
     "design": 3,
-    "packaging": 2
+    "packaging": 2,
+    "marketing-videos": 5
    },
-   "title_en": "Disney · Product videos",
+   "title_en": "Disney Marketing Videos",
    "text": "Vídeos de marketing para produtos licenciados ©Disney na Quest Basics NYC: ventiladores de mesa, tripé e de pescoço do Stitch, do Pooh e d'O Estranho Mundo de Jack. Motion, edição e imagens com apoio de IA.",
    "text_en": "Marketing videos for ©Disney licensed products at Quest Basics NYC: Stitch, Pooh and Nightmare Before Christmas desk, tripod and neck fans. Motion, editing and AI-assisted imagery.",
    "images": [],
    "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.jpg",
+     "title": "Stitch · ventilador tripé",
+     "w": 1280,
+     "h": 720
+    },
     {
      "platform": "file",
      "src": "content/projects/disney-ventiladores/videos/stitch-desk-fan.mp4",
@@ -438,14 +447,6 @@
      "src": "content/projects/disney-ventiladores/videos/pooh-desk-fan.mp4",
      "poster": "content/projects/disney-ventiladores/videos/pooh-desk-fan.jpg",
      "title": "Pooh · ventilador de mesa",
-     "w": 1280,
-     "h": 720
-    },
-    {
-     "platform": "file",
-     "src": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.mp4",
-     "poster": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.jpg",
-     "title": "Stitch · ventilador tripé",
      "w": 1280,
      "h": 720
     },
@@ -486,9 +487,8 @@
    "mko_show": false,
    "view": "grid",
    "rows": [
-    2,
     3,
-    2
+    4
    ],
    "hearts": 3,
    "award": "",
@@ -1554,8 +1554,7 @@
     "animation": 4,
     "advertising": 3,
     "design": 4,
-    "tv": 3,
-    "demo-reel": 5
+    "tv": 3
    },
    "title_en": "Demo Reel 2017",
    "text": "DEMOREEL 2017\n\nAnimação vencedora do concurso INSERT/PLENTY\n\r\nTema: \"Brasil♥Argentina\"\n\r\n BRASIL ♥ ARGENTINA ♥ BRASIL from Rosana Riedel on Vimeo.\n\nAncine\n\r\nCampanha de valorização do conteúdo audiovisual brasileiro\n\nO GLOBO\n\r\nRock in Rio 2015\n\nO GLOBO RIR 2015 from Kombat Films on Vimeo.\n\nVinhetas GNT\n\r\nSanta Ajuda / Decora / Socorro, Meu Filho Não Come\n\r\n Vinhetas Decora, Socorro meu filho não come, Santa Ajuda - GNT from Koi Factory on Vimeo.\n\nPUC PR \n\r\nP de Possibilidades\n\r\n P de Possibilidades. P de Pós PUC-PR. from Koi Factory on Vimeo.\n\nVinheta INSERT\n\r\nEvento de design realizado no Rio de Janeiro em Setembro 2012\n\r\n INSERT from INSERT on Vimeo.\n\nA new design conference is coming to Rio.\n\r\nIn September, Rio de Janeiro will host Insert, a design conference which aims to establish its relationship with art, technology, fashion and film.\n\r\nPALESTRANTES // SPEAKERS:\n\r\n• Pablo Alfieri // Plenty (AR)\n\r\n• Claudio Peralta // Conspiração Filmes (BR)\n\r\n• Eike König // Hort (ALE)\n\r\n• André Stolarski // Tecnopop (BR)\n\r\n• Joshua Davis (EUA)\n\r\n• Tátil Design (BRA)\n\r\n• Thomas Manss (UK)\n\r\n• Aaron Duffy // 1stAveMachine (EUA)\n\r\nWWW.INSERTBRASIL.COM\n\r\nCréditos:\n\r\nDesign: Uno de Oliveira e Rosana Riedel\n\r\nEdição/Motion: Uno de Oliveira\n\r\nIluminação: Ivan Dutra\n\r\nMontagem: Rosana Riedel e Letícia Bruni\n\r\nFilmado com Canon T3i\n\nMAKING OF\n\r\n MKO from INSERT on Vimeo.\n\nMaterial gráfico produzido com a arte para o INSERT\n\n0",
@@ -1880,7 +1879,11 @@
    "year": 2014,
    "placeholder": false,
    "tags": {
-    "demo-reel": 3
+    "motion": 5,
+    "animation": 4,
+    "tv": 3,
+    "illustration": 2,
+    "design": 4
    },
    "title_en": "Demo Reel 2014",
    "text": "Trabalhos de 2012 ao fim de 2014: Malhação 2012/13 (passagens, compositing, backprojection), Prêmio CGP, vinhetas GNT e PUC-PR pela Koi Factory, stop-motion para a Prefeitura de Salvador pela Kombat Films e a vinheta do INSERT.",
@@ -2081,7 +2084,12 @@
    "year": 2011,
    "placeholder": false,
    "tags": {
-    "demo-reel": 3
+    "motion": 5,
+    "tv": 5,
+    "bbb": 3,
+    "reality-shows": 3,
+    "animation": 3,
+    "design": 3
    },
    "title_en": "Demo Reel 2011",
    "text": "Uma amostra dos trabalhos de novembro de 2010 a abril de 2011 na Rede Globo: BBB, Caldeirão do Huck (Lata Velha e Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão e Show da Virada.",

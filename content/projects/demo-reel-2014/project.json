@@ -4,7 +4,11 @@
   "placeholder": false,
   "hidden": false,
   "tags": {
-    "demo-reel": 3
+    "motion": 5,
+    "animation": 4,
+    "tv": 3,
+    "illustration": 2,
+    "design": 4
   },
   "title_en": "Demo Reel 2014",
   "text": "Trabalhos de 2012 ao fim de 2014: Malhação 2012/13 (passagens, compositing, backprojection), Prêmio CGP, vinhetas GNT e PUC-PR pela Koi Factory, stop-motion para a Prefeitura de Salvador pela Kombat Films e a vinheta do INSERT.",
@@ -19,12 +23,5 @@
       "thumbnail": "https://i.vimeocdn.com/video/506064218-9929a8e77b2b8150b0cfe990d55e9f38d933af321c252f75c0a50f64e6d56211-d_1280?region=us"
     }
   ],
-  "links": [],
-  "old_tags": {
-    "motion": 5,
-    "animation": 4,
-    "tv": 3,
-    "illustration": 2,
-    "design": 4
-  }
+  "links": []
 }

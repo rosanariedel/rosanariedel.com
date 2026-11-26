@@ -1030,26 +1030,16 @@
       }
     },
     {
-      "id": "demo-reel",
-      "label": "demo reel",
-      "label_pt": "demo reel",
+      "id": "marketing-videos",
+      "label": "marketing videos",
+      "label_pt": "vídeos de marketing",
       "parents": [
-        "design",
-        "tv"
+        "disney"
       ],
       "related": [
-        "motion"
-      ],
-      "pos": {
-        "h": [
-          0.204,
-          0.24
-        ],
-        "v": [
-          0.197,
-          0.4
-        ]
-      }
+        "product",
+        "packaging"
+      ]
     }
   ]
 }
