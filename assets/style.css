@@ -46,7 +46,7 @@ body {
 .hint.gone { opacity: 0; }
 
 /* ---------- palco ---------- */
-#stage { position: fixed; inset: 0; touch-action: manipulation; }
+#stage { position: fixed; inset: 0; touch-action: none; } /* o dedo mexe a nuvem (elástico) em vez de rolar/dar zoom na página */
 #field { position: absolute; inset: 0; width: 100%; height: 100%; }
 #cloud { position: absolute; inset: 0; }
 
@@ -184,8 +184,6 @@ body.intro .word.area, body.intro .word.sub { color: var(--dim); text-shadow: no
   .win-body { max-height: 30vh; }
   .win.wide { width: 92vw; }
   .viewer.grid { max-height: 52vh; }
-  .tile { flex-basis: calc(50% - 3px); }
-  .tile.feat { flex-basis: 100%; }
   .hint { bottom: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -301,9 +299,12 @@ body.viewing .hint { opacity: 0; }
   .cf-card { width: 66vw; }
   .cf.wide .cf-card { width: 80vw; }
   .vw-info { max-height: 38vh; margin-bottom: 14px; }
-  .vrow { flex-wrap: wrap; }
-  .tile { flex: 1 1 calc(50% - 6px); max-width: none; }
   .tile .vid-title { opacity: 1; }
+  /* grade no celular: 2 por fileira, na largura da tela, e a área rola para baixo */
+  .vw-stage.phone-grid { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
+  .vw-stage.phone-grid .vgrid { width: calc(100% - 20px); max-height: none; margin: 0 auto; padding-bottom: 8px; }
+  #viewer.is-grid .vw-stage.phone-grid { padding: 14px 0 6px; }
+  #viewer.is-grid .vw-info { max-height: 24vh; }
 }
 @media (prefers-reduced-motion: reduce) { #viewer { transition: none; } .solo-box { animation: none; } }
 
@@ -342,3 +343,6 @@ body.viewing .hint { opacity: 0; }
 
 /* os cards da esquerda surgem suavemente quando o carrossel começa a girar */
 .cf.open-left .cf-card { transition: opacity .6s ease; }
+
+/* celular: o "sobre" usa a tela toda (antes ficava numa caixinha com metade da tela vazia embaixo) */
+@media (max-width: 640px) { .vw-stage.about + .vw-info { flex: 1 1 auto; max-height: none; margin-bottom: 18px; } }

@@ -394,6 +394,34 @@
     if (e.pointerType !== "mouse") pointerIn = true;
   }, true);
 
+  // no celular: arrastar o dedo pela nuvem gira a rede como um elástico firme; ao soltar, ela volta balançando
+  let fdrag = null, dragDist = 0;
+  const spring = { x: 0, y: 0, vx: 0, vy: 0 };
+  stage.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" || EDIT || !viewer.hidden) return;
+    fdrag = { x: e.clientX, y: e.clientY, dx: 0, dy: 0 };
+    dragDist = 0;
+  });
+  addEventListener("pointermove", (e) => {
+    if (!fdrag) return;
+    fdrag.dx = e.clientX - fdrag.x;
+    fdrag.dy = e.clientY - fdrag.y;
+    dragDist = Math.max(dragDist, Math.hypot(fdrag.dx, fdrag.dy));
+  });
+  const endFdrag = () => { fdrag = null; };
+  addEventListener("pointerup", endFdrag);
+  addEventListener("pointercancel", endFdrag);
+  // quanto mais longe o dedo vai, mais duro fica (nunca passa de ~0.8)
+  const rubber = (v) => Math.sign(v) * (1 - Math.exp(-Math.abs(v) * 2.4)) * 0.8;
+  function elastic() {
+    const gx = fdrag ? rubber(fdrag.dx / W) : 0;
+    const gy = fdrag ? rubber(fdrag.dy / H) : 0;
+    spring.vx = (spring.vx + (gx - spring.x) * 0.09) * 0.8;
+    spring.vy = (spring.vy + (gy - spring.y) * 0.09) * 0.8;
+    spring.x += spring.vx;
+    spring.y += spring.vy;
+  }
+
   cloud.addEventListener("pointerover", (e) => {
     const el = e.target.closest(".word");
     if (!el || e.pointerType !== "mouse") return;
@@ -413,13 +441,14 @@
   cloud.addEventListener("click", (e) => {
     const el = e.target.closest(".word");
     if (!el || EDIT) return;
+    if (lastType !== "mouse" && dragDist > 12) return; // foi um arrasto na nuvem, não um toque na palavra
     const n = byId[el.dataset.id];
     if (lastType === "touch" && focus !== n) return setFocus(n);
     openTag(n);
   });
   stage.addEventListener("click", (e) => {
     if (e.target.closest(".word")) return;
-    if (lastType === "touch") setFocus(null);
+    if (lastType === "touch" && dragDist <= 12) setFocus(null);
   });
   addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
@@ -477,8 +506,10 @@
     const ty = pointerIn ? (my / H - 0.5) : 0;
     camX += (tx - camX) * 0.03;
     camY += (ty - camY) * 0.03;
-    yaw = motion * (Math.sin(t * 0.00009) * 0.07 + camX * 0.32);
-    pitch = motion * (Math.cos(t * 0.00007) * 0.05 + camY * 0.22);
+    elastic();
+    // o elástico responde ao dedo mesmo com "reduzir movimento" ligado: é a pessoa que está mexendo
+    yaw = motion * (Math.sin(t * 0.00009) * 0.07 + camX * 0.32) + spring.x * 0.75;
+    pitch = motion * (Math.cos(t * 0.00007) * 0.05 + camY * 0.22) - spring.y * 0.6;
 
     /* ---- palavras ---- */
     for (const n of nodes) {
@@ -806,7 +837,9 @@
     const step = (k) => { target = Math.round(target) + k; kick(); };
     el.addEventListener("pointerdown", (e) => {
       if (e.button !== 0 || e.target.closest("button, a, iframe, video[controls]")) return;
-      drag = { x: e.clientX, p: target, t: performance.now(), moved: false, v: 0, lx: e.clientX, card: e.target.closest(".cf-card") };
+      // no dedo, um card por ~70% da largura dele (antes: um card a cada 100px, e o "peteleco" pulava vários)
+      const pc = cw() * (e.pointerType === "mouse" ? 0.42 : 0.7);
+      drag = { x: e.clientX, p: target, t: performance.now(), moved: false, v: 0, lx: e.clientX, pc, card: e.target.closest(".cf-card") };
       try { el.setPointerCapture(e.pointerId); } catch (_) { /* toque já terminou */ }
       kick();
     });
@@ -815,9 +848,10 @@
       const dx = e.clientX - drag.x;
       if (Math.abs(dx) > 6) drag.moved = true;
       const now = performance.now();
-      drag.v = (e.clientX - drag.lx) / Math.max(1, now - drag.t);
+      const inst = (e.clientX - drag.lx) / Math.max(1, now - drag.t);
+      drag.v = drag.v * 0.6 + inst * 0.4; // velocidade suavizada (um único movimento brusco não decide sozinho)
       drag.lx = e.clientX; drag.t = now;
-      if (n > 1) target = drag.p - dx / (cw() * 0.42);
+      if (n > 1) target = drag.p - dx / drag.pc;
       pos = target;
     });
     const end = (e) => {
@@ -832,7 +866,15 @@
           if (i === cur && Math.abs(wrap(i - pos)) < 0.5) onActivate && onActivate(i, card);
           else go(i);
         }
-      } else target = Math.round(target - was.v * 4);
+      } else {
+        // soltou: continua um pouquinho na direção do gesto (no máximo 2 cards a mais) e assenta no card mais próximo
+        const v = performance.now() - was.t > 90 ? 0 : was.v; // parou o dedo antes de soltar = sem embalo
+        const fling = Math.max(-2, Math.min(2, (-v * 160) / was.pc));
+        let r = Math.round(target + fling);
+        const moved = target - was.p;
+        if (r === Math.round(was.p) && Math.abs(moved) > 0.15) r = Math.round(was.p) + Math.sign(moved); // um empurrãozinho já passa um
+        target = r;
+      }
       kick();
     };
     el.addEventListener("pointerup", end);
@@ -1050,9 +1092,20 @@
   }
   // proporção de cada vídeo (largura/altura): vídeo em pé fica em pé na grade
   const ratioOf = (v) => (v.w && v.h ? v.w / v.h : 16 / 9);
+  // no celular a grade do computador fica minúscula: 2 por fileira (o 1º sozinho e maior se sobrar um), e a tela rola
+  const phoneGrid = () => innerWidth <= 640;
+  function rowsForPhone(vids) {
+    const n = vids.length, out = [];
+    let left = n;
+    if (n % 2 && ratioOf(vids[0]) >= 1) { out.push(1); left--; }
+    while (left > 0) { const k = Math.min(2, left); out.push(k); left -= k; }
+    return out;
+  }
   function buildGrid(box, p) {
     const vids = mainVideos(p);
-    const rows = rowsFor(p);
+    const phone = phoneGrid();
+    const rows = phone ? rowsForPhone(vids) : rowsFor(p);
+    box.classList.toggle("phone-grid", phone);
     const rowRatios = [];
     let k = 0;
     const tiles = [];
@@ -1088,9 +1141,19 @@
     }
     const k2 = (t) => +t.dataset.i;
     box.appendChild(g);
+    // no celular só tocam os vídeos que estão na tela (economiza bateria e internet)
+    if (phone && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => es.forEach((en) => {
+        const v = en.target.querySelector("video");
+        if (v) en.isIntersecting ? v.play().catch(() => {}) : v.pause();
+      }), { root: box, threshold: 0.15 });
+      tiles.forEach((t) => io.observe(t));
+    }
     // a grade cabe inteira na tela: a largura sai da altura disponível
     // cada fileira tem altura = (largura - espaços) / soma das proporções; acha a largura em que tudo cabe na altura
     const fit = () => {
+      if (phoneGrid() !== phone) return openProject(p, vState.node, vState.fromIndex); // girou o celular: monta de novo
+      if (phone) { g.style.width = ""; return; } // largura da tela; a altura rola
       const W = Math.min(box.clientWidth * 0.96, 1180), Hh = box.clientHeight - 8, gap = 6;
       const sumInv = rowRatios.reduce((s, a) => s + 1 / a, 0);
       const gapTerm = rows.reduce((s, c, i) => s + (gap * (c - 1)) / rowRatios[i], 0);
