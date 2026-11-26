@@ -1,0 +1,38 @@
+{
+  "title": "The Voice Brasil & The Voice Kids",
+  "year": 2018,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "stages": 5,
+    "panels": 4,
+    "motion": 5,
+    "tv": 5,
+    "music": 3
+  },
+  "title_en": "The Voice Brasil & The Voice Kids",
+  "text": "Motion design para os números musicais do The Voice Brasil: composição para vários painéis de LED no palco. Trabalhei em 5 temporadas, entre a versão regular e a Kids. Na final do The Voice de 2014 e no The Voice Kids, também branding + motion.",
+  "text_en": "Motion design for The Voice Brasil's musical acts: compositions across multiple LED panels on stage. I worked on 5 seasons, regular and Kids. For the 2014 finale and The Voice Kids, also branding + motion.",
+  "images": [
+    "images/logo-the-voice-kids.jpg",
+    "images/slide-011.gif",
+    "images/slide-012.gif",
+    "images/slide-014.jpg",
+    "images/slide-015.gif",
+    "images/slide-016.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "I7zJc0TtlI0",
+      "url": "https://www.youtube.com/watch?v=I7zJc0TtlI0",
+      "title": "Claudia Leitte, Pepeu Gomes, Lui Medeiros - Smooth | The Voice Brasil 3",
+      "thumbnail": "https://i.ytimg.com/vi/I7zJc0TtlI0/hqdefault.jpg"
+    }
+  ],
+  "links": [],
+  "hearts": 4,
+  "award": "Indicado ao Emmy Internacional (The Voice Kids)",
+  "award_en": "International Emmy nominee (The Voice Kids)",
+  "cover": "images/capa-the-voice-kids.jpg"
+}

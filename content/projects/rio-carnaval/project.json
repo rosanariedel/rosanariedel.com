@@ -1,0 +1,64 @@
+{
+  "title": "Rio Carnaval · Branding",
+  "year": 2022,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "motion": 5,
+    "art-direction": 3,
+    "design": 5,
+    "mko": 2,
+    "visual-identity": 4
+  },
+  "title_en": "Rio Carnaval · Branding",
+  "text": "Especialista de motion no branding do Rio Carnaval, premiado com um Leão de Ouro em Cannes 2022. Criei o primeiro vídeo de apresentação do conceito para os executivos, ajudando a construir a narrativa que liga a ideia original ao produto final de branding.\nhttps://tatil.com.br/pt-br/cases/rio-carnaval-2022\nhttps://www.andreburnier.com/project/riocarnaval\n",
+  "text_en": "Motion specialist on the Rio Carnaval branding, awarded a Gold Lion at Cannes 2022. I created the first video presenting the concept to the executives, helping build the story that connects the original idea to the final branding.\nhttps://tatil.com.br/pt-br/cases/rio-carnaval-2022\nhttps://www.andreburnier.com/project/riocarnaval",
+  "images": [
+    "images/slide-061.png",
+    "images/slide-062.png",
+    "images/slide-063.png",
+    "images/slide-064.png",
+    "images/slide-065.png",
+    "images/slide-066.png",
+    "images/slide-067.png"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "aO_YlT0-wrE",
+      "url": "https://youtu.be/aO_YlT0-wrE",
+      "title": "Rio Carnaval · vídeo oficial"
+    },
+    {
+      "platform": "file",
+      "src": "videos/apresentacao.mp4",
+      "poster": "videos/apresentacao.jpg",
+      "title": "Apresentação do conceito",
+      "start": 15
+    },
+    {
+      "platform": "file",
+      "src": "videos/mko-meme.mp4",
+      "poster": "videos/mko-meme.jpg",
+      "title": "Making of",
+      "mko": true
+    }
+  ],
+  "links": [
+    {
+      "text": "Behance",
+      "url": "https://www.behance.net/gallery/142681547/Rio-Carnaval"
+    },
+    {
+      "text": "Tátil",
+      "url": "https://tatil.com.br/pt-br/cases/rio-carnaval-2022"
+    },
+    {
+      "text": "Andre Burnier",
+      "url": "https://www.andreburnier.com/project/riocarnaval"
+    }
+  ],
+  "hearts": 5,
+  "award": "Leão de Ouro · Cannes Lions 2022",
+  "award_en": "Gold Lion · Cannes Lions 2022"
+}

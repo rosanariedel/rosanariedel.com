@@ -1,0 +1,64 @@
+{
+  "title": "Demo Reel 2017",
+  "title_en": "Demo Reel 2017",
+  "year": 2017,
+  "placeholder": false,
+  "tags": {
+    "motion": 5,
+    "animation": 4,
+    "advertising": 3,
+    "design": 4,
+    "tv": 3,
+    "demo-reel": 5
+  },
+  "text": "DEMOREEL 2017\n\nAnimação vencedora do concurso INSERT/PLENTY\n\r\nTema: \"Brasil♥Argentina\"\n\r\n BRASIL ♥ ARGENTINA ♥ BRASIL from Rosana Riedel on Vimeo.\n\nAncine\n\r\nCampanha de valorização do conteúdo audiovisual brasileiro\n\nO GLOBO\n\r\nRock in Rio 2015\n\nO GLOBO RIR 2015 from Kombat Films on Vimeo.\n\nVinhetas GNT\n\r\nSanta Ajuda / Decora / Socorro, Meu Filho Não Come\n\r\n Vinhetas Decora, Socorro meu filho não come, Santa Ajuda - GNT from Koi Factory on Vimeo.\n\nPUC PR \n\r\nP de Possibilidades\n\r\n P de Possibilidades. P de Pós PUC-PR. from Koi Factory on Vimeo.\n\nVinheta INSERT\n\r\nEvento de design realizado no Rio de Janeiro em Setembro 2012\n\r\n INSERT from INSERT on Vimeo.\n\nA new design conference is coming to Rio.\n\r\nIn September, Rio de Janeiro will host Insert, a design conference which aims to establish its relationship with art, technology, fashion and film.\n\r\nPALESTRANTES // SPEAKERS:\n\r\n• Pablo Alfieri // Plenty (AR)\n\r\n• Claudio Peralta // Conspiração Filmes (BR)\n\r\n• Eike König // Hort (ALE)\n\r\n• André Stolarski // Tecnopop (BR)\n\r\n• Joshua Davis (EUA)\n\r\n• Tátil Design (BRA)\n\r\n• Thomas Manss (UK)\n\r\n• Aaron Duffy // 1stAveMachine (EUA)\n\r\nWWW.INSERTBRASIL.COM\n\r\nCréditos:\n\r\nDesign: Uno de Oliveira e Rosana Riedel\n\r\nEdição/Motion: Uno de Oliveira\n\r\nIluminação: Ivan Dutra\n\r\nMontagem: Rosana Riedel e Letícia Bruni\n\r\nFilmado com Canon T3i\n\nMAKING OF\n\r\n MKO from INSERT on Vimeo.\n\nMaterial gráfico produzido com a arte para o INSERT\n\n0",
+  "text_en": "",
+  "images": [
+    "images/563872_368458369894759_2009682720_n.jpg",
+    "images/chamada_2o_lote.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "64ircs9SARY",
+      "url": "https://www.youtube.com/watch?v=64ircs9SARY",
+      "title": "DEMO REEL 2017",
+      "thumbnail": "https://i.ytimg.com/vi/64ircs9SARY/hqdefault.jpg"
+    },
+    {
+      "platform": "vimeo",
+      "id": "71086690",
+      "url": "https://vimeo.com/71086690",
+      "title": "BRASIL ♥ ARGENTINA ♥ BRASIL",
+      "thumbnail": "https://i.vimeocdn.com/video/444602152-e1b37574e2713c5896436c21a3a5aca7217ecdb448bbe61ac37f0f9a3e3fae5e-d_640?region=us"
+    },
+    {
+      "platform": "vimeo",
+      "id": "84778376",
+      "url": "https://vimeo.com/84778376",
+      "title": "P de Possibilidades. P de Pós PUC-PR.",
+      "thumbnail": "https://i.vimeocdn.com/video/461823421-cdcf626ed92b351b70aa49d42d8e347570e249f804fccecd7ccd2ca3436a6759-d_295x166?region=us"
+    }
+  ],
+  "links": [
+    {
+      "text": "Kombat Films",
+      "url": "https://vimeo.com/kombatfilms"
+    },
+    {
+      "text": "Koi Factory",
+      "url": "https://vimeo.com/koifactory"
+    },
+    {
+      "text": "INSERT",
+      "url": "http://vimeo.com/insertbrasil"
+    }
+  ],
+  "old_tags": [
+    "Motion Graphics",
+    "Illustration",
+    "Animation"
+  ],
+  "source": "https://rosanariedel.com/Motion-Design",
+  "hearts": 3
+}

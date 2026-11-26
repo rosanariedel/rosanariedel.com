@@ -1,0 +1,41 @@
+{
+  "title": "BBB20 · Não Toque: exposição de arte",
+  "year": 2020,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "bbb": 4,
+    "illustration": 4,
+    "visual-arts": 5,
+    "tv": 4,
+    "mko": 3,
+    "motion": 3,
+    "art-direction": 2,
+    "design": 2
+  },
+  "title_en": "BBB20 · Don't Touch: art exhibition",
+  "text": "Nosso trabalho mais icônico, na temporada mais famosa do programa mais famoso do Brasil: os participantes do BBB retratados como obras de arte famosas. Numa época sem I.A. para ajudar, só talento puro. Foi ao ar na época do recorde de 1,5 bilhão de votos e gerou incontáveis menções nas redes.\n\nNas imagens: o processo do Picasso (Larica, 2020 × Guernica, 1937), making of e tweets.",
+  "text_en": "Our most iconic work, in the most famous season of the most famous TV show in Brazil: the BBB housemates portrayed as famous works of art. No A.I. to help back then, just pure talent. It aired around the 1.5-billion-vote world record and got countless social media mentions.\n\nIn the images: the Picasso process (Larica, 2020 × Guernica, 1937), making of and tweets.",
+  "images": [
+    "images/slide-036.png",
+    "images/slide-037.gif",
+    "images/slide-038.png",
+    "images/slide-039.png",
+    "images/slide-040.jpg",
+    "images/slide-041.jpg",
+    "images/slide-042.jpg",
+    "images/slide-044.jpg",
+    "images/slide-043.jpg",
+    "images/slide-045.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/nao-toque.mp4",
+      "poster": "videos/nao-toque.jpg",
+      "title": "Não Toque · exposição de arte"
+    }
+  ],
+  "links": [],
+  "hearts": 4
+}

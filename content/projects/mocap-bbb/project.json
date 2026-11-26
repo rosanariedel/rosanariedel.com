@@ -1,0 +1,36 @@
+{
+  "title": "BBB · Motion capture",
+  "title_en": "BBB · Motion capture",
+  "year": 2018,
+  "placeholder": false,
+  "tags": {
+    "mocap": 5,
+    "tv": 4,
+    "performing-arts": 3,
+    "visual-arts": 3,
+    "bbb": 3,
+    "animation": 3
+  },
+  "text": "Animações com captura de movimento para o Big Brother Brasil.",
+  "text_en": "Motion-capture animation for Big Brother Brasil.",
+  "images": [
+    "images/slide-091.jpg",
+    "images/slide-090.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/mocap-1.mp4",
+      "poster": "videos/mocap-1.jpg",
+      "title": "Motion capture 1"
+    },
+    {
+      "platform": "file",
+      "src": "videos/mocap-2.mp4",
+      "poster": "videos/mocap-2.jpg",
+      "title": "Motion capture 2"
+    }
+  ],
+  "links": [],
+  "hearts": 3
+}

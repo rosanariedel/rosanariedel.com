@@ -1,0 +1,27 @@
+{
+  "title": "Orange · Easter Jam 2025",
+  "title_en": "Orange · Easter Jam 2025",
+  "year": 2025,
+  "placeholder": false,
+  "tags": {
+    "animation": 4,
+    "motion": 4,
+    "art-direction": 3,
+    "design": 3
+  },
+  "text": "Gerente de projeto. Um diorama giratório feito à mão, filmado num estúdio em Atlanta, que depois recriamos inteiro em 3D, com um artista 3D e animador brasileiro incrível.",
+  "text_en": "Project manager. A real, handmade rotating diorama shot in a studio in Atlanta, which we then recreated entirely in 3D, together with an amazing Brazilian 3D artist and animator.",
+  "images": [
+    "images/slide-069.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/trailer.mp4",
+      "poster": "videos/trailer.jpg",
+      "title": "Easter Jam 2025 · trailer"
+    }
+  ],
+  "links": [],
+  "hearts": 2
+}

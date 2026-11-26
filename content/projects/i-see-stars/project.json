@@ -1,0 +1,38 @@
+{
+  "title": "Orange Conference · I See Stars",
+  "year": 2024,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "stages": 5,
+    "animation": 5,
+    "motion": 4,
+    "music": 3,
+    "panels": 4,
+    "design": 3
+  },
+  "title_en": "Orange Conference · I See Stars",
+  "text": "Uma animação de 12 minutos, sincronizada com a música, para um show ao vivo de coral infantil na Orange Conference 2024, feita do zero em 10 dias. Montei e liderei um time de 8 pessoas, além de construir eu mesma a cena final, ridiculamente complexa.",
+  "text_en": "A 12-minute, music-synced animation for a live children's choir concert at Orange Conference 2024, made from scratch in 10 days. I built and led a team of 8 people, and built the ridiculously complex final scene myself.",
+  "images": [
+    "images/cena-final.gif",
+    "images/slide-068.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/final.mp4",
+      "poster": "videos/final.jpg",
+      "title": "I See Stars · render final"
+    },
+    {
+      "platform": "file",
+      "src": "videos/palco.mp4",
+      "poster": "videos/palco.jpg",
+      "title": "Composição no palco"
+    }
+  ],
+  "links": [],
+  "hearts": 4,
+  "cover": "images/capa.jpg"
+}

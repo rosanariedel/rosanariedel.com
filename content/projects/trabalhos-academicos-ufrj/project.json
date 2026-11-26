@@ -1,0 +1,40 @@
+{
+  "title": "Trabalhos acadêmicos · UFRJ",
+  "title_en": "Academic projects · UFRJ",
+  "year": null,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "design": 4,
+    "misc": 3
+  },
+  "text": "Embalagem para lâmpada feita só com vincos e cortes, sem cola; calendário comemorativo dos 100 anos de Oscar Niemeyer; projeto sobre a impressão Hi Fi Color; catálogo de papéis Color Plus®; e um livro de fotografias analógicas, reveladas e ampliadas à mão no laboratório da UFRJ.",
+  "text_en": "A light bulb package made only with folds and cuts, no glue; a calendar celebrating Oscar Niemeyer's 100th birthday; a study of Hi Fi Color printing; a Color Plus® paper catalog; and a book of analog photographs, developed and printed by hand in UFRJ's darkroom.",
+  "images": [
+    "images/vista01.jpg",
+    "images/vista02.jpg",
+    "images/vista03.jpg",
+    "images/vista04.jpg",
+    "images/niemeyer01_red.jpg",
+    "images/niemeyer06_red.jpg",
+    "images/niemeyer02_red.jpg",
+    "images/niemeyer04_red.jpg",
+    "images/niemeyer07_red.jpg",
+    "images/niemeyer08_red.jpg",
+    "images/niemeyer10_red.jpg",
+    "images/niemeyer11_red.jpg",
+    "images/hi_fi_01.jpg",
+    "images/hi_fi_02.jpg",
+    "images/hi_fi_03.jpg",
+    "images/hi_fi_04.jpg",
+    "images/catalogo_borb_pkn01.jpg",
+    "images/catalogo_borb_pkn02.jpg",
+    "images/catalogo_borb_pkn03.jpg",
+    "images/boook_foto1.jpg",
+    "images/boook_foto3.jpg",
+    "images/boook_foto2aaaa.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "source": "old Cargo site: Trabalhos-Academicos-UFRJ"
+}

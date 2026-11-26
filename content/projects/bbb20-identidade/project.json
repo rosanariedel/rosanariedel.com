@@ -1,0 +1,43 @@
+{
+  "title": "BBB · Identidade visual (BBB19–21)",
+  "year": 2020,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "bbb": 5,
+    "design": 5,
+    "tv": 5,
+    "motion": 4,
+    "art-direction": 4,
+    "panels": 3,
+    "visual-identity": 5
+  },
+  "title_en": "BBB · Visual identity (BBB19–21)",
+  "text": "Criei o redesign completo da identidade visual do Big Brother Brasil, estreado no BBB20 com enorme sucesso, e fui responsável pelo guia e pelos assets do BBB21. Foi a temporada do recorde no Guinness: mais de 1,5 bilhão de votos.\n\nAntes disso, no BBB19, a transição do visual \"hubs de tecnologia\" para uma identidade Pop Bold, e a identidade do casting. Também: conceitos de produtos da marca.",
+  "text_en": "I created the full redesign of Big Brother Brasil's visual identity, premiered on BBB20 to huge success, and was responsible for the guidelines and assets for BBB21. That season set a Guinness World Record: 1.5+ billion votes.\n\nBefore that, on BBB19, the shift from the \"technology hubs\" look to a Pop Bold identity, plus the casting identity. Also: product design concepts for the brand.",
+  "images": [
+    "images/slide-035.gif",
+    "images/slide-046.gif",
+    "images/slide-107.gif",
+    "images/slide-102.jpg",
+    "images/slide-094.jpg",
+    "images/slide-097.jpg",
+    "images/slide-098.jpg",
+    "images/slide-017.png",
+    "images/slide-019.jpg",
+    "images/slide-018.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/id-visual.mp4",
+      "poster": "videos/id-visual.jpg",
+      "title": "BBB20 · identidade visual"
+    }
+  ],
+  "links": [],
+  "cover": "images/capa-bbb20.jpg",
+  "hearts": 5,
+  "award": "Recorde mundial no Guinness",
+  "award_en": "Guinness World Record"
+}

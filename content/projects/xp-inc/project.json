@@ -1,0 +1,32 @@
+{
+  "title": "XP Inc.",
+  "title_en": "XP Inc.",
+  "year": 2021,
+  "placeholder": false,
+  "tags": {
+    "advertising": 5,
+    "motion": 4,
+    "mko": 3,
+    "design": 3
+  },
+  "text": "Motion e VFX para campanha da XP Inc., com o making of da filmagem em chroma.",
+  "text_en": "Motion and VFX for an XP Inc. campaign, plus the making of the chroma-key shoot.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/xp-inc.mp4",
+      "poster": "videos/xp-inc.jpg",
+      "title": "XP Inc."
+    },
+    {
+      "platform": "file",
+      "src": "videos/xp-mko.mp4",
+      "poster": "videos/xp-mko.jpg",
+      "title": "Making of · chroma",
+      "mko": true
+    }
+  ],
+  "links": [],
+  "hearts": 2
+}

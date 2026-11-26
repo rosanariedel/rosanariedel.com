@@ -1,0 +1,71 @@
+{
+  "title": "Disney · Vídeos de produto",
+  "title_en": "Disney · Product videos",
+  "year": 2024,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "motion": 5,
+    "disney": 5,
+    "advertising": 4,
+    "product": 4,
+    "ai": 3,
+    "design": 3,
+    "packaging": 2
+  },
+  "text": "Vídeos de marketing para produtos licenciados ©Disney na Quest Basics NYC: ventiladores de mesa, tripé e de pescoço do Stitch, do Pooh e d'O Estranho Mundo de Jack. Motion, edição e imagens com apoio de IA.",
+  "text_en": "Marketing videos for ©Disney licensed products at Quest Basics NYC: Stitch, Pooh and Nightmare Before Christmas desk, tripod and neck fans. Motion, editing and AI-assisted imagery.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/stitch-desk-fan.mp4",
+      "poster": "videos/stitch-desk-fan.jpg",
+      "title": "Stitch · ventilador de mesa"
+    },
+    {
+      "platform": "file",
+      "src": "videos/pooh-desk-fan.mp4",
+      "poster": "videos/pooh-desk-fan.jpg",
+      "title": "Pooh · ventilador de mesa"
+    },
+    {
+      "platform": "file",
+      "src": "videos/stitch-tripod-fan.mp4",
+      "poster": "videos/stitch-tripod-fan.jpg",
+      "title": "Stitch · ventilador tripé"
+    },
+    {
+      "platform": "file",
+      "src": "videos/neck-fan-stitch.mp4",
+      "poster": "videos/neck-fan-stitch.jpg",
+      "title": "Neck fan · Stitch"
+    },
+    {
+      "platform": "file",
+      "src": "videos/neck-fan-pooh.mp4",
+      "poster": "videos/neck-fan-pooh.jpg",
+      "title": "Neck fan · Pooh"
+    },
+    {
+      "platform": "file",
+      "src": "videos/neck-fan-nbc.mp4",
+      "poster": "videos/neck-fan-nbc.jpg",
+      "title": "Neck fan · O Estranho Mundo de Jack"
+    },
+    {
+      "platform": "file",
+      "src": "videos/neck-fan-how-to.mp4",
+      "poster": "videos/neck-fan-how-to.jpg",
+      "title": "Neck fan · como usar"
+    }
+  ],
+  "links": [],
+  "hearts": 3,
+  "view": "grid",
+  "rows": [
+    2,
+    3,
+    2
+  ]
+}

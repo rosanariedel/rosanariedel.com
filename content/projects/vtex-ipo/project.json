@@ -1,0 +1,27 @@
+{
+  "title": "VTEX · Teaser do IPO",
+  "year": 2021,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "feature-films": 3,
+    "art-direction": 4,
+    "motion": 5,
+    "design": 3,
+    "advertising": 3
+  },
+  "title_en": "VTEX · IPO teaser",
+  "text": "Direção de arte e motion para o teaser da VTEX na época do IPO. Os gráficos animados do filme contém dados sensíveis que não podem ser mostrados aqui.",
+  "text_en": "Art direction and motion for VTEX's IPO teaser. All graphs have sensitive data that can't be displayed here.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/taurus-teaser.mp4",
+      "poster": "videos/taurus-teaser.jpg",
+      "title": "VTEX · Taurus teaser"
+    }
+  ],
+  "links": [],
+  "hearts": 3
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosana Riedel</title>
+  <meta name="description" content="Rosana Riedel — designer, motion designer and visual artist from Rio de Janeiro: design, TV, Disney, visual arts, music and performing arts.">
+  <meta property="og:title" content="Rosana Riedel">
+  <meta property="og:description" content="Designer, motion designer and visual artist from Rio de Janeiro. A living cloud of everything I do.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosanariedel.com/">
+  <meta name="theme-color" content="#1b1c1f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="intro">
+  <header class="brand">
+    <button class="brand-name" id="about-btn">rosana riedel</button>
+  </header>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button data-l="pt" lang="pt-BR">PT</button><button data-l="en" lang="en">EN</button>
+  </div>
+
+  <main id="stage" aria-label="Nuvem de assuntos">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <nav id="cloud"></nav>
+  </main>
+
+  <p class="hint" id="hint">hover around · click a word</p>
+
+  <div id="windows" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

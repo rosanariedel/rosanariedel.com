@@ -1,0 +1,28 @@
+{
+  "title": "Malhação Sonhos · Efeitos Visuais",
+  "year": 2014,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "tv": 5,
+    "motion": 4,
+    "animation": 2,
+    "design": 2
+  },
+  "title_en": "Malhação Sonhos · Visual effects",
+  "text": "Efeitos visuais e motion design para a novela Malhação Sonhos (2014), na TV Globo. A temporada foi indicada ao Emmy Internacional. O casal \"Perina\" (Pedro & Karina) foi um grande sucesso nas redes. Pra mim, uma grande responsabilidade representar de forma lúdica a primeira vez deles. Todos os desenhos foram feitos e animados à mão.",
+  "text_en": "Visual effects and motion design for the TV series Malhação Sonhos (2014), at TV Globo. The season was nominated for an International Emmy. The couple\"Perina\"(Pedro & Karina) was a big social media hit. MY rola was to help portrait their first time in a poetic playful way. Every drawing and animation was made by hand.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/malhacao.mp4",
+      "poster": "videos/malhacao.jpg",
+      "title": "Malhação Sonhos"
+    }
+  ],
+  "links": [],
+  "hearts": 3,
+  "award": "Indicado ao Emmy Internacional",
+  "award_en": "International Emmy nominee"
+}

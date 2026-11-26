@@ -1,0 +1,32 @@
+{
+  "title": "L'Oréal · La Roche-Posay",
+  "title_en": "L'Oréal · La Roche-Posay",
+  "year": 2021,
+  "placeholder": false,
+  "tags": {
+    "motion": 5,
+    "advertising": 3,
+    "design": 3,
+    "performing-arts": 2,
+    "voice-acting": 4
+  },
+  "text": "Motion design e locução para La Roche-Posay (L'Oréal).",
+  "text_en": "Motion design and voice-over for La Roche-Posay (L'Oréal).",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/effaclar.mp4",
+      "poster": "videos/effaclar.jpg",
+      "title": "Effaclar · refil"
+    },
+    {
+      "platform": "file",
+      "src": "videos/salicyli.mp4",
+      "poster": "videos/salicyli.jpg",
+      "title": "Salicyli · pack reveal"
+    }
+  ],
+  "links": [],
+  "hearts": 2
+}

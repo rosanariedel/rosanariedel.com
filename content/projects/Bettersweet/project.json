@@ -1,0 +1,41 @@
+{
+  "title": "Bettersweet",
+  "title_en": "",
+  "year": 2014,
+  "placeholder": false,
+  "tags": {
+    "album-art": 5,
+    "illustration": 4,
+    "design": 3,
+    "music": 2
+  },
+  "text": "Projeto de graduação em Desenho Industrial - Hab. Programação Visual / UFRJ - 2014\n\r\nProf. orientadora: Nair de Paula / PVDI\n\r\nCoorientador: Daniel Moura\n\r\n*\n\r\nNeste projeto foram desenvolvidos naming para a banda, logotipo, ilustrações para capa, encarte e embalagem do CD, estudo mercadológico, site, além de elementos extras como brindes, e peças promocionais.",
+  "text_en": "",
+  "images": [
+    "images/capa_bettersweet_baixa.jpg",
+    "images/encarte_frente_baixa.jpg",
+    "images/encarte_verso_baixa.jpg",
+    "images/tcc_rosanariedel_02.JPG",
+    "images/tcc_rosanariedel_03.JPG",
+    "images/tcc_rosanariedel_04.JPG",
+    "images/tcc_rosanariedel_05.JPG",
+    "images/tcc_rosanariedel_06.JPG",
+    "images/tcc_rosanariedel_07.JPG",
+    "images/tcc_rosanariedel_01-copy.JPG",
+    "images/IMG_4841.JPG",
+    "images/t-shirts.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "5JwLlIvL8Yg",
+      "url": "https://www.youtube.com/watch?v=5JwLlIvL8Yg",
+      "title": "Em breve - Novo álbum da banda Bettersweet!",
+      "thumbnail": "https://i.ytimg.com/vi/5JwLlIvL8Yg/hqdefault.jpg"
+    }
+  ],
+  "links": [],
+  "old_tags": [],
+  "source": "https://rosanariedel.com/Bettersweet",
+  "hearts": 2
+}

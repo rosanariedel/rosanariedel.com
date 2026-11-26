@@ -1,0 +1,105 @@
+{
+  "title": "Amazing Life · Student Series",
+  "year": 2025,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "motion": 5,
+    "animation": 4,
+    "design": 4,
+    "ai": 3
+  },
+  "title_en": "Amazing Life · Student Series",
+  "text": "Vinhetas da série para estudantes da Orange / Amazing Life Foundation. Colaboração em motion design desde 2022, montando e gerenciando times para cada projeto. \"Pixels em movimento para mover pessoas.\"",
+  "text_en": "Bumpers for the Orange / Amazing Life Foundation student series. An ongoing motion design collaboration since 2022, building and managing a team for each project. \"Moving pixels for the purpose of moving people.\"",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/counterfeit-hight-school-bumper-v2.mp4",
+      "poster": "videos/counterfeit-hight-school-bumper-v2.jpg",
+      "title": "Counterfeit"
+    },
+    {
+      "platform": "file",
+      "src": "videos/make-memories-bumper.mp4",
+      "poster": "videos/make-memories-bumper.jpg",
+      "title": "Make Memories"
+    },
+    {
+      "platform": "file",
+      "src": "videos/social-cues-bumper-v2.mp4",
+      "poster": "videos/social-cues-bumper-v2.jpg",
+      "title": "Social Cues"
+    },
+    {
+      "platform": "file",
+      "src": "videos/build-to-last-bumper.mp4",
+      "poster": "videos/build-to-last-bumper.jpg",
+      "title": "Build To Last"
+    },
+    {
+      "platform": "file",
+      "src": "videos/made-to-last-bumper.mp4",
+      "poster": "videos/made-to-last-bumper.jpg",
+      "title": "Made To Last"
+    },
+    {
+      "platform": "file",
+      "src": "videos/level-up-ms-bumper.mp4",
+      "poster": "videos/level-up-ms-bumper.jpg",
+      "title": "Level Up"
+    },
+    {
+      "platform": "file",
+      "src": "videos/make-space-ms-bumper.mp4",
+      "poster": "videos/make-space-ms-bumper.jpg",
+      "title": "Make Space"
+    },
+    {
+      "platform": "file",
+      "src": "videos/hey-god-ms-bumper.mp4",
+      "poster": "videos/hey-god-ms-bumper.jpg",
+      "title": "Hey God"
+    },
+    {
+      "platform": "file",
+      "src": "videos/beyond-hs-bumper.mp4",
+      "poster": "videos/beyond-hs-bumper.jpg",
+      "title": "Beyond"
+    },
+    {
+      "platform": "file",
+      "src": "videos/hs-choices-bumper.mp4",
+      "poster": "videos/hs-choices-bumper.jpg",
+      "title": "Choices"
+    },
+    {
+      "platform": "file",
+      "src": "videos/touch-grass-hs-loop.mp4",
+      "poster": "videos/touch-grass-hs-loop.jpg",
+      "title": "Touch Grass"
+    },
+    {
+      "platform": "file",
+      "src": "videos/closer-hs-bumper.mp4",
+      "poster": "videos/closer-hs-bumper.jpg",
+      "title": "Closer"
+    },
+    {
+      "platform": "file",
+      "src": "videos/1020-north-star-middle-school-ident-bumper.mp4",
+      "poster": "videos/1020-north-star-middle-school-ident-bumper.jpg",
+      "title": "North Star"
+    },
+    {
+      "platform": "file",
+      "src": "videos/cr-loop.mp4",
+      "poster": "videos/cr-loop.jpg",
+      "title": "Cr"
+    }
+  ],
+  "links": [],
+  "view": "grid",
+  "hearts": 4
+}

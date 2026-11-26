@@ -1,0 +1,24 @@
+{
+  "title": "Cultura Inglesa",
+  "title_en": "Cultura Inglesa",
+  "year": 2020,
+  "placeholder": false,
+  "tags": {
+    "motion": 5,
+    "advertising": 3,
+    "design": 3
+  },
+  "text": "Motion design para a Cultura Inglesa.",
+  "text_en": "Motion design for Cultura Inglesa.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/todos-os-publicos.mp4",
+      "poster": "videos/todos-os-publicos.jpg",
+      "title": "Cultura Inglesa · Todos os públicos"
+    }
+  ],
+  "links": [],
+  "hearts": 1
+}

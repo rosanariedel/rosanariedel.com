@@ -1,0 +1,27 @@
+{
+  "title": "McDonald's",
+  "title_en": "McDonald's",
+  "year": 2021,
+  "placeholder": false,
+  "tags": {
+    "art-direction": 4,
+    "motion": 4,
+    "advertising": 3,
+    "design": 3,
+    "performing-arts": 2,
+    "voice-acting": 4
+  },
+  "text": "Locução, direção de arte e motion para o McDonald's.",
+  "text_en": "Voice talent, art direction and motion for McDonald's.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/gomc.mp4",
+      "poster": "videos/gomc.jpg",
+      "title": "McDonald's"
+    }
+  ],
+  "links": [],
+  "hearts": 2
+}

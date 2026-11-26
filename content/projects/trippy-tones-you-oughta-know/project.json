@@ -1,0 +1,27 @@
+{
+  "title": "Trippy Tones · You Oughta Know",
+  "title_en": "Trippy Tones · You Oughta Know",
+  "year": 2025,
+  "placeholder": false,
+  "tags": {
+    "music": 5,
+    "singing": 5,
+    "voice": 4,
+    "shows": 3,
+    "performing-arts": 3
+  },
+  "text": "Clipe com a minha banda, Trippy Tones.",
+  "text_en": "A music video with my band, Trippy Tones.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "jffcAfSxCyk",
+      "url": "https://www.youtube.com/watch?v=jffcAfSxCyk",
+      "title": "YOU OUGHTA KNOW | Trippy Tones",
+      "thumbnail": "https://i.ytimg.com/vi/jffcAfSxCyk/hqdefault.jpg"
+    }
+  ],
+  "links": [],
+  "hearts": 4
+}

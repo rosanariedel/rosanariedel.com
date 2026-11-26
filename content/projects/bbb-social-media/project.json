@@ -1,0 +1,27 @@
+{
+  "title": "BBB · Feed de redes sociais",
+  "title_en": "BBB · Social media feed",
+  "year": 2018,
+  "placeholder": false,
+  "tags": {
+    "bbb": 4,
+    "panels": 4,
+    "design": 4,
+    "tv": 3,
+    "motion": 2
+  },
+  "text": "Fiz parte da equipe que criou e desenhou o primeiro sistema de redes sociais do BBB, exibido no painel de LED principal da casa: dinheiro dos participantes, \"curtidômetro\", consumo de água, contagem para a final, vídeos e fotos feitos pelos participantes, mensagens e mais.",
+  "text_en": "I was part of the team that created and designed BBB's first social media system, shown on the house's main LED panel: housemates' money, a \"like-o-meter\", water consumption, the countdown to the finale, videos and photos shot by the housemates, messages and more.",
+  "images": [
+    "images/slide-047.jpg",
+    "images/slide-048.jpg",
+    "images/slide-049.jpg",
+    "images/slide-050.jpg",
+    "images/slide-051.jpg",
+    "images/slide-052.jpg",
+    "images/slide-053.gif"
+  ],
+  "videos": [],
+  "links": [],
+  "hearts": 2
+}

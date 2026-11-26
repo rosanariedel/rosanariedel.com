@@ -1,0 +1,37 @@
+{
+  "title": "Ilustrações vetoriais",
+  "title_en": "Vector illustrations",
+  "year": null,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "illustration": 5,
+    "design": 2,
+    "fashion": 2
+  },
+  "text": "Desenvolvimento de personagem e ilustração para painel de loja da marca Get Fashion. E Cutezoo, uma turma de bichinhos.",
+  "text_en": "Character design and illustration for a Get Fashion store panel. Plus Cutezoo, a little gang of animals.",
+  "images": [
+    "images/Getfashion-raster.jpg",
+    "images/Getfashion-crop02.jpg",
+    "images/boneca_get_fashion.jpg",
+    "images/todosRGB-menor.jpg",
+    "images/gira.jpg",
+    "images/hippo.jpg",
+    "images/leaozinho1.jpg",
+    "images/macacocaco.jpg",
+    "images/morceguinho.jpg",
+    "images/proo.jpg",
+    "images/taltaluga.jpg",
+    "images/tigrinho.jpg",
+    "images/calopsyta.jpg",
+    "images/zebrinha.jpg",
+    "images/transpetro02.jpg",
+    "images/transpetro01.jpg",
+    "images/transpetro03.jpg",
+    "images/CD_canos-02.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "source": "old Cargo site: Ilustracoes-Vetoriais"
+}

@@ -1,0 +1,27 @@
+{
+  "placeholder": false,
+  "hidden": false,
+  "images": [],
+  "links": [],
+  "title": "O Globo · Rock in Rio 2015",
+  "title_en": "O Globo · Rock in Rio 2015",
+  "year": 2015,
+  "tags": {
+    "advertising": 5,
+    "motion": 4,
+    "animation": 3,
+    "design": 3,
+    "music": 2
+  },
+  "text": "Filme publicitário do jornal O Globo para o Rock in Rio 2015, produzido pela Kombat Films.",
+  "text_en": "Commercial for O Globo newspaper for Rock in Rio 2015, produced by Kombat Films.",
+  "videos": [
+    {
+      "platform": "vimeo",
+      "id": "142315147",
+      "url": "https://vimeo.com/142315147",
+      "title": "O GLOBO RIR 2015",
+      "thumbnail": "https://i.vimeocdn.com/video/539568749-0dda82880d27adfe638a643fe434e09fa601a2831bb281b9e85f79268423cb0e-d_640?region=us"
+    }
+  ]
+}

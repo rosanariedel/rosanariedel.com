@@ -1,0 +1,1055 @@
+{
+  "_help": "Árvore de tags. 'label' = nome em inglês, 'label_pt' = em português. O TAMANHO de cada palavra vem sozinho das estrelas que você dá nos projetos (painel); 'scale' aumenta (>1) ou diminui (<1) uma área de propósito. 'parents' = áreas com que a tag se conecta. 'related' = outras tags ligadas a ela por um fio. 'pos' = posição preferida no layout horizontal (h) e vertical/celular (v), de 0 a 1; sem 'pos' a tag se acomoda sozinha perto das áreas-mãe.",
+  "areas": [
+    {
+      "id": "design",
+      "label": "DESIGN",
+      "label_pt": "DESIGN",
+      "color": "#4646FF",
+      "pos": {
+        "h": [
+          0.522,
+          0.507
+        ],
+        "v": [
+          0.256,
+          0.282
+        ]
+      }
+    },
+    {
+      "id": "tv",
+      "label": "TV",
+      "label_pt": "TV",
+      "color": "#3CFF3C",
+      "pos": {
+        "h": [
+          0.138,
+          0.437
+        ],
+        "v": [
+          0.107,
+          0.486
+        ]
+      }
+    },
+    {
+      "id": "visual-arts",
+      "label": "VISUAL\nARTS",
+      "label_pt": "ARTES\nVISUAIS",
+      "color": "#2CF2FF",
+      "pos": {
+        "h": [
+          0.284,
+          0.705
+        ],
+        "v": [
+          0.238,
+          0.722
+        ]
+      }
+    },
+    {
+      "id": "disney",
+      "label": "DISNEY",
+      "label_pt": "DISNEY",
+      "color": "#FFE13B",
+      "pos": {
+        "h": [
+          0.756,
+          0.354
+        ],
+        "v": [
+          0.632,
+          0.428
+        ]
+      },
+      "related": [
+        "design"
+      ]
+    },
+    {
+      "id": "music",
+      "label": "MUSIC",
+      "label_pt": "MÚSICA",
+      "color": "#FF3BFF",
+      "pos": {
+        "h": [
+          0.85,
+          0.613
+        ],
+        "v": [
+          0.66,
+          0.849
+        ]
+      }
+    },
+    {
+      "id": "performing-arts",
+      "label": "PERFORMING\nARTS",
+      "label_pt": "ARTES\nCÊNICAS",
+      "color": "#FF3B3B",
+      "scale": 0.72,
+      "pos": {
+        "h": [
+          0.571,
+          0.886
+        ],
+        "v": [
+          0.797,
+          0.58
+        ]
+      }
+    }
+  ],
+  "special": [
+    {
+      "id": "new",
+      "label": "NEW",
+      "label_pt": "NOVO",
+      "auto": "latest",
+      "count": 4,
+      "pos": {
+        "h": [
+          0.551,
+          0.233
+        ],
+        "v": [
+          0.535,
+          0.158
+        ]
+      }
+    },
+    {
+      "id": "awards",
+      "label": "AWARDS",
+      "label_pt": "PRÊMIOS",
+      "auto": "awards",
+      "size": 0.62,
+      "pos": {
+        "h": [
+          0.374,
+          0.112
+        ],
+        "v": [
+          0.755,
+          0.221
+        ]
+      }
+    },
+    {
+      "id": "hearts",
+      "label": "❤",
+      "label_pt": "❤",
+      "auto": "hearts",
+      "count": 5,
+      "size": 0.7,
+      "pos": {
+        "h": [
+          0.378,
+          0.372
+        ],
+        "v": [
+          0.345,
+          0.107
+        ]
+      }
+    }
+  ],
+  "tags": [
+    {
+      "id": "voice",
+      "label": "voice",
+      "label_pt": "voz",
+      "parents": [
+        "performing-arts",
+        "music"
+      ],
+      "pos": {
+        "h": [
+          0.676,
+          0.611
+        ],
+        "v": [
+          0.608,
+          0.622
+        ]
+      }
+    },
+    {
+      "id": "singing",
+      "label": "singing",
+      "label_pt": "canto",
+      "parents": [
+        "performing-arts",
+        "music"
+      ],
+      "pos": {
+        "h": [
+          0.817,
+          0.76
+        ],
+        "v": [
+          0.66,
+          0.765
+        ]
+      }
+    },
+    {
+      "id": "dance",
+      "label": "dance",
+      "label_pt": "dança",
+      "parents": [
+        "performing-arts",
+        "music"
+      ],
+      "pos": {
+        "h": [
+          0.639,
+          0.649
+        ],
+        "v": [
+          0.871,
+          0.708
+        ]
+      }
+    },
+    {
+      "id": "stages",
+      "label": "stages",
+      "label_pt": "palcos",
+      "parents": [
+        "performing-arts",
+        "music",
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.485,
+          0.629
+        ],
+        "v": [
+          0.655,
+          0.521
+        ]
+      },
+      "related": [
+        "scenography"
+      ]
+    },
+    {
+      "id": "voice-acting",
+      "label": "voice acting",
+      "label_pt": "dublagem e locução",
+      "parents": [
+        "performing-arts"
+      ],
+      "related": [
+        "voice"
+      ],
+      "pos": {
+        "h": [
+          0.719,
+          0.699
+        ],
+        "v": [
+          0.393,
+          0.594
+        ]
+      }
+    },
+    {
+      "id": "karaoke",
+      "label": "karaoke contest",
+      "label_pt": "concurso de karaokê",
+      "parents": [
+        "music"
+      ],
+      "related": [
+        "singing"
+      ],
+      "pos": {
+        "h": [
+          0.912,
+          0.711
+        ],
+        "v": [
+          0.883,
+          0.779
+        ]
+      }
+    },
+    {
+      "id": "acting",
+      "label": "acting",
+      "label_pt": "atuação",
+      "parents": [
+        "performing-arts",
+        "disney"
+      ],
+      "pos": {
+        "h": [
+          0.758,
+          0.85
+        ],
+        "v": [
+          0.989,
+          0.522
+        ]
+      }
+    },
+    {
+      "id": "live-characters",
+      "label": "live characters",
+      "label_pt": "personagens vivos",
+      "parents": [
+        "disney",
+        "performing-arts"
+      ],
+      "pos": {
+        "h": [
+          0.61,
+          0.716
+        ],
+        "v": [
+          0.817,
+          0.5
+        ]
+      },
+      "related": [
+        "makeup"
+      ]
+    },
+    {
+      "id": "volunteer",
+      "label": "volunteer",
+      "label_pt": "voluntariado",
+      "parents": [
+        "disney"
+      ],
+      "pos": {
+        "h": [
+          0.892,
+          0.462
+        ],
+        "v": [
+          0.931,
+          0.456
+        ]
+      },
+      "related": [
+        "live-characters"
+      ]
+    },
+    {
+      "id": "scenography",
+      "label": "scenography",
+      "label_pt": "cenografia",
+      "parents": [
+        "performing-arts",
+        "design"
+      ],
+      "pos": {
+        "h": [
+          0.567,
+          0.611
+        ],
+        "v": [
+          0.27,
+          0.562
+        ]
+      }
+    },
+    {
+      "id": "mocap",
+      "label": "mocap",
+      "label_pt": "mocap",
+      "parents": [
+        "tv",
+        "performing-arts",
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.262,
+          0.427
+        ],
+        "v": [
+          0.681,
+          0.253
+        ]
+      }
+    },
+    {
+      "id": "makeup",
+      "label": "makeup",
+      "label_pt": "maquiagem",
+      "parents": [
+        "visual-arts",
+        "performing-arts"
+      ],
+      "pos": {
+        "h": [
+          0.432,
+          0.773
+        ],
+        "v": [
+          0.567,
+          0.672
+        ]
+      }
+    },
+    {
+      "id": "coda",
+      "label": "CODA",
+      "label_pt": "CODA",
+      "parents": [
+        "performing-arts",
+        "design"
+      ],
+      "related": [
+        "dance",
+        "panels"
+      ],
+      "pos": {
+        "h": [
+          0.549,
+          0.784
+        ],
+        "v": [
+          0.54,
+          0.719
+        ]
+      }
+    },
+    {
+      "id": "shows",
+      "label": "shows",
+      "label_pt": "shows",
+      "parents": [
+        "music",
+        "performing-arts"
+      ],
+      "pos": {
+        "h": [
+          0.752,
+          0.742
+        ],
+        "v": [
+          0.713,
+          0.676
+        ]
+      }
+    },
+    {
+      "id": "piano",
+      "label": "piano learning process",
+      "label_pt": "aprendendo piano",
+      "parents": [
+        "music"
+      ],
+      "pos": {
+        "h": [
+          0.92,
+          0.535
+        ],
+        "v": [
+          0.516,
+          0.901
+        ]
+      },
+      "related": [
+        "singing"
+      ]
+    },
+    {
+      "id": "album-art",
+      "label": "album art",
+      "label_pt": "capas de disco",
+      "parents": [
+        "design",
+        "music"
+      ],
+      "pos": {
+        "h": [
+          0.715,
+          0.551
+        ],
+        "v": [
+          0.396,
+          0.647
+        ]
+      }
+    },
+    {
+      "id": "art-direction",
+      "label": "art direction",
+      "label_pt": "direção de arte",
+      "parents": [
+        "design",
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.566,
+          0.352
+        ],
+        "v": [
+          0.178,
+          0.124
+        ]
+      }
+    },
+    {
+      "id": "motion",
+      "label": "motion",
+      "label_pt": "motion",
+      "parents": [
+        "design",
+        "tv",
+        "disney"
+      ],
+      "pos": {
+        "h": [
+          0.31,
+          0.243
+        ],
+        "v": [
+          0.103,
+          0.208
+        ]
+      },
+      "related": [
+        "animation"
+      ]
+    },
+    {
+      "id": "animation",
+      "label": "animation",
+      "label_pt": "animação",
+      "parents": [
+        "design",
+        "visual-arts",
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.264,
+          0.493
+        ],
+        "v": [
+          0.452,
+          0.222
+        ]
+      }
+    },
+    {
+      "id": "advertising",
+      "label": "advertising",
+      "label_pt": "publicidade",
+      "parents": [
+        "design",
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.276,
+          0.342
+        ],
+        "v": [
+          0.058,
+          0.429
+        ]
+      }
+    },
+    {
+      "id": "reality-shows",
+      "label": "reality shows",
+      "label_pt": "reality shows",
+      "parents": [
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.093,
+          0.314
+        ],
+        "v": [
+          0.089,
+          0.59
+        ]
+      },
+      "related": [
+        "bbb"
+      ]
+    },
+    {
+      "id": "bbb",
+      "label": "BBB",
+      "label_pt": "BBB",
+      "parents": [
+        "tv"
+      ],
+      "pos": {
+        "h": [
+          0.189,
+          0.313
+        ],
+        "v": [
+          0.041,
+          0.556
+        ]
+      },
+      "scale": 1.45
+    },
+    {
+      "id": "mko",
+      "label": "making of",
+      "label_pt": "making of",
+      "parents": [
+        "tv",
+        "disney"
+      ],
+      "pos": {
+        "h": [
+          0.475,
+          0.399
+        ],
+        "v": [
+          0.839,
+          0.363
+        ]
+      },
+      "related": [
+        "illustration"
+      ]
+    },
+    {
+      "id": "illustration",
+      "label": "illustration",
+      "label_pt": "ilustração",
+      "parents": [
+        "design",
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.424,
+          0.307
+        ],
+        "v": [
+          0.187,
+          0.346
+        ]
+      }
+    },
+    {
+      "id": "panels",
+      "label": "LED panels",
+      "label_pt": "painéis de LED",
+      "parents": [
+        "design",
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.501,
+          0.706
+        ],
+        "v": [
+          0.271,
+          0.429
+        ]
+      }
+    },
+    {
+      "id": "memes",
+      "label": "memes & stickers",
+      "label_pt": "memes e stickers",
+      "parents": [
+        "visual-arts",
+        "design"
+      ],
+      "pos": {
+        "h": [
+          0.168,
+          0.571
+        ],
+        "v": [
+          0.174,
+          0.373
+        ]
+      }
+    },
+    {
+      "id": "fashion",
+      "label": "fashion",
+      "label_pt": "moda",
+      "parents": [
+        "design",
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.42,
+          0.609
+        ],
+        "v": [
+          0.478,
+          0.759
+        ]
+      }
+    },
+    {
+      "id": "concept-art",
+      "label": "concept art",
+      "label_pt": "concept art",
+      "parents": [
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.348,
+          0.827
+        ],
+        "v": [
+          0.256,
+          0.798
+        ]
+      }
+    },
+    {
+      "id": "sketches",
+      "label": "sketches",
+      "label_pt": "esboços",
+      "parents": [
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.144,
+          0.748
+        ],
+        "v": [
+          0.278,
+          0.181
+        ]
+      }
+    },
+    {
+      "id": "walls",
+      "label": "walls",
+      "label_pt": "murais",
+      "parents": [
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.325,
+          0.583
+        ],
+        "v": [
+          0,
+          0.617
+        ]
+      }
+    },
+    {
+      "id": "textile",
+      "label": "textile",
+      "label_pt": "estamparia",
+      "parents": [
+        "design"
+      ],
+      "pos": {
+        "h": [
+          0.428,
+          0.638
+        ],
+        "v": [
+          0.42,
+          0.803
+        ]
+      },
+      "related": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "product",
+      "label": "product",
+      "label_pt": "produto",
+      "parents": [
+        "design",
+        "disney"
+      ],
+      "pos": {
+        "h": [
+          0.695,
+          0.268
+        ],
+        "v": [
+          0.391,
+          0.479
+        ]
+      }
+    },
+    {
+      "id": "cards",
+      "label": "cards",
+      "label_pt": "cartões",
+      "parents": [
+        "design"
+      ],
+      "pos": {
+        "h": [
+          0.26,
+          0.848
+        ],
+        "v": [
+          0.345,
+          0.846
+        ]
+      }
+    },
+    {
+      "id": "misc",
+      "label": "misc",
+      "label_pt": "diversos",
+      "parents": [
+        "design"
+      ],
+      "pos": {
+        "h": [
+          0.628,
+          0.607
+        ],
+        "v": [
+          0,
+          0.365
+        ]
+      }
+    },
+    {
+      "id": "financial-times",
+      "label": "Financial Times",
+      "label_pt": "Financial Times",
+      "parents": [
+        "design"
+      ],
+      "related": [
+        "motion",
+        "art-direction",
+        "animation"
+      ],
+      "pos": {
+        "h": [
+          0.424,
+          0.195
+        ],
+        "v": [
+          0.657,
+          0.293
+        ]
+      }
+    },
+    {
+      "id": "feature-films",
+      "label": "feature films",
+      "label_pt": "longas-metragens",
+      "parents": [
+        "tv",
+        "visual-arts"
+      ],
+      "pos": {
+        "h": [
+          0.184,
+          0.175
+        ],
+        "v": [
+          0.124,
+          0.615
+        ]
+      },
+      "related": [
+        "motion"
+      ]
+    },
+    {
+      "id": "power",
+      "label": "power",
+      "label_pt": "energia",
+      "parents": [
+        "disney",
+        "design"
+      ],
+      "related": [
+        "product"
+      ],
+      "pos": {
+        "h": [
+          0.79,
+          0.262
+        ],
+        "v": [
+          0.652,
+          0.479
+        ]
+      }
+    },
+    {
+      "id": "phone-accessories",
+      "label": "phone accessories",
+      "label_pt": "acessórios de celular",
+      "parents": [
+        "disney",
+        "design"
+      ],
+      "related": [
+        "product"
+      ],
+      "pos": {
+        "h": [
+          0.693,
+          0.212
+        ],
+        "v": [
+          0.618,
+          0.363
+        ]
+      }
+    },
+    {
+      "id": "audio",
+      "label": "audio",
+      "label_pt": "áudio",
+      "parents": [
+        "disney",
+        "design"
+      ],
+      "related": [
+        "product"
+      ],
+      "pos": {
+        "h": [
+          0.809,
+          0.472
+        ],
+        "v": [
+          0.381,
+          0.354
+        ]
+      }
+    },
+    {
+      "id": "computer-accessories",
+      "label": "desk & computer",
+      "label_pt": "mesa e computador",
+      "parents": [
+        "disney",
+        "design"
+      ],
+      "related": [
+        "product"
+      ],
+      "pos": {
+        "h": [
+          0.714,
+          0.16
+        ],
+        "v": [
+          0.704,
+          0.336
+        ]
+      }
+    },
+    {
+      "id": "packaging",
+      "label": "packaging",
+      "label_pt": "embalagens",
+      "parents": [
+        "disney",
+        "design"
+      ],
+      "related": [
+        "product"
+      ],
+      "pos": {
+        "h": [
+          0.738,
+          0.437
+        ],
+        "v": [
+          0.392,
+          0.382
+        ]
+      }
+    },
+    {
+      "id": "visual-identity",
+      "label": "visual identity",
+      "label_pt": "identidade visual",
+      "parents": [
+        "design"
+      ],
+      "related": [
+        "bbb"
+      ],
+      "pos": {
+        "h": [
+          0.591,
+          0.422
+        ],
+        "v": [
+          0.249,
+          0.154
+        ]
+      }
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "label_pt": "IA",
+      "parents": [
+        "design",
+        "visual-arts",
+        "disney"
+      ],
+      "related": [
+        "animation"
+      ],
+      "pos": {
+        "h": [
+          0.514,
+          0.087
+        ],
+        "v": [
+          0.448,
+          0.526
+        ]
+      }
+    },
+    {
+      "id": "demo-reel",
+      "label": "demo reel",
+      "label_pt": "demo reel",
+      "parents": [
+        "design",
+        "tv"
+      ],
+      "related": [
+        "motion"
+      ],
+      "pos": {
+        "h": [
+          0.204,
+          0.24
+        ],
+        "v": [
+          0.197,
+          0.4
+        ]
+      }
+    }
+  ]
+}

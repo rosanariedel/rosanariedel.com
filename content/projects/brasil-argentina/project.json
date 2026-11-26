@@ -1,0 +1,29 @@
+{
+  "title": "Brasil ♥ Argentina ♥ Brasil",
+  "title_en": "Brasil ♥ Argentina ♥ Brasil",
+  "year": 2013,
+  "placeholder": false,
+  "tags": {
+    "animation": 5,
+    "illustration": 3,
+    "dance": 2,
+    "music": 2,
+    "design": 3
+  },
+  "text": "Uma pequena animação em loop sobre Brasil, Argentina e o amor pela música e pela dança. 1º lugar no concurso INSERT / PLENTY.",
+  "text_en": "A small looping animation about Brazil, Argentina and a love for music and dance. First place in the INSERT / PLENTY contest.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "vimeo",
+      "id": "71086690",
+      "url": "https://vimeo.com/71086690",
+      "title": "BRASIL ♥ ARGENTINA ♥ BRASIL",
+      "thumbnail": "https://i.vimeocdn.com/video/444602152-e1b37574e2713c5896436c21a3a5aca7217ecdb448bbe61ac37f0f9a3e3fae5e-d_1280?region=us"
+    }
+  ],
+  "links": [],
+  "hearts": 3,
+  "award": "1º lugar · Concurso INSERT / PLENTY",
+  "award_en": "1st place · INSERT / PLENTY contest"
+}

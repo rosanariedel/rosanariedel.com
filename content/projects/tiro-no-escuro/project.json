@@ -1,0 +1,37 @@
+{
+  "title": "Um Tiro no Escuro",
+  "title_en": "A Shot in the Dark",
+  "year": 2022,
+  "placeholder": false,
+  "tags": {
+    "feature-films": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 3
+  },
+  "text": "Documentário em longa-metragem, exibido no Festival do Rio 2022 e disponível no Globoplay. Fiz o motion design.\n\nO desafio: gráficos e informações precisos em cada quadro, tratando os dados com muito cuidado (o tema é político e sensível) sem perder a identidade visual. A parte boa: ver o próprio nome grandão na tela do cinema :)",
+  "text_en": "Feature documentary, shown at the Rio Film Festival 2022 and streaming on Globoplay. I did the motion design.\n\nThe challenge: precise graphs and data in every single frame, handled with extreme care given the sensitive political subject, while keeping the visual identity. The best part: seeing my name on the big screen :)",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/reel.mp4",
+      "poster": "videos/reel.jpg",
+      "title": "Reel"
+    },
+    {
+      "platform": "file",
+      "src": "videos/graficos.mp4",
+      "poster": "videos/graficos.jpg",
+      "title": "Gráficos"
+    },
+    {
+      "platform": "file",
+      "src": "videos/viela.mp4",
+      "poster": "videos/viela.jpg",
+      "title": "Compra ilegal · viela"
+    }
+  ],
+  "links": [],
+  "hearts": 3
+}

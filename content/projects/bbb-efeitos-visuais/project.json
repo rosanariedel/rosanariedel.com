@@ -1,0 +1,86 @@
+{
+  "title": "Big Brother Brasil · VTs",
+  "title_en": "Big Brother Brasil · VTs",
+  "year": 2018,
+  "placeholder": false,
+  "tags": {
+    "bbb": 5,
+    "reality-shows": 4,
+    "tv": 5,
+    "motion": 4,
+    "animation": 3
+  },
+  "text": "VTs do Big Brother Brasil 2017 e 2018: motion design, efeitos visuais e storytelling na tela durante toda a temporada. Fiz parte do BBB de 2016 a 2021 (e em 2011), de designer a líder de equipe.",
+  "text_en": "Big Brother Brasil 2017 and 2018 VTs: motion design, visual effects and on-screen storytelling for the whole season. I was part of BBB from 2016 to 2021 (and in 2011), from designer to team leader.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/bbb17-super-pedro-world.mp4",
+      "poster": "videos/bbb17-super-pedro-world.jpg",
+      "title": "BBB17 · Super Pedro World"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb17-confination.mp4",
+      "poster": "videos/bbb17-confination.jpg",
+      "title": "BBB17 · Confination"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-criaturas-noturnas.mp4",
+      "poster": "videos/bbb18-criaturas-noturnas.jpg",
+      "title": "BBB18 · Criaturas noturnas"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-la-casa-dos-pasteis.mp4",
+      "poster": "videos/bbb18-la-casa-dos-pasteis.jpg",
+      "title": "BBB18 · La Casa dos Pastéis"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-parodias.mp4",
+      "poster": "videos/bbb18-parodias.jpg",
+      "title": "BBB18 · Paródias de programas"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-trio-mandinga.mp4",
+      "poster": "videos/bbb18-trio-mandinga.jpg",
+      "title": "BBB18 · Trio Mandinga"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-goiabada.mp4",
+      "poster": "videos/bbb18-goiabada.jpg",
+      "title": "BBB18 · Goiabada"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-kaysan.mp4",
+      "poster": "videos/bbb18-kaysan.jpg",
+      "title": "BBB18 · Kaysan"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-primos.mp4",
+      "poster": "videos/bbb18-primos.jpg",
+      "title": "BBB18 · Primos"
+    },
+    {
+      "platform": "file",
+      "src": "videos/bbb18-jessica.mp4",
+      "poster": "videos/bbb18-jessica.jpg",
+      "title": "BBB18 · Jéssica"
+    }
+  ],
+  "links": [],
+  "hearts": 4,
+  "view": "grid",
+  "rows": [
+    3,
+    4,
+    3
+  ]
+}

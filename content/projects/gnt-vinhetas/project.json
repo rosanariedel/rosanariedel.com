@@ -1,0 +1,26 @@
+{
+  "placeholder": false,
+  "hidden": false,
+  "images": [],
+  "links": [],
+  "title": "GNT · Vinhetas",
+  "title_en": "GNT · Channel idents",
+  "year": 2014,
+  "tags": {
+    "tv": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 3
+  },
+  "text": "Vinhetas dos programas Santa Ajuda, Decora e Socorro, Meu Filho Não Come, do canal GNT, pela Koi Factory.",
+  "text_en": "Show openers for Santa Ajuda, Decora and Socorro, Meu Filho Não Come on the GNT channel, made at Koi Factory.",
+  "videos": [
+    {
+      "platform": "vimeo",
+      "id": "84796076",
+      "url": "https://vimeo.com/84796076",
+      "title": "Decora, Socorro meu filho não come, Santa Ajuda - GNT",
+      "thumbnail": "https://i.vimeocdn.com/video/461911532-2bac5838d51483f59c9d320ebe37f4c9f8e1ad38d53ee57eb7058c096cd762aa-d_295x166?region=us"
+    }
+  ]
+}

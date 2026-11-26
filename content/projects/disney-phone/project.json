@@ -1,0 +1,37 @@
+{
+  "title": "Disney · Acessórios de celular",
+  "year": 2024,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "phone-accessories": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+  },
+  "title_en": "Disney · Phone accessories",
+  "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+  "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+  "images": [
+    "images/slide-145.png",
+    "images/slide-148.gif",
+    "images/slide-138.png",
+    "images/slide-146.png",
+    "images/slide-149.png",
+    "images/slide-152.gif",
+    "images/slide-154.gif",
+    "images/slide-157.gif",
+    "images/slide-158.gif",
+    "images/slide-159.gif",
+    "images/slide-120.gif",
+    "images/slide-130.png",
+    "images/slide-131.png",
+    "images/slide-133.png",
+    "images/slide-135.png",
+    "images/slide-139.png"
+  ],
+  "videos": [],
+  "links": [],
+  "hearts": 3,
+  "look": "product"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "My Disney Influences · vídeo currículo",
+  "year": 2022,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "disney": 5,
+    "animation": 3,
+    "motion": 3,
+    "illustration": 2
+  },
+  "title_en": "My Disney Influences · video résumé",
+  "text": "Usando as ferramentas disponíveis para contar uma história: um vídeo currículo, por que não?",
+  "text_en": "Using the tools at hand to tell a story: a video résumé, why not?",
+  "images": [],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "rX942MUJJ5s",
+      "url": "https://www.youtube.com/watch?v=rX942MUJJ5s",
+      "title": "MY DISNEY INFLUENCES Rosana Riedel",
+      "thumbnail": "https://i.ytimg.com/vi/rX942MUJJ5s/hqdefault.jpg"
+    }
+  ],
+  "links": [],
+  "hearts": 3
+}

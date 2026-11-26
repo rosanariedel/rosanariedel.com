@@ -1,0 +1,22 @@
+{
+  "title": "Transpetro · ambientação",
+  "title_en": "Transpetro · onboarding graphics",
+  "year": null,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "design": 3,
+    "misc": 2
+  },
+  "text": "Material gráfico de ambientação para novos funcionários da Transpetro.",
+  "text_en": "Environmental graphics to welcome new Transpetro employees.",
+  "images": [
+    "images/vista01.jpg",
+    "images/vista02.jpg",
+    "images/vista03.jpg",
+    "images/vista04.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "source": "old Cargo site: Transpetro"
+}

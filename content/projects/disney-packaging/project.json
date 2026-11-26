@@ -1,0 +1,28 @@
+{
+  "title": "Disney · Embalagens",
+  "year": 2024,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "packaging": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+  },
+  "title_en": "Disney · Packaging",
+  "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+  "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+  "images": [
+    "images/slide-137.png",
+    "images/slide-123.png",
+    "images/slide-126.png",
+    "images/slide-127.png",
+    "images/slide-132.png",
+    "images/slide-136.png",
+    "images/slide-140.png"
+  ],
+  "videos": [],
+  "links": [],
+  "hearts": 2,
+  "look": "product"
+}

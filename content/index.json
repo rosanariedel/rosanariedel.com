@@ -1,0 +1,2869 @@
+{
+ "projects": [
+  {
+   "slug": "este-site",
+   "title": "rosanariedel.com · este site",
+   "year": 2026,
+   "placeholder": false,
+   "tags": {
+    "ai": 5,
+    "design": 3,
+    "art-direction": 3,
+    "motion": 2
+   },
+   "title_en": "rosanariedel.com · this website",
+   "text": "A nuvem de palavras que você está navegando agora. Desenhei o conceito, as cores, o movimento e o jeito de navegar; o código foi escrito em parceria com o Claude, uma IA da Anthropic, numa conversa longa, divertida e madrugada adentro.\n\nMenção honrosa e obrigada à Cláudia (a.k.a. Claude) ✦",
+   "text_en": "The word cloud you're browsing right now. I designed the concept, colors, motion and navigation; the code was written together with Claude, an AI by Anthropic, over one long, fun, late-night conversation.\n\nHonorable mention and thanks to Cláudia (a.k.a. Claude) ✦",
+   "images": [
+    "content/projects/este-site/images/nuvem.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 1,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "amazing-life",
+   "title": "Amazing Life · Student Series",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "animation": 4,
+    "design": 4,
+    "ai": 3
+   },
+   "title_en": "Amazing Life · Student Series",
+   "text": "Vinhetas da série para estudantes da Orange / Amazing Life Foundation. Colaboração em motion design desde 2022, montando e gerenciando times para cada projeto. \"Pixels em movimento para mover pessoas.\"",
+   "text_en": "Bumpers for the Orange / Amazing Life Foundation student series. An ongoing motion design collaboration since 2022, building and managing a team for each project. \"Moving pixels for the purpose of moving people.\"",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/counterfeit-hight-school-bumper-v2.mp4",
+     "poster": "content/projects/amazing-life/videos/counterfeit-hight-school-bumper-v2.jpg",
+     "title": "Counterfeit",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/make-memories-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/make-memories-bumper.jpg",
+     "title": "Make Memories",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/social-cues-bumper-v2.mp4",
+     "poster": "content/projects/amazing-life/videos/social-cues-bumper-v2.jpg",
+     "title": "Social Cues",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/build-to-last-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/build-to-last-bumper.jpg",
+     "title": "Build To Last",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/made-to-last-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/made-to-last-bumper.jpg",
+     "title": "Made To Last",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/level-up-ms-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/level-up-ms-bumper.jpg",
+     "title": "Level Up",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/make-space-ms-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/make-space-ms-bumper.jpg",
+     "title": "Make Space",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/hey-god-ms-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/hey-god-ms-bumper.jpg",
+     "title": "Hey God",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/beyond-hs-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/beyond-hs-bumper.jpg",
+     "title": "Beyond",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/hs-choices-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/hs-choices-bumper.jpg",
+     "title": "Choices",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/touch-grass-hs-loop.mp4",
+     "poster": "content/projects/amazing-life/videos/touch-grass-hs-loop.jpg",
+     "title": "Touch Grass",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/closer-hs-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/closer-hs-bumper.jpg",
+     "title": "Closer",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/1020-north-star-middle-school-ident-bumper.mp4",
+     "poster": "content/projects/amazing-life/videos/1020-north-star-middle-school-ident-bumper.jpg",
+     "title": "North Star",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/amazing-life/videos/cr-loop.mp4",
+     "poster": "content/projects/amazing-life/videos/cr-loop.jpg",
+     "title": "Cr",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "grid",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "easter-jam",
+   "title": "Orange · Easter Jam 2025",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "animation": 4,
+    "motion": 4,
+    "art-direction": 3,
+    "design": 3
+   },
+   "title_en": "Orange · Easter Jam 2025",
+   "text": "Gerente de projeto. Um diorama giratório feito à mão, filmado num estúdio em Atlanta, que depois recriamos inteiro em 3D, com um artista 3D e animador brasileiro incrível.",
+   "text_en": "Project manager. A real, handmade rotating diorama shot in a studio in Atlanta, which we then recreated entirely in 3D, together with an amazing Brazilian 3D artist and animator.",
+   "images": [
+    "content/projects/easter-jam/images/slide-069.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/easter-jam/videos/trailer.mp4",
+     "poster": "content/projects/easter-jam/videos/trailer.jpg",
+     "title": "Easter Jam 2025 · trailer",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "trippy-tones-you-oughta-know",
+   "title": "Trippy Tones · You Oughta Know",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "music": 5,
+    "singing": 5,
+    "voice": 4,
+    "shows": 3,
+    "performing-arts": 3
+   },
+   "title_en": "Trippy Tones · You Oughta Know",
+   "text": "Clipe com a minha banda, Trippy Tones.",
+   "text_en": "A music video with my band, Trippy Tones.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "jffcAfSxCyk",
+     "url": "https://www.youtube.com/watch?v=jffcAfSxCyk",
+     "title": "YOU OUGHTA KNOW | Trippy Tones",
+     "thumbnail": "https://i.ytimg.com/vi/jffcAfSxCyk/hqdefault.jpg"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "disney-audio",
+   "title": "Disney · Áudio",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "audio": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+   },
+   "title_en": "Disney · Audio",
+   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "images": [
+    "content/projects/disney-audio/images/slide-128.png"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "product",
+   "links": []
+  },
+  {
+   "slug": "disney-computer",
+   "title": "Disney · Mesa e computador",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "computer-accessories": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+   },
+   "title_en": "Disney · Desk & computer",
+   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "images": [
+    "content/projects/disney-computer/images/slide-147.png",
+    "content/projects/disney-computer/images/slide-134.png"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "product",
+   "links": []
+  },
+  {
+   "slug": "disney-packaging",
+   "title": "Disney · Embalagens",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "packaging": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+   },
+   "title_en": "Disney · Packaging",
+   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "images": [
+    "content/projects/disney-packaging/images/slide-137.png",
+    "content/projects/disney-packaging/images/slide-123.png",
+    "content/projects/disney-packaging/images/slide-126.png",
+    "content/projects/disney-packaging/images/slide-127.png",
+    "content/projects/disney-packaging/images/slide-132.png",
+    "content/projects/disney-packaging/images/slide-136.png",
+    "content/projects/disney-packaging/images/slide-140.png"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "product",
+   "links": []
+  },
+  {
+   "slug": "disney-phone",
+   "title": "Disney · Acessórios de celular",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "phone-accessories": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+   },
+   "title_en": "Disney · Phone accessories",
+   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "images": [
+    "content/projects/disney-phone/images/slide-145.png",
+    "content/projects/disney-phone/images/slide-148.gif",
+    "content/projects/disney-phone/images/slide-138.png",
+    "content/projects/disney-phone/images/slide-146.png",
+    "content/projects/disney-phone/images/slide-149.png",
+    "content/projects/disney-phone/images/slide-152.gif",
+    "content/projects/disney-phone/images/slide-154.gif",
+    "content/projects/disney-phone/images/slide-157.gif",
+    "content/projects/disney-phone/images/slide-158.gif",
+    "content/projects/disney-phone/images/slide-159.gif",
+    "content/projects/disney-phone/images/slide-120.gif",
+    "content/projects/disney-phone/images/slide-130.png",
+    "content/projects/disney-phone/images/slide-131.png",
+    "content/projects/disney-phone/images/slide-133.png",
+    "content/projects/disney-phone/images/slide-135.png",
+    "content/projects/disney-phone/images/slide-139.png"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "product",
+   "links": []
+  },
+  {
+   "slug": "disney-power",
+   "title": "Disney · Energia: hubs USB",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "power": 5,
+    "product": 4,
+    "disney": 5,
+    "design": 4
+   },
+   "title_en": "Disney · Power: USB hubs",
+   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
+   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "images": [
+    "content/projects/disney-power/images/slide-108.png",
+    "content/projects/disney-power/images/slide-114.png",
+    "content/projects/disney-power/images/slide-118.png",
+    "content/projects/disney-power/images/slide-119.png",
+    "content/projects/disney-power/images/slide-116.png",
+    "content/projects/disney-power/images/slide-109.png"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "product",
+   "links": []
+  },
+  {
+   "slug": "disney-ventiladores",
+   "title": "Disney · Vídeos de produto",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "disney": 5,
+    "advertising": 4,
+    "product": 4,
+    "ai": 3,
+    "design": 3,
+    "packaging": 2
+   },
+   "title_en": "Disney · Product videos",
+   "text": "Vídeos de marketing para produtos licenciados ©Disney na Quest Basics NYC: ventiladores de mesa, tripé e de pescoço do Stitch, do Pooh e d'O Estranho Mundo de Jack. Motion, edição e imagens com apoio de IA.",
+   "text_en": "Marketing videos for ©Disney licensed products at Quest Basics NYC: Stitch, Pooh and Nightmare Before Christmas desk, tripod and neck fans. Motion, editing and AI-assisted imagery.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/stitch-desk-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/stitch-desk-fan.jpg",
+     "title": "Stitch · ventilador de mesa",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/pooh-desk-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/pooh-desk-fan.jpg",
+     "title": "Pooh · ventilador de mesa",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.jpg",
+     "title": "Stitch · ventilador tripé",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-stitch.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-stitch.jpg",
+     "title": "Neck fan · Stitch",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-pooh.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-pooh.jpg",
+     "title": "Neck fan · Pooh",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-nbc.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-nbc.jpg",
+     "title": "Neck fan · O Estranho Mundo de Jack",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-how-to.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-how-to.jpg",
+     "title": "Neck fan · como usar",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "grid",
+   "rows": [
+    2,
+    3,
+    2
+   ],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "heidi-klum-roblox",
+   "title": "Heidi Klum + ROBLOX",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "art-direction": 5,
+    "motion": 5,
+    "design": 4,
+    "animation": 3,
+    "mko": 3
+   },
+   "title_en": "Heidi Klum + ROBLOX",
+   "text": "Direção de arte, motion design e especialista de marca (freelance, com a Supersocial). Um trabalho de ponta a ponta: comunicação com cliente e equipe, orçamento, reuniões, direção de arte, logo, conceito, assets, animação rough, contratação da limpeza da animação de linha, composição final e entrega. Lançado em 04/10/2024.",
+   "text_en": "Art direction, motion design and brand specialist (freelance, with Supersocial). End-to-end work: client and team communication, budget, meetings, art direction, logo design, concept, assets, rough animation, hiring the line-animation cleanup, final comp and delivery. Released 10/04/2024.",
+   "images": [
+    "content/projects/heidi-klum-roblox/images/slide-070.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/heidi-klum-roblox/videos/final.mp4",
+     "poster": "content/projects/heidi-klum-roblox/videos/final.jpg",
+     "title": "Vídeo final",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/heidi-klum-roblox/videos/making-of.mp4",
+     "poster": "content/projects/heidi-klum-roblox/videos/making-of.jpg",
+     "title": "Making of",
+     "mko": true,
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": true,
+   "view": "",
+   "rows": [],
+   "hearts": 5,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "i-see-stars",
+   "title": "Orange Conference · I See Stars",
+   "year": 2024,
+   "placeholder": false,
+   "tags": {
+    "stages": 5,
+    "animation": 5,
+    "motion": 4,
+    "music": 3,
+    "panels": 4,
+    "design": 3
+   },
+   "title_en": "Orange Conference · I See Stars",
+   "text": "Uma animação de 12 minutos, sincronizada com a música, para um show ao vivo de coral infantil na Orange Conference 2024, feita do zero em 10 dias. Montei e liderei um time de 8 pessoas, além de construir eu mesma a cena final, ridiculamente complexa.",
+   "text_en": "A 12-minute, music-synced animation for a live children's choir concert at Orange Conference 2024, made from scratch in 10 days. I built and led a team of 8 people, and built the ridiculously complex final scene myself.",
+   "images": [
+    "content/projects/i-see-stars/images/cena-final.gif",
+    "content/projects/i-see-stars/images/slide-068.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/i-see-stars/videos/final.mp4",
+     "poster": "content/projects/i-see-stars/videos/final.jpg",
+     "title": "I See Stars · render final",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/i-see-stars/videos/palco.mp4",
+     "poster": "content/projects/i-see-stars/videos/palco.jpg",
+     "title": "Composição no palco",
+     "w": 960,
+     "h": 398
+    }
+   ],
+   "cover": "content/projects/i-see-stars/images/capa.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "my-disney-influences",
+   "title": "My Disney Influences · vídeo currículo",
+   "year": 2022,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "animation": 3,
+    "motion": 3,
+    "illustration": 2
+   },
+   "title_en": "My Disney Influences · video résumé",
+   "text": "Usando as ferramentas disponíveis para contar uma história: um vídeo currículo, por que não?",
+   "text_en": "Using the tools at hand to tell a story: a video résumé, why not?",
+   "images": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "rX942MUJJ5s",
+     "url": "https://www.youtube.com/watch?v=rX942MUJJ5s",
+     "title": "MY DISNEY INFLUENCES Rosana Riedel",
+     "thumbnail": "https://i.ytimg.com/vi/rX942MUJJ5s/hqdefault.jpg"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "rio-carnaval",
+   "title": "Rio Carnaval · Branding",
+   "year": 2022,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "art-direction": 3,
+    "design": 5,
+    "mko": 2,
+    "visual-identity": 4
+   },
+   "title_en": "Rio Carnaval · Branding",
+   "text": "Especialista de motion no branding do Rio Carnaval, premiado com um Leão de Ouro em Cannes 2022. Criei o primeiro vídeo de apresentação do conceito para os executivos, ajudando a construir a narrativa que liga a ideia original ao produto final de branding.\nhttps://tatil.com.br/pt-br/cases/rio-carnaval-2022\nhttps://www.andreburnier.com/project/riocarnaval\n",
+   "text_en": "Motion specialist on the Rio Carnaval branding, awarded a Gold Lion at Cannes 2022. I created the first video presenting the concept to the executives, helping build the story that connects the original idea to the final branding.\nhttps://tatil.com.br/pt-br/cases/rio-carnaval-2022\nhttps://www.andreburnier.com/project/riocarnaval",
+   "images": [
+    "content/projects/rio-carnaval/images/slide-061.png",
+    "content/projects/rio-carnaval/images/slide-062.png",
+    "content/projects/rio-carnaval/images/slide-063.png",
+    "content/projects/rio-carnaval/images/slide-064.png",
+    "content/projects/rio-carnaval/images/slide-065.png",
+    "content/projects/rio-carnaval/images/slide-066.png",
+    "content/projects/rio-carnaval/images/slide-067.png"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "aO_YlT0-wrE",
+     "url": "https://youtu.be/aO_YlT0-wrE",
+     "title": "Rio Carnaval · vídeo oficial"
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/rio-carnaval/videos/apresentacao.mp4",
+     "poster": "content/projects/rio-carnaval/videos/apresentacao.jpg",
+     "title": "Apresentação do conceito",
+     "start": 15,
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/rio-carnaval/videos/mko-meme.mp4",
+     "poster": "content/projects/rio-carnaval/videos/mko-meme.jpg",
+     "title": "Making of",
+     "mko": true,
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 5,
+   "award": "Leão de Ouro · Cannes Lions 2022",
+   "award_en": "Gold Lion · Cannes Lions 2022",
+   "look": "",
+   "links": [
+    {
+     "text": "Behance",
+     "url": "https://www.behance.net/gallery/142681547/Rio-Carnaval"
+    },
+    {
+     "text": "Tátil",
+     "url": "https://tatil.com.br/pt-br/cases/rio-carnaval-2022"
+    },
+    {
+     "text": "Andre Burnier",
+     "url": "https://www.andreburnier.com/project/riocarnaval"
+    }
+   ]
+  },
+  {
+   "slug": "tiro-no-escuro",
+   "title": "Um Tiro no Escuro",
+   "year": 2022,
+   "placeholder": false,
+   "tags": {
+    "feature-films": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 3
+   },
+   "title_en": "A Shot in the Dark",
+   "text": "Documentário em longa-metragem, exibido no Festival do Rio 2022 e disponível no Globoplay. Fiz o motion design.\n\nO desafio: gráficos e informações precisos em cada quadro, tratando os dados com muito cuidado (o tema é político e sensível) sem perder a identidade visual. A parte boa: ver o próprio nome grandão na tela do cinema :)",
+   "text_en": "Feature documentary, shown at the Rio Film Festival 2022 and streaming on Globoplay. I did the motion design.\n\nThe challenge: precise graphs and data in every single frame, handled with extreme care given the sensitive political subject, while keeping the visual identity. The best part: seeing my name on the big screen :)",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/tiro-no-escuro/videos/reel.mp4",
+     "poster": "content/projects/tiro-no-escuro/videos/reel.jpg",
+     "title": "Reel",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/tiro-no-escuro/videos/graficos.mp4",
+     "poster": "content/projects/tiro-no-escuro/videos/graficos.jpg",
+     "title": "Gráficos",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/tiro-no-escuro/videos/viela.mp4",
+     "poster": "content/projects/tiro-no-escuro/videos/viela.jpg",
+     "title": "Compra ilegal · viela",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb-1000-bracos",
+   "title": "BBB · A dança dos mil braços",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "dance": 5,
+    "performing-arts": 4,
+    "tv": 3,
+    "bbb": 3,
+    "panels": 3
+   },
+   "title_en": "BBB · The thousand-arms dance",
+   "text": "O diretor do BBB pediu essa dança para o telão de LED de uma festa, e não achamos material pronto. A solução foi criar do zero: estudei a dança e, com uma ajudinha da maquiagem e do figurino do BBB, dirigi minha própria filmagem dançando. Depois foram keying, fundos e composição, tudo em uns 3 dias.",
+   "text_en": "BBB's director asked for this dance on the party's LED screen, and there was no proper footage online. So we made it from scratch: I studied the dance and, with a little help from BBB's makeup and costume team, directed my own shoot while dancing. Then keying, backgrounds and compositing, all in about 3 days.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-1000-bracos/videos/danca-2.mp4",
+     "poster": "content/projects/bbb-1000-bracos/videos/danca-2.jpg",
+     "title": "Dança 2",
+     "w": 720,
+     "h": 1280
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-1000-bracos/videos/danca-1.mp4",
+     "poster": "content/projects/bbb-1000-bracos/videos/danca-1.jpg",
+     "title": "Dança 1",
+     "w": 480,
+     "h": 848
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-1000-bracos/videos/danca-3.mp4",
+     "poster": "content/projects/bbb-1000-bracos/videos/danca-3.jpg",
+     "title": "Dança 3",
+     "w": 480,
+     "h": 848
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-1000-bracos/videos/story-tiago-leifert.mp4",
+     "poster": "content/projects/bbb-1000-bracos/videos/story-tiago-leifert.jpg",
+     "title": "Story do Tiago Leifert",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "grid",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "loreal",
+   "title": "L'Oréal · La Roche-Posay",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "advertising": 3,
+    "design": 3,
+    "performing-arts": 2,
+    "voice-acting": 4
+   },
+   "title_en": "L'Oréal · La Roche-Posay",
+   "text": "Motion design e locução para La Roche-Posay (L'Oréal).",
+   "text_en": "Motion design and voice-over for La Roche-Posay (L'Oréal).",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/loreal/videos/effaclar.mp4",
+     "poster": "content/projects/loreal/videos/effaclar.jpg",
+     "title": "Effaclar · refil",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/loreal/videos/salicyli.mp4",
+     "poster": "content/projects/loreal/videos/salicyli.jpg",
+     "title": "Salicyli · pack reveal",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "mcdonalds",
+   "title": "McDonald's",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "art-direction": 4,
+    "motion": 4,
+    "advertising": 3,
+    "design": 3,
+    "performing-arts": 2,
+    "voice-acting": 4
+   },
+   "title_en": "McDonald's",
+   "text": "Locução, direção de arte e motion para o McDonald's.",
+   "text_en": "Voice talent, art direction and motion for McDonald's.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/mcdonalds/videos/gomc.mp4",
+     "poster": "content/projects/mcdonalds/videos/gomc.jpg",
+     "title": "McDonald's",
+     "w": 1080,
+     "h": 1080
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "vtex-io",
+   "title": "VTEX IO",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "art-direction": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 4,
+    "advertising": 2
+   },
+   "title_en": "VTEX IO",
+   "text": "Direção de arte e motion para a VTEX.",
+   "text_en": "Art direction and motion for VTEX.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/vtex-io/videos/vtex-io.mp4",
+     "poster": "content/projects/vtex-io/videos/vtex-io.jpg",
+     "title": "VTEX IO",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "vtex-ipo",
+   "title": "VTEX · Teaser do IPO",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "feature-films": 3,
+    "art-direction": 4,
+    "motion": 5,
+    "design": 3,
+    "advertising": 3
+   },
+   "title_en": "VTEX · IPO teaser",
+   "text": "Direção de arte e motion para o teaser da VTEX na época do IPO. Os gráficos animados do filme contém dados sensíveis que não podem ser mostrados aqui.",
+   "text_en": "Art direction and motion for VTEX's IPO teaser. All graphs have sensitive data that can't be displayed here.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/vtex-ipo/videos/taurus-teaser.mp4",
+     "poster": "content/projects/vtex-ipo/videos/taurus-teaser.jpg",
+     "title": "VTEX · Taurus teaser",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "xp-inc",
+   "title": "XP Inc.",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "advertising": 5,
+    "motion": 4,
+    "mko": 3,
+    "design": 3
+   },
+   "title_en": "XP Inc.",
+   "text": "Motion e VFX para campanha da XP Inc., com o making of da filmagem em chroma.",
+   "text_en": "Motion and VFX for an XP Inc. campaign, plus the making of the chroma-key shoot.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/xp-inc/videos/xp-inc.mp4",
+     "poster": "content/projects/xp-inc/videos/xp-inc.jpg",
+     "title": "XP Inc.",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/xp-inc/videos/xp-mko.mp4",
+     "poster": "content/projects/xp-inc/videos/xp-mko.jpg",
+     "title": "Making of · chroma",
+     "mko": true,
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb20-identidade",
+   "title": "BBB · Identidade visual (BBB19–21)",
+   "year": 2020,
+   "placeholder": false,
+   "tags": {
+    "bbb": 5,
+    "design": 5,
+    "tv": 5,
+    "motion": 4,
+    "art-direction": 4,
+    "panels": 3,
+    "visual-identity": 5
+   },
+   "title_en": "BBB · Visual identity (BBB19–21)",
+   "text": "Criei o redesign completo da identidade visual do Big Brother Brasil, estreado no BBB20 com enorme sucesso, e fui responsável pelo guia e pelos assets do BBB21. Foi a temporada do recorde no Guinness: mais de 1,5 bilhão de votos.\n\nAntes disso, no BBB19, a transição do visual \"hubs de tecnologia\" para uma identidade Pop Bold, e a identidade do casting. Também: conceitos de produtos da marca.",
+   "text_en": "I created the full redesign of Big Brother Brasil's visual identity, premiered on BBB20 to huge success, and was responsible for the guidelines and assets for BBB21. That season set a Guinness World Record: 1.5+ billion votes.\n\nBefore that, on BBB19, the shift from the \"technology hubs\" look to a Pop Bold identity, plus the casting identity. Also: product design concepts for the brand.",
+   "images": [
+    "content/projects/bbb20-identidade/images/slide-035.gif",
+    "content/projects/bbb20-identidade/images/slide-046.gif",
+    "content/projects/bbb20-identidade/images/slide-107.gif",
+    "content/projects/bbb20-identidade/images/slide-102.jpg",
+    "content/projects/bbb20-identidade/images/slide-094.jpg",
+    "content/projects/bbb20-identidade/images/slide-097.jpg",
+    "content/projects/bbb20-identidade/images/slide-098.jpg",
+    "content/projects/bbb20-identidade/images/slide-017.png",
+    "content/projects/bbb20-identidade/images/slide-019.jpg",
+    "content/projects/bbb20-identidade/images/slide-018.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb20-identidade/videos/id-visual.mp4",
+     "poster": "content/projects/bbb20-identidade/videos/id-visual.jpg",
+     "title": "BBB20 · identidade visual",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "content/projects/bbb20-identidade/images/capa-bbb20.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 5,
+   "award": "Recorde mundial no Guinness",
+   "award_en": "Guinness World Record",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb20-nao-toque",
+   "title": "BBB20 · Não Toque: exposição de arte",
+   "year": 2020,
+   "placeholder": false,
+   "tags": {
+    "bbb": 4,
+    "illustration": 4,
+    "visual-arts": 5,
+    "tv": 4,
+    "mko": 3,
+    "motion": 3,
+    "art-direction": 2,
+    "design": 2
+   },
+   "title_en": "BBB20 · Don't Touch: art exhibition",
+   "text": "Nosso trabalho mais icônico, na temporada mais famosa do programa mais famoso do Brasil: os participantes do BBB retratados como obras de arte famosas. Numa época sem I.A. para ajudar, só talento puro. Foi ao ar na época do recorde de 1,5 bilhão de votos e gerou incontáveis menções nas redes.\n\nNas imagens: o processo do Picasso (Larica, 2020 × Guernica, 1937), making of e tweets.",
+   "text_en": "Our most iconic work, in the most famous season of the most famous TV show in Brazil: the BBB housemates portrayed as famous works of art. No A.I. to help back then, just pure talent. It aired around the 1.5-billion-vote world record and got countless social media mentions.\n\nIn the images: the Picasso process (Larica, 2020 × Guernica, 1937), making of and tweets.",
+   "images": [
+    "content/projects/bbb20-nao-toque/images/slide-036.png",
+    "content/projects/bbb20-nao-toque/images/slide-037.gif",
+    "content/projects/bbb20-nao-toque/images/slide-038.png",
+    "content/projects/bbb20-nao-toque/images/slide-039.png",
+    "content/projects/bbb20-nao-toque/images/slide-040.jpg",
+    "content/projects/bbb20-nao-toque/images/slide-041.jpg",
+    "content/projects/bbb20-nao-toque/images/slide-042.jpg",
+    "content/projects/bbb20-nao-toque/images/slide-044.jpg",
+    "content/projects/bbb20-nao-toque/images/slide-043.jpg",
+    "content/projects/bbb20-nao-toque/images/slide-045.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb20-nao-toque/videos/nao-toque.mp4",
+     "poster": "content/projects/bbb20-nao-toque/videos/nao-toque.jpg",
+     "title": "Não Toque · exposição de arte",
+     "w": 1706,
+     "h": 960
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "cultura-inglesa",
+   "title": "Cultura Inglesa",
+   "year": 2020,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "advertising": 3,
+    "design": 3
+   },
+   "title_en": "Cultura Inglesa",
+   "text": "Motion design para a Cultura Inglesa.",
+   "text_en": "Motion design for Cultura Inglesa.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/cultura-inglesa/videos/todos-os-publicos.mp4",
+     "poster": "content/projects/cultura-inglesa/videos/todos-os-publicos.jpg",
+     "title": "Cultura Inglesa · Todos os públicos",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 1,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb-estudio-virtual",
+   "title": "BBB · Estúdio virtual",
+   "year": 2019,
+   "placeholder": false,
+   "tags": {
+    "tv": 4,
+    "motion": 4,
+    "stages": 3,
+    "scenography": 3,
+    "bbb": 3
+   },
+   "title_en": "BBB · Virtual studio",
+   "text": "Cenografia digital e efeitos para o estúdio virtual do Big Brother Brasil.",
+   "text_en": "Digital scenography and effects for Big Brother Brasil's virtual studio.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-estudio-virtual/videos/dancinha.mp4",
+     "poster": "content/projects/bbb-estudio-virtual/videos/dancinha.jpg",
+     "title": "Estúdio virtual · dancinha",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-estudio-virtual/videos/cubo.mp4",
+     "poster": "content/projects/bbb-estudio-virtual/videos/cubo.jpg",
+     "title": "Estúdio virtual · cubo",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-estudio-virtual/videos/dia-errado.mp4",
+     "poster": "content/projects/bbb-estudio-virtual/videos/dia-errado.jpg",
+     "title": "Efeito · dia errado",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "Motion-Design-Financial-Times-Series",
+   "title": "Financial Times · The Future of Capital",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "financial-times": 5,
+    "motion": 5,
+    "animation": 5,
+    "art-direction": 4,
+    "design": 4
+   },
+   "title_en": "Financial Times · The Future of Capital",
+   "text": "Direção de arte e motion design para a série de vídeos The Future of Capital, do Financial Times (Londres). Freelance, 2017–2018.\n\nO desafio: transformar conteúdo técnico e denso em algo leve e gostoso de assistir, representando os gráficos com precisão sem perder a beleza.",
+   "text_en": "Art direction and motion design for The Future of Capital, a video series by the Financial Times (London). Freelance, 2017–2018.\n\nThe challenge: turning dense, technical content into something fresh and easy to watch, keeping every graph accurate without losing the looks.",
+   "images": [
+    "content/projects/Motion-Design-Financial-Times-Series/images/FT-gif.gif"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "HL7lh-Jyo5Q",
+     "url": "https://www.youtube.com/watch?v=HL7lh-Jyo5Q",
+     "title": "How US businesses lost faith in globalisation",
+     "thumbnail": "https://i.ytimg.com/vi/HL7lh-Jyo5Q/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "7LDdmU9bGpg",
+     "url": "https://www.youtube.com/watch?v=7LDdmU9bGpg",
+     "title": "The Death of Cash: an ancient technology on the way out?",
+     "thumbnail": "https://i.ytimg.com/vi/7LDdmU9bGpg/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "RAT5GZ7waSY",
+     "url": "https://www.youtube.com/watch?v=RAT5GZ7waSY",
+     "title": "Cybercrime: how safe is our money in a cashless world?",
+     "thumbnail": "https://i.ytimg.com/vi/RAT5GZ7waSY/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "Q19k6V9p0XE",
+     "url": "https://www.youtube.com/watch?v=Q19k6V9p0XE",
+     "title": "China’s corporate debt addiction: bond defaults spell trouble",
+     "thumbnail": "https://i.ytimg.com/vi/Q19k6V9p0XE/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "1bMemm0pf3c",
+     "url": "https://www.youtube.com/watch?v=1bMemm0pf3c",
+     "title": "The geopolitics of trade: who is winning?",
+     "thumbnail": "https://i.ytimg.com/vi/1bMemm0pf3c/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "qlAkpY7DjA4",
+     "url": "https://www.youtube.com/watch?v=qlAkpY7DjA4",
+     "title": "The rise of robot currency traders: what does this mean for humans?",
+     "thumbnail": "https://i.ytimg.com/vi/qlAkpY7DjA4/hqdefault.jpg"
+    },
+    {
+     "platform": "youtube",
+     "id": "Oo8_tdjkVyM",
+     "url": "https://www.youtube.com/watch?v=Oo8_tdjkVyM",
+     "title": "The fall of King Dollar",
+     "thumbnail": "https://i.ytimg.com/vi/Oo8_tdjkVyM/hqdefault.jpg"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "grid",
+   "rows": [
+    2,
+    3,
+    2
+   ],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb-efeitos-visuais",
+   "title": "Big Brother Brasil · VTs",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "bbb": 5,
+    "reality-shows": 4,
+    "tv": 5,
+    "motion": 4,
+    "animation": 3
+   },
+   "title_en": "Big Brother Brasil · VTs",
+   "text": "VTs do Big Brother Brasil 2017 e 2018: motion design, efeitos visuais e storytelling na tela durante toda a temporada. Fiz parte do BBB de 2016 a 2021 (e em 2011), de designer a líder de equipe.",
+   "text_en": "Big Brother Brasil 2017 and 2018 VTs: motion design, visual effects and on-screen storytelling for the whole season. I was part of BBB from 2016 to 2021 (and in 2011), from designer to team leader.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb17-super-pedro-world.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb17-super-pedro-world.jpg",
+     "title": "BBB17 · Super Pedro World",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb17-confination.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb17-confination.jpg",
+     "title": "BBB17 · Confination",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-criaturas-noturnas.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-criaturas-noturnas.jpg",
+     "title": "BBB18 · Criaturas noturnas",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-la-casa-dos-pasteis.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-la-casa-dos-pasteis.jpg",
+     "title": "BBB18 · La Casa dos Pastéis",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-parodias.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-parodias.jpg",
+     "title": "BBB18 · Paródias de programas",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-trio-mandinga.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-trio-mandinga.jpg",
+     "title": "BBB18 · Trio Mandinga",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-goiabada.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-goiabada.jpg",
+     "title": "BBB18 · Goiabada",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-kaysan.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-kaysan.jpg",
+     "title": "BBB18 · Kaysan",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-primos.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-primos.jpg",
+     "title": "BBB18 · Primos",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/bbb-efeitos-visuais/videos/bbb18-jessica.mp4",
+     "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-jessica.jpg",
+     "title": "BBB18 · Jéssica",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "grid",
+   "rows": [
+    3,
+    4,
+    3
+   ],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb-social-media",
+   "title": "BBB · Feed de redes sociais",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "bbb": 4,
+    "panels": 4,
+    "design": 4,
+    "tv": 3,
+    "motion": 2
+   },
+   "title_en": "BBB · Social media feed",
+   "text": "Fiz parte da equipe que criou e desenhou o primeiro sistema de redes sociais do BBB, exibido no painel de LED principal da casa: dinheiro dos participantes, \"curtidômetro\", consumo de água, contagem para a final, vídeos e fotos feitos pelos participantes, mensagens e mais.",
+   "text_en": "I was part of the team that created and designed BBB's first social media system, shown on the house's main LED panel: housemates' money, a \"like-o-meter\", water consumption, the countdown to the finale, videos and photos shot by the housemates, messages and more.",
+   "images": [
+    "content/projects/bbb-social-media/images/slide-047.jpg",
+    "content/projects/bbb-social-media/images/slide-048.jpg",
+    "content/projects/bbb-social-media/images/slide-049.jpg",
+    "content/projects/bbb-social-media/images/slide-050.jpg",
+    "content/projects/bbb-social-media/images/slide-051.jpg",
+    "content/projects/bbb-social-media/images/slide-052.jpg",
+    "content/projects/bbb-social-media/images/slide-053.gif"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "bbb-teloes",
+   "title": "BBB18 & 19 · Telões e storytelling na tela",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "bbb": 4,
+    "panels": 5,
+    "motion": 4,
+    "tv": 4,
+    "scenography": 3,
+    "stages": 2
+   },
+   "title_en": "BBB18 & 19 · LED screens & on-screen storytelling",
+   "text": "BBB18 e 19: líder de equipe, motion e cenografia digital. Responsável pelo conteúdo dos painéis de LED e pela arte e animação do storytelling na tela durante a temporada inteira.",
+   "text_en": "BBB18 and 19: team leader, motion and digital scenography. Responsible for the LED panel content and the on-screen storytelling art and animation for the entire season.",
+   "images": [
+    "content/projects/bbb-teloes/images/slide-025.jpg",
+    "content/projects/bbb-teloes/images/slide-032.jpg",
+    "content/projects/bbb-teloes/images/slide-033.jpg",
+    "content/projects/bbb-teloes/images/slide-034.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "mocap-bbb",
+   "title": "BBB · Motion capture",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "mocap": 5,
+    "tv": 4,
+    "performing-arts": 3,
+    "visual-arts": 3,
+    "bbb": 3,
+    "animation": 3
+   },
+   "title_en": "BBB · Motion capture",
+   "text": "Animações com captura de movimento para o Big Brother Brasil.",
+   "text_en": "Motion-capture animation for Big Brother Brasil.",
+   "images": [
+    "content/projects/mocap-bbb/images/slide-091.jpg",
+    "content/projects/mocap-bbb/images/slide-090.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/mocap-bbb/videos/mocap-1.mp4",
+     "poster": "content/projects/mocap-bbb/videos/mocap-1.jpg",
+     "title": "Motion capture 1",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/mocap-bbb/videos/mocap-2.mp4",
+     "poster": "content/projects/mocap-bbb/videos/mocap-2.jpg",
+     "title": "Motion capture 2",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "the-voice",
+   "title": "The Voice Brasil & The Voice Kids",
+   "year": 2018,
+   "placeholder": false,
+   "tags": {
+    "stages": 5,
+    "panels": 4,
+    "motion": 5,
+    "tv": 5,
+    "music": 3
+   },
+   "title_en": "The Voice Brasil & The Voice Kids",
+   "text": "Motion design para os números musicais do The Voice Brasil: composição para vários painéis de LED no palco. Trabalhei em 5 temporadas, entre a versão regular e a Kids. Na final do The Voice de 2014 e no The Voice Kids, também branding + motion.",
+   "text_en": "Motion design for The Voice Brasil's musical acts: compositions across multiple LED panels on stage. I worked on 5 seasons, regular and Kids. For the 2014 finale and The Voice Kids, also branding + motion.",
+   "images": [
+    "content/projects/the-voice/images/logo-the-voice-kids.jpg",
+    "content/projects/the-voice/images/slide-011.gif",
+    "content/projects/the-voice/images/slide-012.gif",
+    "content/projects/the-voice/images/slide-014.jpg",
+    "content/projects/the-voice/images/slide-015.gif",
+    "content/projects/the-voice/images/slide-016.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "I7zJc0TtlI0",
+     "url": "https://www.youtube.com/watch?v=I7zJc0TtlI0",
+     "title": "Claudia Leitte, Pepeu Gomes, Lui Medeiros - Smooth | The Voice Brasil 3",
+     "thumbnail": "https://i.ytimg.com/vi/I7zJc0TtlI0/hqdefault.jpg"
+    }
+   ],
+   "cover": "content/projects/the-voice/images/capa-the-voice-kids.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "Indicado ao Emmy Internacional (The Voice Kids)",
+   "award_en": "International Emmy nominee (The Voice Kids)",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "Motion-Design",
+   "title": "Demo Reel 2017",
+   "year": 2017,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "animation": 4,
+    "advertising": 3,
+    "design": 4,
+    "tv": 3,
+    "demo-reel": 5
+   },
+   "title_en": "Demo Reel 2017",
+   "text": "DEMOREEL 2017\n\nAnimação vencedora do concurso INSERT/PLENTY\n\r\nTema: \"Brasil♥Argentina\"\n\r\n BRASIL ♥ ARGENTINA ♥ BRASIL from Rosana Riedel on Vimeo.\n\nAncine\n\r\nCampanha de valorização do conteúdo audiovisual brasileiro\n\nO GLOBO\n\r\nRock in Rio 2015\n\nO GLOBO RIR 2015 from Kombat Films on Vimeo.\n\nVinhetas GNT\n\r\nSanta Ajuda / Decora / Socorro, Meu Filho Não Come\n\r\n Vinhetas Decora, Socorro meu filho não come, Santa Ajuda - GNT from Koi Factory on Vimeo.\n\nPUC PR \n\r\nP de Possibilidades\n\r\n P de Possibilidades. P de Pós PUC-PR. from Koi Factory on Vimeo.\n\nVinheta INSERT\n\r\nEvento de design realizado no Rio de Janeiro em Setembro 2012\n\r\n INSERT from INSERT on Vimeo.\n\nA new design conference is coming to Rio.\n\r\nIn September, Rio de Janeiro will host Insert, a design conference which aims to establish its relationship with art, technology, fashion and film.\n\r\nPALESTRANTES // SPEAKERS:\n\r\n• Pablo Alfieri // Plenty (AR)\n\r\n• Claudio Peralta // Conspiração Filmes (BR)\n\r\n• Eike König // Hort (ALE)\n\r\n• André Stolarski // Tecnopop (BR)\n\r\n• Joshua Davis (EUA)\n\r\n• Tátil Design (BRA)\n\r\n• Thomas Manss (UK)\n\r\n• Aaron Duffy // 1stAveMachine (EUA)\n\r\nWWW.INSERTBRASIL.COM\n\r\nCréditos:\n\r\nDesign: Uno de Oliveira e Rosana Riedel\n\r\nEdição/Motion: Uno de Oliveira\n\r\nIluminação: Ivan Dutra\n\r\nMontagem: Rosana Riedel e Letícia Bruni\n\r\nFilmado com Canon T3i\n\nMAKING OF\n\r\n MKO from INSERT on Vimeo.\n\nMaterial gráfico produzido com a arte para o INSERT\n\n0",
+   "text_en": "",
+   "images": [
+    "content/projects/Motion-Design/images/563872_368458369894759_2009682720_n.jpg",
+    "content/projects/Motion-Design/images/chamada_2o_lote.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "64ircs9SARY",
+     "url": "https://www.youtube.com/watch?v=64ircs9SARY",
+     "title": "DEMO REEL 2017",
+     "thumbnail": "https://i.ytimg.com/vi/64ircs9SARY/hqdefault.jpg"
+    },
+    {
+     "platform": "vimeo",
+     "id": "71086690",
+     "url": "https://vimeo.com/71086690",
+     "title": "BRASIL ♥ ARGENTINA ♥ BRASIL",
+     "thumbnail": "https://i.vimeocdn.com/video/444602152-e1b37574e2713c5896436c21a3a5aca7217ecdb448bbe61ac37f0f9a3e3fae5e-d_640?region=us"
+    },
+    {
+     "platform": "vimeo",
+     "id": "84778376",
+     "url": "https://vimeo.com/84778376",
+     "title": "P de Possibilidades. P de Pós PUC-PR.",
+     "thumbnail": "https://i.vimeocdn.com/video/461823421-cdcf626ed92b351b70aa49d42d8e347570e249f804fccecd7ccd2ca3436a6759-d_295x166?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": [
+    {
+     "text": "Kombat Films",
+     "url": "https://vimeo.com/kombatfilms"
+    },
+    {
+     "text": "Koi Factory",
+     "url": "https://vimeo.com/koifactory"
+    },
+    {
+     "text": "INSERT",
+     "url": "http://vimeo.com/insertbrasil"
+    }
+   ]
+  },
+  {
+   "slug": "bbb-2016-cenografia",
+   "title": "Big Brother Brasil · Cenografia",
+   "year": 2016,
+   "placeholder": false,
+   "tags": {
+    "scenography": 5,
+    "bbb": 4,
+    "stages": 4,
+    "design": 3,
+    "tv": 3,
+    "panels": 3
+   },
+   "title_en": "Big Brother Brasil · Set design",
+   "text": "BBB16: cenografia. Gráficos para o espaço, a atmosfera e o ambiente físico da casa: provas, festas e ações de marca. Exemplo: a festa da Floresta dos Elfos, com painéis gigantes impressos criados no Photoshop para vestir as paredes e os móveis.\n\nBBB17: a transição da cenografia impressa para os painéis de LED, com a prévia 3D das 7 combinações de telas para um evento da FIAT.",
+   "text_en": "BBB16: set design. Graphics for the house's spaces, atmosphere and physical environment: games, parties and branded events. For example, the Mythical Elf Forest party, with huge printed panels made in Photoshop to dress the walls and furniture.\n\nBBB17: the shift from printed to LED-panel scenography, including a 3D preview of all 7 screen combinations for a FIAT event.",
+   "images": [
+    "content/projects/bbb-2016-cenografia/images/slide-020.png",
+    "content/projects/bbb-2016-cenografia/images/slide-083.png",
+    "content/projects/bbb-2016-cenografia/images/slide-022.jpg",
+    "content/projects/bbb-2016-cenografia/images/slide-021.png",
+    "content/projects/bbb-2016-cenografia/images/slide-023.png",
+    "content/projects/bbb-2016-cenografia/images/slide-086.jpg",
+    "content/projects/bbb-2016-cenografia/images/slide-087.jpg",
+    "content/projects/bbb-2016-cenografia/images/slide-082.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "EXPO-Milano-2015",
+   "title": "Pavilhão do Brasil · EXPO Milano 2015",
+   "year": 2015,
+   "placeholder": false,
+   "tags": {
+    "art-direction": 5,
+    "panels": 5,
+    "motion": 4,
+    "design": 5,
+    "scenography": 3
+   },
+   "title_en": "Brazil Pavilion · EXPO Milano 2015",
+   "text": "Direção de arte e supervisão de motion e conteúdo para o Pavilhão do Brasil na Feira Mundial de Milão, ao lado da ApexBrasil.\n\nUm videowall de 2 m × 56,4 m (nunca feito antes), 22 telas de back projection com sensor de movimento e 5 × 5 bancadas de conteúdo. Além da direção de arte, casting e filmagem, criei todo o conteúdo visual e coordenei um time de motion designers.",
+   "text_en": "Art direction plus motion and content supervision for Brazil's Pavilion at the Milan World Fair, alongside ApexBrasil.\n\nA 2 m × 56.4 m videowall (never done before), 22 motion-sensing back-projection screens and 5 × 5 content stations. Besides art direction, casting and shooting, I created every piece of visual content and led a team of motion designers.",
+   "images": [
+    "content/projects/EXPO-Milano-2015/images/slide-056.png",
+    "content/projects/EXPO-Milano-2015/images/slide-055.png",
+    "content/projects/EXPO-Milano-2015/images/slide-059.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "vaCAkTjNrw8",
+     "url": "https://www.youtube.com/watch?v=vaCAkTjNrw8",
+     "title": "A PARTICIPAÇÃO BRASILEIRA NA EXPO MILÃO",
+     "thumbnail": "https://i.ytimg.com/vi/vaCAkTjNrw8/hqdefault.jpg"
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/EXPO-Milano-2015/videos/wall-diversidade.mp4",
+     "poster": "content/projects/EXPO-Milano-2015/videos/wall-diversidade.jpg",
+     "title": "Videowall · Diversidade",
+     "w": 1920,
+     "h": 468
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/EXPO-Milano-2015/videos/lab.mp4",
+     "poster": "content/projects/EXPO-Milano-2015/videos/lab.jpg",
+     "title": "Lab",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/EXPO-Milano-2015/videos/videowall-54m.mp4",
+     "poster": "content/projects/EXPO-Milano-2015/videos/videowall-54m.jpg",
+     "title": "Videowall de 54 m",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/EXPO-Milano-2015/videos/videowall-comp.mp4",
+     "poster": "content/projects/EXPO-Milano-2015/videos/videowall-comp.jpg",
+     "title": "Videowall · composição",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "platform": "file",
+     "src": "content/projects/EXPO-Milano-2015/videos/formas-verdeamarelo.mp4",
+     "poster": "content/projects/EXPO-Milano-2015/videos/formas-verdeamarelo.jpg",
+     "title": "Formas orgânicas",
+     "w": 1920,
+     "h": 68
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 5,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": [
+    {
+     "text": "Brasil EXPO Oficial",
+     "url": "http://www.brasilexpo2015.com/"
+    },
+    {
+     "text": "Conteúdos Diversos + Bioma Produções",
+     "url": "http://convergecom.com.br/telaviva/06/05/2015/conteudos-diversos-integra-multiplataformas-no-pavilhao-brasil-da-expo-milano/?noticiario=TL&__akacao=2385685&__akcnt=947d9f6d&__akvkey=3906&utm_source=akna&utm_medium=email&utm_campaign=TELA+VIVA+News+-+07%2F05%2F2015+21%3A00#.VUyl445Vikp"
+    },
+    {
+     "text": "Gizmag's top 10 pavilions from EXPO 2015",
+     "url": "http://www.gizmag.com/top-10-best-pavilions-expo-2015-milan/38092/"
+    },
+    {
+     "text": "Público elege pavilhão do Brasil como o mais divertido na Expo",
+     "url": "http://blogs.oglobo.globo.com/milao/post/publico-elege-pavilhao-do-brasil-como-mais-divertido-na-expo-566438.html"
+    },
+    {
+     "text": "Premiados – Pavilhão do Brasil – Expo Milão 2015",
+     "url": "http://concursosdeprojeto.org/2014/01/27/premiados-pavilhao-do-brasil-expo-milao-2015/"
+    },
+    {
+     "text": "Studio Arthur Casas vence concurso Pavilhão do Brasil na Expo Milão 2015",
+     "url": "http://www.iab.org.br/noticias/studio-arthur-casas-vence-concurso-pavilhao-do-brasil-na-expo-milao-2015"
+    },
+    {
+     "text": "Pavilhão Brasil na EXPO 2015 Destaca projeto desenvolvido pelo IFPB",
+     "url": "http://www.ifpb.edu.br/reitoria/noticias/2015/10/pavilhao-brasil-na-expo-milao-2015-destaca-projeto-desenvolvido-pelo-ifpb/?searchterm=None"
+    },
+    {
+     "text": "Portal Radar - EXPO Milano 2015",
+     "url": "http://portalradar.com.br/category/expo-milao-2015/"
+    }
+   ]
+  },
+  {
+   "slug": "mko-malhacao",
+   "title": "Making of · Efeitos Visuais de Malhação 2014/15",
+   "year": 2015,
+   "placeholder": false,
+   "tags": {
+    "mko": 5,
+    "tv": 4,
+    "motion": 3
+   },
+   "title_en": "Making of · Malhação 2014/15 visual effects",
+   "text": "Making of dos efeitos visuais da novela Malhação 2014/15, na Rede Globo.",
+   "text_en": "Making of the visual effects for the TV series Malhação 2014/15, at Rede Globo.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "118871181",
+     "url": "https://vimeo.com/118871181",
+     "title": "MKO Efeitos Visuais - Malhação 2014/15",
+     "thumbnail": "https://i.vimeocdn.com/video/506012774-a78b87753f79f6bd445d8169f200e4f535253e902028ca11d10b7c00c6c8ae13-d_1280?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "oglobo-rock-in-rio-2015",
+   "title": "O Globo · Rock in Rio 2015",
+   "year": 2015,
+   "placeholder": false,
+   "tags": {
+    "advertising": 5,
+    "motion": 4,
+    "animation": 3,
+    "design": 3,
+    "music": 2
+   },
+   "title_en": "O Globo · Rock in Rio 2015",
+   "text": "Filme publicitário do jornal O Globo para o Rock in Rio 2015, produzido pela Kombat Films.",
+   "text_en": "Commercial for O Globo newspaper for Rock in Rio 2015, produced by Kombat Films.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "142315147",
+     "url": "https://vimeo.com/142315147",
+     "title": "O GLOBO RIR 2015",
+     "thumbnail": "https://i.vimeocdn.com/video/539568749-0dda82880d27adfe638a643fe434e09fa601a2831bb281b9e85f79268423cb0e-d_640?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "Bettersweet",
+   "title": "Bettersweet",
+   "year": 2014,
+   "placeholder": false,
+   "tags": {
+    "album-art": 5,
+    "illustration": 4,
+    "design": 3,
+    "music": 2
+   },
+   "title_en": "",
+   "text": "Projeto de graduação em Desenho Industrial - Hab. Programação Visual / UFRJ - 2014\n\r\nProf. orientadora: Nair de Paula / PVDI\n\r\nCoorientador: Daniel Moura\n\r\n*\n\r\nNeste projeto foram desenvolvidos naming para a banda, logotipo, ilustrações para capa, encarte e embalagem do CD, estudo mercadológico, site, além de elementos extras como brindes, e peças promocionais.",
+   "text_en": "",
+   "images": [
+    "content/projects/Bettersweet/images/capa_bettersweet_baixa.jpg",
+    "content/projects/Bettersweet/images/encarte_frente_baixa.jpg",
+    "content/projects/Bettersweet/images/encarte_verso_baixa.jpg",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_02.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_03.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_04.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_05.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_06.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_07.JPG",
+    "content/projects/Bettersweet/images/tcc_rosanariedel_01-copy.JPG",
+    "content/projects/Bettersweet/images/IMG_4841.JPG",
+    "content/projects/Bettersweet/images/t-shirts.jpg"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "5JwLlIvL8Yg",
+     "url": "https://www.youtube.com/watch?v=5JwLlIvL8Yg",
+     "title": "Em breve - Novo álbum da banda Bettersweet!",
+     "thumbnail": "https://i.ytimg.com/vi/5JwLlIvL8Yg/hqdefault.jpg"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "demo-reel-2014",
+   "title": "Demo Reel 2014",
+   "year": 2014,
+   "placeholder": false,
+   "tags": {
+    "demo-reel": 3
+   },
+   "title_en": "Demo Reel 2014",
+   "text": "Trabalhos de 2012 ao fim de 2014: Malhação 2012/13 (passagens, compositing, backprojection), Prêmio CGP, vinhetas GNT e PUC-PR pela Koi Factory, stop-motion para a Prefeitura de Salvador pela Kombat Films e a vinheta do INSERT.",
+   "text_en": "Work from 2012 to late 2014: Malhação 2012/13 (transitions, compositing, back projection), the CGP Awards, GNT and PUC-PR spots with Koi Factory, a stop-motion film for Salvador City Hall with Kombat Films, and the INSERT conference ident.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "118905564",
+     "url": "https://vimeo.com/118905564",
+     "title": "DEMO REEL 2014",
+     "thumbnail": "https://i.vimeocdn.com/video/506064218-9929a8e77b2b8150b0cfe990d55e9f38d933af321c252f75c0a50f64e6d56211-d_1280?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "gnt-vinhetas",
+   "title": "GNT · Vinhetas",
+   "year": 2014,
+   "placeholder": false,
+   "tags": {
+    "tv": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 3
+   },
+   "title_en": "GNT · Channel idents",
+   "text": "Vinhetas dos programas Santa Ajuda, Decora e Socorro, Meu Filho Não Come, do canal GNT, pela Koi Factory.",
+   "text_en": "Show openers for Santa Ajuda, Decora and Socorro, Meu Filho Não Come on the GNT channel, made at Koi Factory.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "84796076",
+     "url": "https://vimeo.com/84796076",
+     "title": "Decora, Socorro meu filho não come, Santa Ajuda - GNT",
+     "thumbnail": "https://i.vimeocdn.com/video/461911532-2bac5838d51483f59c9d320ebe37f4c9f8e1ad38d53ee57eb7058c096cd762aa-d_295x166?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "malhacao-sonhos",
+   "title": "Malhação Sonhos · Efeitos Visuais",
+   "year": 2014,
+   "placeholder": false,
+   "tags": {
+    "tv": 5,
+    "motion": 4,
+    "animation": 2,
+    "design": 2
+   },
+   "title_en": "Malhação Sonhos · Visual effects",
+   "text": "Efeitos visuais e motion design para a novela Malhação Sonhos (2014), na TV Globo. A temporada foi indicada ao Emmy Internacional. O casal \"Perina\" (Pedro & Karina) foi um grande sucesso nas redes. Pra mim, uma grande responsabilidade representar de forma lúdica a primeira vez deles. Todos os desenhos foram feitos e animados à mão.",
+   "text_en": "Visual effects and motion design for the TV series Malhação Sonhos (2014), at TV Globo. The season was nominated for an International Emmy. The couple\"Perina\"(Pedro & Karina) was a big social media hit. MY rola was to help portrait their first time in a poetic playful way. Every drawing and animation was made by hand.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/malhacao-sonhos/videos/malhacao.mp4",
+     "poster": "content/projects/malhacao-sonhos/videos/malhacao.jpg",
+     "title": "Malhação Sonhos",
+     "w": 1920,
+     "h": 1076
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "Indicado ao Emmy Internacional",
+   "award_en": "International Emmy nominee",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "brasil-argentina",
+   "title": "Brasil ♥ Argentina ♥ Brasil",
+   "year": 2013,
+   "placeholder": false,
+   "tags": {
+    "animation": 5,
+    "illustration": 3,
+    "dance": 2,
+    "music": 2,
+    "design": 3
+   },
+   "title_en": "Brasil ♥ Argentina ♥ Brasil",
+   "text": "Uma pequena animação em loop sobre Brasil, Argentina e o amor pela música e pela dança. 1º lugar no concurso INSERT / PLENTY.",
+   "text_en": "A small looping animation about Brazil, Argentina and a love for music and dance. First place in the INSERT / PLENTY contest.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "71086690",
+     "url": "https://vimeo.com/71086690",
+     "title": "BRASIL ♥ ARGENTINA ♥ BRASIL",
+     "thumbnail": "https://i.vimeocdn.com/video/444602152-e1b37574e2713c5896436c21a3a5aca7217ecdb448bbe61ac37f0f9a3e3fae5e-d_1280?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "1º lugar · Concurso INSERT / PLENTY",
+   "award_en": "1st place · INSERT / PLENTY contest",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "malhacao-passagens-de-tempo",
+   "title": "Malhação · Passagens de tempo",
+   "year": 2012,
+   "placeholder": false,
+   "tags": {
+    "tv": 5,
+    "motion": 5,
+    "design": 2
+   },
+   "title_en": "Malhação · Time-lapse transitions",
+   "text": "Passagens de tempo da 20ª temporada da novela Malhação (2012/13), com fotos lindas do Rio cedidas por Eduardo Moscoso. Direção: Luiz Henrique Rios, Marcus Figueiredo e Tande Bressane. Produção de efeitos visuais: Danielle Ferrari. Motion: Rosana Riedel.",
+   "text_en": "Time-lapse transitions for the 20th season of the soap opera Malhação (2012/13), with beautiful photos of Rio by Eduardo Moscoso. Directed by Luiz Henrique Rios, Marcus Figueiredo and Tande Bressane. VFX producer: Danielle Ferrari. Motion: Rosana Riedel.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "id": "Qhy272p3xQ8",
+     "url": "https://www.youtube.com/watch?v=Qhy272p3xQ8",
+     "title": "Compilação passagens de tempo · Malhação 2012/13"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "premio-cgp-2012",
+   "title": "Prêmio CGP 2012",
+   "year": 2012,
+   "placeholder": false,
+   "tags": {
+    "motion": 5,
+    "tv": 4,
+    "animation": 3,
+    "design": 3
+   },
+   "title_en": "CGP Awards 2012",
+   "text": "Artes para o Prêmio CGP (Central Globo de Produção): vinheta do prêmio, cartelas animadas para apresentar cada categoria e outras peças.\n\nDireção: Luiz Gleiser · Produção de efeitos visuais: Danielle Ferrari · Videografismo: Danielle Ferrari e Rosana Riedel",
+   "text_en": "Artwork for the CGP Awards (Central Globo de Produção): the awards ident, animated cards introducing each category, and more.\n\nDirector: Luiz Gleiser · VFX producer: Danielle Ferrari · Motion graphics: Danielle Ferrari and Rosana Riedel",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "72301091",
+     "url": "https://vimeo.com/72301091",
+     "title": "Prêmio CGP 2012",
+     "thumbnail": "https://i.vimeocdn.com/video/446117854-85f448b5b49abcf034e7ea480256176ec4fa44fba975d3e6231234f7f253f1ab-d_1280?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 1,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "demo-reel-2011",
+   "title": "Demo Reel 2011",
+   "year": 2011,
+   "placeholder": false,
+   "tags": {
+    "demo-reel": 3
+   },
+   "title_en": "Demo Reel 2011",
+   "text": "Uma amostra dos trabalhos de novembro de 2010 a abril de 2011 na Rede Globo: BBB, Caldeirão do Huck (Lata Velha e Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão e Show da Virada.",
+   "text_en": "A sample of my work at Rede Globo from November 2010 to April 2011: BBB, Caldeirão do Huck (Lata Velha and Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão and Show da Virada.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "23733089",
+     "url": "https://vimeo.com/23733089",
+     "title": "Demo reel 2011",
+     "thumbnail": "https://i.vimeocdn.com/video/154825906-c7b76baa37eaf20e86412a932524fa805118c3f62a722ef321c7aa70a91ab1e5-d_960?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "Cantao",
+   "title": "Cantão · Estampas & Fashion Rio",
+   "year": 2010,
+   "placeholder": false,
+   "tags": {
+    "textile": 5,
+    "fashion": 5,
+    "illustration": 3,
+    "product": 1,
+    "design": 4
+   },
+   "title_en": "Cantão · Prints & Fashion Rio",
+   "text": "Estágio na Cantão (2008–2010): estampas, convite do desfile no Fashion Rio, marketing, vitrines e brindes para clientes premium.",
+   "text_en": "Internship at Cantão (2008–2010): textile prints, the Fashion Rio runway invitation, marketing, store displays and gifts for premium customers.",
+   "images": [
+    "content/projects/Cantao/images/slide-002.jpg",
+    "content/projects/Cantao/images/slide-006.jpg",
+    "content/projects/Cantao/images/slide-007.jpg",
+    "content/projects/Cantao/images/slide-001.jpg",
+    "content/projects/Cantao/images/slide-003.jpg",
+    "content/projects/Cantao/images/slide-004.png",
+    "content/projects/Cantao/images/slide-005.jpg",
+    "content/projects/Cantao/images/slide-008.jpg",
+    "content/projects/Cantao/images/slide-009.jpg",
+    "content/projects/Cantao/images/slide-010.jpg",
+    "content/projects/Cantao/images/cantao-illustracao01.png",
+    "content/projects/Cantao/images/Bolsa1.jpg",
+    "content/projects/Cantao/images/sacola_grande-cor03-baixa.jpg",
+    "content/projects/Cantao/images/sacola_GG-menor.jpg",
+    "content/projects/Cantao/images/SDC10794.jpg",
+    "content/projects/Cantao/images/SDC10798.jpg",
+    "content/projects/Cantao/images/bonequinha_desenho-frase-laco.jpg",
+    "content/projects/Cantao/images/repeat_after_me-02.jpg",
+    "content/projects/Cantao/images/convite-fim-de-ano-small.jpg",
+    "content/projects/Cantao/images/postal_jeans_frente.jpg",
+    "content/projects/Cantao/images/banner_cantao_f-brilho_baixa.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 2,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "Ilustracoes",
+   "title": "Ilustrações",
+   "year": 2010,
+   "placeholder": false,
+   "tags": {
+    "illustration": 5,
+    "concept-art": 4,
+    "sketches": 3,
+    "visual-arts": 5,
+    "design": 2
+   },
+   "title_en": "",
+   "text": "Fada Morango\n\nRuiva\n\nFeel So Free\n\nO Conto\n\nA Menina e o Vento\n\nHippo",
+   "text_en": "",
+   "images": [
+    "content/projects/Ilustracoes/images/ilma-jota-final-RGB_905.jpg",
+    "content/projects/Ilustracoes/images/ilma-jota-final-DETALHE3_30.jpg",
+    "content/projects/Ilustracoes/images/ilma-jota-final-DETALHE2.jpg",
+    "content/projects/Ilustracoes/images/Fadinha_morango_800.jpg",
+    "content/projects/Ilustracoes/images/ruiva-final.jpg",
+    "content/projects/Ilustracoes/images/ruivasketch.jpg",
+    "content/projects/Ilustracoes/images/processo-ruiva-2-mais-baixa.jpg",
+    "content/projects/Ilustracoes/images/processo-detalhe-baixa.jpg",
+    "content/projects/Ilustracoes/images/feel-so-free-final.jpg",
+    "content/projects/Ilustracoes/images/mood-01-bx.jpg",
+    "content/projects/Ilustracoes/images/mood-02-bx.jpg",
+    "content/projects/Ilustracoes/images/mood-03-bx.jpg",
+    "content/projects/Ilustracoes/images/mood-04-bx.jpg",
+    "content/projects/Ilustracoes/images/mood.jpg",
+    "content/projects/Ilustracoes/images/o-conto.jpg",
+    "content/projects/Ilustracoes/images/o-conto-sketch.jpg",
+    "content/projects/Ilustracoes/images/lagence_pos-alterada2.jpg",
+    "content/projects/Ilustracoes/images/illust_L-Agence.jpg",
+    "content/projects/Ilustracoes/images/menina-arvore2.jpg",
+    "content/projects/Ilustracoes/images/menina-arvore-detalhes.jpg",
+    "content/projects/Ilustracoes/images/hooker.jpg",
+    "content/projects/Ilustracoes/images/hooker-detalhes.jpg",
+    "content/projects/Ilustracoes/images/menina-e-o-vento-pronta-menor.png",
+    "content/projects/Ilustracoes/images/menina-e-o-vento-sketch.jpg",
+    "content/projects/Ilustracoes/images/Hippo_fof.jpg",
+    "content/projects/Ilustracoes/images/Hippo_fof001-sketchmenor.jpg",
+    "content/projects/Ilustracoes/images/boneca-pinceladas.jpg",
+    "content/projects/Ilustracoes/images/partitura-passaros-arte-02.jpg",
+    "content/projects/Ilustracoes/images/menina-bolhas_sabao_copy.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "meet-zoe",
+   "title": "Meet Zoe",
+   "year": 2010,
+   "placeholder": false,
+   "tags": {
+    "animation": 5,
+    "illustration": 4,
+    "design": 2,
+    "visual-arts": 3
+   },
+   "title_en": "Meet Zoe",
+   "text": "Vídeo feito para a aula de Mídia Digital na UFRJ, com o Prof. Leonardo Ventapane. Agosto de 2010.",
+   "text_en": "A video made for the Digital Media class at UFRJ, with Prof. Leonardo Ventapane. August 2010.",
+   "images": [],
+   "videos": [
+    {
+     "platform": "vimeo",
+     "id": "16072502",
+     "url": "https://vimeo.com/16072502",
+     "title": "Meet Zoe",
+     "thumbnail": "https://i.vimeocdn.com/video/97865713-e17d19d502d198059d9a0d93f2cb92440e1f00ef94d408b88faee1ffa3a14d98-d_960?region=us"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 1,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "cd-pamela-fom",
+   "title": "CD Pamela Fom",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "album-art": 5,
+    "illustration": 4,
+    "design": 3,
+    "music": 3
+   },
+   "title_en": "Pamela Fom · album art",
+   "text": "Projeto gráfico e ilustrações para o CD da cantora Pamela Fom.",
+   "text_en": "Art and illustrations for singer Pamela Fom's album.",
+   "images": [
+    "content/projects/cd-pamela-fom/images/pamela_05_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_03_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_01_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_04_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_02_600.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_006_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_001_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_007_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_005_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_004_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_002_800.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_003_800.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "estampas",
+   "title": "Estampas",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "textile": 5,
+    "fashion": 4,
+    "illustration": 3,
+    "design": 2
+   },
+   "title_en": "Prints & patterns",
+   "text": "Estampas para as bolsas de algodão (ecobags) da Cantão, e projetos da aula de estamparia da UFRJ.",
+   "text_en": "Prints for Cantão's cotton tote bags, plus projects from the textile printing class at UFRJ.",
+   "images": [
+    "content/projects/estampas/images/corrida-tratada01_5.jpg",
+    "content/projects/estampas/images/Bolsa1.jpg",
+    "content/projects/estampas/images/sacola_GG-menor.jpg",
+    "content/projects/estampas/images/sacola_grande-cor03-baixa.jpg",
+    "content/projects/estampas/images/cha-das-5-aplicacao-02.jpg",
+    "content/projects/estampas/images/cha-das-5-arte-02.jpg",
+    "content/projects/estampas/images/prateleiras-aplicacao-02.jpg",
+    "content/projects/estampas/images/prateleiras-arte.jpg",
+    "content/projects/estampas/images/aplicacao-01.jpg",
+    "content/projects/estampas/images/xadrez-musica-arte-02.jpg",
+    "content/projects/estampas/images/estampa-meninos_fl.jpg",
+    "content/projects/estampas/images/gemeos-texturas_copy_7.jpg",
+    "content/projects/estampas/images/cantao-fail03.jpg",
+    "content/projects/estampas/images/cantao-fail01.jpg",
+    "content/projects/estampas/images/cantao-fail04.jpg",
+    "content/projects/estampas/images/all_you_need_copy.jpg",
+    "content/projects/estampas/images/let_the_wild-final_copy.jpg",
+    "content/projects/estampas/images/partitura-passaros-aplicacao-02.jpg",
+    "content/projects/estampas/images/boneca-flores-aplicacao.jpg",
+    "content/projects/estampas/images/docinhos-aplicacao-frente.jpg",
+    "content/projects/estampas/images/docinhos-aplicacao-costas.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "ilustracoes-vetoriais",
+   "title": "Ilustrações vetoriais",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "illustration": 5,
+    "design": 2,
+    "fashion": 2
+   },
+   "title_en": "Vector illustrations",
+   "text": "Desenvolvimento de personagem e ilustração para painel de loja da marca Get Fashion. E Cutezoo, uma turma de bichinhos.",
+   "text_en": "Character design and illustration for a Get Fashion store panel. Plus Cutezoo, a little gang of animals.",
+   "images": [
+    "content/projects/ilustracoes-vetoriais/images/Getfashion-raster.jpg",
+    "content/projects/ilustracoes-vetoriais/images/Getfashion-crop02.jpg",
+    "content/projects/ilustracoes-vetoriais/images/boneca_get_fashion.jpg",
+    "content/projects/ilustracoes-vetoriais/images/todosRGB-menor.jpg",
+    "content/projects/ilustracoes-vetoriais/images/gira.jpg",
+    "content/projects/ilustracoes-vetoriais/images/hippo.jpg",
+    "content/projects/ilustracoes-vetoriais/images/leaozinho1.jpg",
+    "content/projects/ilustracoes-vetoriais/images/macacocaco.jpg",
+    "content/projects/ilustracoes-vetoriais/images/morceguinho.jpg",
+    "content/projects/ilustracoes-vetoriais/images/proo.jpg",
+    "content/projects/ilustracoes-vetoriais/images/taltaluga.jpg",
+    "content/projects/ilustracoes-vetoriais/images/tigrinho.jpg",
+    "content/projects/ilustracoes-vetoriais/images/calopsyta.jpg",
+    "content/projects/ilustracoes-vetoriais/images/zebrinha.jpg",
+    "content/projects/ilustracoes-vetoriais/images/transpetro02.jpg",
+    "content/projects/ilustracoes-vetoriais/images/transpetro01.jpg",
+    "content/projects/ilustracoes-vetoriais/images/transpetro03.jpg",
+    "content/projects/ilustracoes-vetoriais/images/CD_canos-02.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "masked-singer",
+   "title": "The Masked Singer Brasil · Palco",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "stages": 5,
+    "tv": 4,
+    "panels": 3
+   },
+   "title_en": "The Masked Singer Brasil · Stage",
+   "text": "Em breve: o timelapse do palco.",
+   "text_en": "Coming soon: the stage timelapse.",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "outros",
+   "title": "Outros desenhos",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "illustration": 3,
+    "misc": 4,
+    "sketches": 2
+   },
+   "title_en": "Other drawings",
+   "text": "Ilustrações e desenhos soltos: personagens, lettering, presentes e brincadeiras.",
+   "text_en": "Loose illustrations and drawings: characters, lettering, gifts and doodles.",
+   "images": [
+    "content/projects/outros/images/boneca-autodesenho-cargo.jpg",
+    "content/projects/outros/images/boneca-guarda-chuva-cargo.jpg",
+    "content/projects/outros/images/avore-A3-moldura.jpg",
+    "content/projects/outros/images/cartao-natal-2012-frente.jpg",
+    "content/projects/outros/images/cartao-natal-2012-verso.jpg",
+    "content/projects/outros/images/cartaz-web-final.jpg",
+    "content/projects/outros/images/easylife-escolhida.jpg",
+    "content/projects/outros/images/receita_from_heaven.jpg",
+    "content/projects/outros/images/desenho_pri-small.jpg",
+    "content/projects/outros/images/desenho-lili-small.jpg",
+    "content/projects/outros/images/repeat_after_me.jpg",
+    "content/projects/outros/images/tattoo_paola-small.jpg",
+    "content/projects/outros/images/ro_natal_pronta.jpg",
+    "content/projects/outros/images/Ilustracao-Li-final.jpg",
+    "content/projects/outros/images/getfahion.jpg",
+    "content/projects/outros/images/Getfashion-crop02.jpg",
+    "content/projects/outros/images/boneca_get_fashion.jpg",
+    "content/projects/outros/images/todosRGB-menor.jpg",
+    "content/projects/outros/images/calopsyta.jpg",
+    "content/projects/outros/images/gira.jpg",
+    "content/projects/outros/images/hippo.jpg",
+    "content/projects/outros/images/leaozinho1.jpg",
+    "content/projects/outros/images/macacocaco.jpg",
+    "content/projects/outros/images/morceguinho.jpg",
+    "content/projects/outros/images/proo.jpg",
+    "content/projects/outros/images/taltaluga.jpg",
+    "content/projects/outros/images/tigrinho.jpg",
+    "content/projects/outros/images/zebrinha.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "princesa-voluntaria",
+   "title": "Princesa voluntária",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "volunteer": 5,
+    "live-characters": 4,
+    "disney": 4,
+    "acting": 3,
+    "performing-arts": 3
+   },
+   "title_en": "Volunteer princess",
+   "text": "Trabalho voluntário como princesa da Disney em escolas carentes.",
+   "text_en": "Volunteer work as a Disney princess in underprivileged schools.",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "trabalhos-academicos-ufrj",
+   "title": "Trabalhos acadêmicos · UFRJ",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "design": 4,
+    "misc": 3
+   },
+   "title_en": "Academic projects · UFRJ",
+   "text": "Embalagem para lâmpada feita só com vincos e cortes, sem cola; calendário comemorativo dos 100 anos de Oscar Niemeyer; projeto sobre a impressão Hi Fi Color; catálogo de papéis Color Plus®; e um livro de fotografias analógicas, reveladas e ampliadas à mão no laboratório da UFRJ.",
+   "text_en": "A light bulb package made only with folds and cuts, no glue; a calendar celebrating Oscar Niemeyer's 100th birthday; a study of Hi Fi Color printing; a Color Plus® paper catalog; and a book of analog photographs, developed and printed by hand in UFRJ's darkroom.",
+   "images": [
+    "content/projects/trabalhos-academicos-ufrj/images/vista01.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/vista02.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/vista03.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/vista04.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer01_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer06_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer02_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer04_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer07_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer08_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer10_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/niemeyer11_red.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/hi_fi_01.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/hi_fi_02.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/hi_fi_03.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/hi_fi_04.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/catalogo_borb_pkn01.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/catalogo_borb_pkn02.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/catalogo_borb_pkn03.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/boook_foto1.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/boook_foto3.jpg",
+    "content/projects/trabalhos-academicos-ufrj/images/boook_foto2aaaa.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "transpetro",
+   "title": "Transpetro · ambientação",
+   "year": null,
+   "placeholder": false,
+   "tags": {
+    "design": 3,
+    "misc": 2
+   },
+   "title_en": "Transpetro · onboarding graphics",
+   "text": "Material gráfico de ambientação para novos funcionários da Transpetro.",
+   "text_en": "Environmental graphics to welcome new Transpetro employees.",
+   "images": [
+    "content/projects/transpetro/images/vista01.jpg",
+    "content/projects/transpetro/images/vista02.jpg",
+    "content/projects/transpetro/images/vista03.jpg",
+    "content/projects/transpetro/images/vista04.jpg"
+   ],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-coda",
+   "title": "Exemplo · coda",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "coda": 5,
+    "music": 4,
+    "tv": 2
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-disney",
+   "title": "Exemplo · disney",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "disney": 5,
+    "acting": 4,
+    "performing-arts": 4,
+    "dance": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-karaoke",
+   "title": "Exemplo · karaoke",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "karaoke": 5,
+    "singing": 3,
+    "voice": 3,
+    "music": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-makeup",
+   "title": "Exemplo · makeup",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "makeup": 4,
+    "mocap": 4,
+    "performing-arts": 2,
+    "visual-arts": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-memes",
+   "title": "Exemplo · memes",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "memes": 4,
+    "cards": 3,
+    "panels": 2,
+    "visual-arts": 3,
+    "design": 2
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-music",
+   "title": "Exemplo · music",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "music": 5,
+    "album-art": 3,
+    "singing": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-piano",
+   "title": "Exemplo · piano",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "piano": 5,
+    "music": 4
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-shows",
+   "title": "Exemplo · shows",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "shows": 4,
+    "stages": 4,
+    "music": 3,
+    "dance": 2
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-singing",
+   "title": "Exemplo · singing",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "singing": 5,
+    "music": 4,
+    "voice": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-visual-arts",
+   "title": "Exemplo · visual arts",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "visual-arts": 5,
+    "sketches": 3,
+    "concept-art": 3
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-voice-acting",
+   "title": "Exemplo · voice acting",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "voice-acting": 5,
+    "voice": 4,
+    "acting": 2,
+    "performing-arts": 4
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "exemplo-walls",
+   "title": "Exemplo · walls",
+   "year": null,
+   "placeholder": true,
+   "tags": {
+    "walls": 5,
+    "visual-arts": 4,
+    "illustration": 2
+   },
+   "title_en": "",
+   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+   "text_en": "",
+   "images": [],
+   "videos": [],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 0,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  }
+ ]
+}

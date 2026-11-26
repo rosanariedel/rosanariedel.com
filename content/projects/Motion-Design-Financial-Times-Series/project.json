@@ -1,0 +1,80 @@
+{
+  "title": "Financial Times · The Future of Capital",
+  "year": 2018,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "financial-times": 5,
+    "motion": 5,
+    "animation": 5,
+    "art-direction": 4,
+    "design": 4
+  },
+  "title_en": "Financial Times · The Future of Capital",
+  "text": "Direção de arte e motion design para a série de vídeos The Future of Capital, do Financial Times (Londres). Freelance, 2017–2018.\n\nO desafio: transformar conteúdo técnico e denso em algo leve e gostoso de assistir, representando os gráficos com precisão sem perder a beleza.",
+  "text_en": "Art direction and motion design for The Future of Capital, a video series by the Financial Times (London). Freelance, 2017–2018.\n\nThe challenge: turning dense, technical content into something fresh and easy to watch, keeping every graph accurate without losing the looks.",
+  "images": [
+    "images/FT-gif.gif"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "HL7lh-Jyo5Q",
+      "url": "https://www.youtube.com/watch?v=HL7lh-Jyo5Q",
+      "title": "How US businesses lost faith in globalisation",
+      "thumbnail": "https://i.ytimg.com/vi/HL7lh-Jyo5Q/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "7LDdmU9bGpg",
+      "url": "https://www.youtube.com/watch?v=7LDdmU9bGpg",
+      "title": "The Death of Cash: an ancient technology on the way out?",
+      "thumbnail": "https://i.ytimg.com/vi/7LDdmU9bGpg/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "RAT5GZ7waSY",
+      "url": "https://www.youtube.com/watch?v=RAT5GZ7waSY",
+      "title": "Cybercrime: how safe is our money in a cashless world?",
+      "thumbnail": "https://i.ytimg.com/vi/RAT5GZ7waSY/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "Q19k6V9p0XE",
+      "url": "https://www.youtube.com/watch?v=Q19k6V9p0XE",
+      "title": "China’s corporate debt addiction: bond defaults spell trouble",
+      "thumbnail": "https://i.ytimg.com/vi/Q19k6V9p0XE/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "1bMemm0pf3c",
+      "url": "https://www.youtube.com/watch?v=1bMemm0pf3c",
+      "title": "The geopolitics of trade: who is winning?",
+      "thumbnail": "https://i.ytimg.com/vi/1bMemm0pf3c/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "qlAkpY7DjA4",
+      "url": "https://www.youtube.com/watch?v=qlAkpY7DjA4",
+      "title": "The rise of robot currency traders: what does this mean for humans?",
+      "thumbnail": "https://i.ytimg.com/vi/qlAkpY7DjA4/hqdefault.jpg"
+    },
+    {
+      "platform": "youtube",
+      "id": "Oo8_tdjkVyM",
+      "url": "https://www.youtube.com/watch?v=Oo8_tdjkVyM",
+      "title": "The fall of King Dollar",
+      "thumbnail": "https://i.ytimg.com/vi/Oo8_tdjkVyM/hqdefault.jpg"
+    }
+  ],
+  "links": [],
+  "view": "grid",
+  "rows": [
+    2,
+    3,
+    2
+  ],
+  "hearts": 4,
+  "old_tags": [],
+  "source": "https://rosanariedel.com/Motion-Design-Financial-Times-Series"
+}

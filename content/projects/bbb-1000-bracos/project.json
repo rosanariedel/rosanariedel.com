@@ -1,0 +1,46 @@
+{
+  "title": "BBB · A dança dos mil braços",
+  "year": 2021,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "dance": 5,
+    "performing-arts": 4,
+    "tv": 3,
+    "bbb": 3,
+    "panels": 3
+  },
+  "title_en": "BBB · The thousand-arms dance",
+  "text": "O diretor do BBB pediu essa dança para o telão de LED de uma festa, e não achamos material pronto. A solução foi criar do zero: estudei a dança e, com uma ajudinha da maquiagem e do figurino do BBB, dirigi minha própria filmagem dançando. Depois foram keying, fundos e composição, tudo em uns 3 dias.",
+  "text_en": "BBB's director asked for this dance on the party's LED screen, and there was no proper footage online. So we made it from scratch: I studied the dance and, with a little help from BBB's makeup and costume team, directed my own shoot while dancing. Then keying, backgrounds and compositing, all in about 3 days.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/danca-2.mp4",
+      "poster": "videos/danca-2.jpg",
+      "title": "Dança 2"
+    },
+    {
+      "platform": "file",
+      "src": "videos/danca-1.mp4",
+      "poster": "videos/danca-1.jpg",
+      "title": "Dança 1"
+    },
+    {
+      "platform": "file",
+      "src": "videos/danca-3.mp4",
+      "poster": "videos/danca-3.jpg",
+      "title": "Dança 3"
+    },
+    {
+      "platform": "file",
+      "src": "videos/story-tiago-leifert.mp4",
+      "poster": "videos/story-tiago-leifert.jpg",
+      "title": "Story do Tiago Leifert"
+    }
+  ],
+  "links": [],
+  "view": "grid",
+  "hearts": 3
+}

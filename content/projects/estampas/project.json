@@ -1,0 +1,41 @@
+{
+  "title": "Estampas",
+  "title_en": "Prints & patterns",
+  "year": null,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "textile": 5,
+    "fashion": 4,
+    "illustration": 3,
+    "design": 2
+  },
+  "text": "Estampas para as bolsas de algodão (ecobags) da Cantão, e projetos da aula de estamparia da UFRJ.",
+  "text_en": "Prints for Cantão's cotton tote bags, plus projects from the textile printing class at UFRJ.",
+  "images": [
+    "images/corrida-tratada01_5.jpg",
+    "images/Bolsa1.jpg",
+    "images/sacola_GG-menor.jpg",
+    "images/sacola_grande-cor03-baixa.jpg",
+    "images/cha-das-5-aplicacao-02.jpg",
+    "images/cha-das-5-arte-02.jpg",
+    "images/prateleiras-aplicacao-02.jpg",
+    "images/prateleiras-arte.jpg",
+    "images/aplicacao-01.jpg",
+    "images/xadrez-musica-arte-02.jpg",
+    "images/estampa-meninos_fl.jpg",
+    "images/gemeos-texturas_copy_7.jpg",
+    "images/cantao-fail03.jpg",
+    "images/cantao-fail01.jpg",
+    "images/cantao-fail04.jpg",
+    "images/all_you_need_copy.jpg",
+    "images/let_the_wild-final_copy.jpg",
+    "images/partitura-passaros-aplicacao-02.jpg",
+    "images/boneca-flores-aplicacao.jpg",
+    "images/docinhos-aplicacao-frente.jpg",
+    "images/docinhos-aplicacao-costas.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "source": "old Cargo site: Estampas"
+}

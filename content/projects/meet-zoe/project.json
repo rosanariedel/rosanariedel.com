@@ -1,0 +1,26 @@
+{
+  "title": "Meet Zoe",
+  "title_en": "Meet Zoe",
+  "year": 2010,
+  "placeholder": false,
+  "tags": {
+    "animation": 5,
+    "illustration": 4,
+    "design": 2,
+    "visual-arts": 3
+  },
+  "text": "Vídeo feito para a aula de Mídia Digital na UFRJ, com o Prof. Leonardo Ventapane. Agosto de 2010.",
+  "text_en": "A video made for the Digital Media class at UFRJ, with Prof. Leonardo Ventapane. August 2010.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "vimeo",
+      "id": "16072502",
+      "url": "https://vimeo.com/16072502",
+      "title": "Meet Zoe",
+      "thumbnail": "https://i.vimeocdn.com/video/97865713-e17d19d502d198059d9a0d93f2cb92440e1f00ef94d408b88faee1ffa3a14d98-d_960?region=us"
+    }
+  ],
+  "links": [],
+  "hearts": 1
+}

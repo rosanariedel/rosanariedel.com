@@ -1,0 +1,104 @@
+{
+  "title": "Pavilhão do Brasil · EXPO Milano 2015",
+  "year": 2015,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "art-direction": 5,
+    "panels": 5,
+    "motion": 4,
+    "design": 5,
+    "scenography": 3
+  },
+  "title_en": "Brazil Pavilion · EXPO Milano 2015",
+  "text": "Direção de arte e supervisão de motion e conteúdo para o Pavilhão do Brasil na Feira Mundial de Milão, ao lado da ApexBrasil.\n\nUm videowall de 2 m × 56,4 m (nunca feito antes), 22 telas de back projection com sensor de movimento e 5 × 5 bancadas de conteúdo. Além da direção de arte, casting e filmagem, criei todo o conteúdo visual e coordenei um time de motion designers.",
+  "text_en": "Art direction plus motion and content supervision for Brazil's Pavilion at the Milan World Fair, alongside ApexBrasil.\n\nA 2 m × 56.4 m videowall (never done before), 22 motion-sensing back-projection screens and 5 × 5 content stations. Besides art direction, casting and shooting, I created every piece of visual content and led a team of motion designers.",
+  "images": [
+    "images/slide-056.png",
+    "images/slide-055.png",
+    "images/slide-059.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "youtube",
+      "id": "vaCAkTjNrw8",
+      "url": "https://www.youtube.com/watch?v=vaCAkTjNrw8",
+      "title": "A PARTICIPAÇÃO BRASILEIRA NA EXPO MILÃO",
+      "thumbnail": "https://i.ytimg.com/vi/vaCAkTjNrw8/hqdefault.jpg"
+    },
+    {
+      "platform": "file",
+      "src": "videos/wall-diversidade.mp4",
+      "poster": "videos/wall-diversidade.jpg",
+      "title": "Videowall · Diversidade"
+    },
+    {
+      "platform": "file",
+      "src": "videos/lab.mp4",
+      "poster": "videos/lab.jpg",
+      "title": "Lab"
+    },
+    {
+      "platform": "file",
+      "src": "videos/videowall-54m.mp4",
+      "poster": "videos/videowall-54m.jpg",
+      "title": "Videowall de 54 m"
+    },
+    {
+      "platform": "file",
+      "src": "videos/videowall-comp.mp4",
+      "poster": "videos/videowall-comp.jpg",
+      "title": "Videowall · composição"
+    },
+    {
+      "platform": "file",
+      "src": "videos/formas-verdeamarelo.mp4",
+      "poster": "videos/formas-verdeamarelo.jpg",
+      "title": "Formas orgânicas"
+    }
+  ],
+  "links": [
+    {
+      "text": "Brasil EXPO Oficial",
+      "url": "http://www.brasilexpo2015.com/"
+    },
+    {
+      "text": "Conteúdos Diversos + Bioma Produções",
+      "url": "http://convergecom.com.br/telaviva/06/05/2015/conteudos-diversos-integra-multiplataformas-no-pavilhao-brasil-da-expo-milano/?noticiario=TL&__akacao=2385685&__akcnt=947d9f6d&__akvkey=3906&utm_source=akna&utm_medium=email&utm_campaign=TELA+VIVA+News+-+07%2F05%2F2015+21%3A00#.VUyl445Vikp"
+    },
+    {
+      "text": "Gizmag's top 10 pavilions from EXPO 2015",
+      "url": "http://www.gizmag.com/top-10-best-pavilions-expo-2015-milan/38092/"
+    },
+    {
+      "text": "Público elege pavilhão do Brasil como o mais divertido na Expo",
+      "url": "http://blogs.oglobo.globo.com/milao/post/publico-elege-pavilhao-do-brasil-como-mais-divertido-na-expo-566438.html"
+    },
+    {
+      "text": "Premiados – Pavilhão do Brasil – Expo Milão 2015",
+      "url": "http://concursosdeprojeto.org/2014/01/27/premiados-pavilhao-do-brasil-expo-milao-2015/"
+    },
+    {
+      "text": "Studio Arthur Casas vence concurso Pavilhão do Brasil na Expo Milão 2015",
+      "url": "http://www.iab.org.br/noticias/studio-arthur-casas-vence-concurso-pavilhao-do-brasil-na-expo-milao-2015"
+    },
+    {
+      "text": "Pavilhão Brasil na EXPO 2015 Destaca projeto desenvolvido pelo IFPB",
+      "url": "http://www.ifpb.edu.br/reitoria/noticias/2015/10/pavilhao-brasil-na-expo-milao-2015-destaca-projeto-desenvolvido-pelo-ifpb/?searchterm=None"
+    },
+    {
+      "text": "Portal Radar - EXPO Milano 2015",
+      "url": "http://portalradar.com.br/category/expo-milao-2015/"
+    }
+  ],
+  "hearts": 5,
+  "old_tags": [
+    "EXPO",
+    "MILANO",
+    "EXPOMilano2015",
+    "Milão",
+    "Milan",
+    "Italy"
+  ],
+  "source": "https://rosanariedel.com/EXPO-Milano-2015"
+}

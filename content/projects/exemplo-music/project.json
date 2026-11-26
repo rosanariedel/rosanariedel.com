@@ -1,0 +1,14 @@
+{
+  "title": "Exemplo · music",
+  "year": null,
+  "placeholder": true,
+  "tags": {
+    "music": 5,
+    "album-art": 3,
+    "singing": 3
+  },
+  "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
+  "images": [],
+  "videos": [],
+  "links": []
+}

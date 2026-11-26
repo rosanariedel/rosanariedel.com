@@ -1,0 +1,37 @@
+{
+  "title": "Heidi Klum + ROBLOX",
+  "year": 2024,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "art-direction": 5,
+    "motion": 5,
+    "design": 4,
+    "animation": 3,
+    "mko": 3
+  },
+  "title_en": "Heidi Klum + ROBLOX",
+  "text": "Direção de arte, motion design e especialista de marca (freelance, com a Supersocial). Um trabalho de ponta a ponta: comunicação com cliente e equipe, orçamento, reuniões, direção de arte, logo, conceito, assets, animação rough, contratação da limpeza da animação de linha, composição final e entrega. Lançado em 04/10/2024.",
+  "text_en": "Art direction, motion design and brand specialist (freelance, with Supersocial). End-to-end work: client and team communication, budget, meetings, art direction, logo design, concept, assets, rough animation, hiring the line-animation cleanup, final comp and delivery. Released 10/04/2024.",
+  "images": [
+    "images/slide-070.jpg"
+  ],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/final.mp4",
+      "poster": "videos/final.jpg",
+      "title": "Vídeo final"
+    },
+    {
+      "platform": "file",
+      "src": "videos/making-of.mp4",
+      "poster": "videos/making-of.jpg",
+      "title": "Making of",
+      "mko": true
+    }
+  ],
+  "links": [],
+  "hearts": 5,
+  "mko_show": true
+}

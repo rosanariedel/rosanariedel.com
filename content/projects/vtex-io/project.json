@@ -1,0 +1,26 @@
+{
+  "title": "VTEX IO",
+  "title_en": "VTEX IO",
+  "year": 2021,
+  "placeholder": false,
+  "tags": {
+    "art-direction": 5,
+    "motion": 5,
+    "animation": 3,
+    "design": 4,
+    "advertising": 2
+  },
+  "text": "Direção de arte e motion para a VTEX.",
+  "text_en": "Art direction and motion for VTEX.",
+  "images": [],
+  "videos": [
+    {
+      "platform": "file",
+      "src": "videos/vtex-io.mp4",
+      "poster": "videos/vtex-io.jpg",
+      "title": "VTEX IO"
+    }
+  ],
+  "links": [],
+  "hearts": 3
+}

@@ -1,0 +1,21 @@
+{
+  "title": "rosanariedel.com · este site",
+  "title_en": "rosanariedel.com · this website",
+  "year": 2026,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "ai": 5,
+    "design": 3,
+    "art-direction": 3,
+    "motion": 2
+  },
+  "text": "A nuvem de palavras que você está navegando agora. Desenhei o conceito, as cores, o movimento e o jeito de navegar; o código foi escrito em parceria com o Claude, uma IA da Anthropic, numa conversa longa, divertida e madrugada adentro.\n\nMenção honrosa e obrigada à Cláudia (a.k.a. Claude) ✦",
+  "text_en": "The word cloud you're browsing right now. I designed the concept, colors, motion and navigation; the code was written together with Claude, an AI by Anthropic, over one long, fun, late-night conversation.\n\nHonorable mention and thanks to Cláudia (a.k.a. Claude) ✦",
+  "images": [
+    "images/nuvem.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "hearts": 1
+}
