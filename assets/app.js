@@ -1066,10 +1066,29 @@
     vState.cf = cf;
   }
 
+  // vídeo que já está no Bunny toca de lá (a qualidade se ajusta à internet); senão, o arquivo do site
+  const vSrc = (v, frag = "") => (v.hls ? `data-hls="${esc(v.hls)}" data-src="${esc(v.src)}${frag}"` : `src="${esc(v.src)}${frag}"`);
+  function hlsOn(el) {
+    if (el._hls || el.getAttribute("src")) return;
+    const url = el.dataset.hls;
+    if (window.Hls && Hls.isSupported()) {
+      const h = new Hls({ capLevelToPlayerSize: true, startLevel: -1, abrEwmaDefaultEstimate: 4e6 });
+      h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) { h.destroy(); el._hls = null; el.src = el.dataset.src; } });
+      h.loadSource(url); h.attachMedia(el); el._hls = h;
+    } else if (el.canPlayType("application/vnd.apple.mpegurl")) el.src = url;
+    else el.src = el.dataset.src;
+  }
+  new MutationObserver((muts) => {
+    for (const m of muts) {
+      for (const n of m.addedNodes) if (n.nodeType === 1) (n.matches("video[data-hls]") ? [n] : n.querySelectorAll("video[data-hls]")).forEach(hlsOn);
+      for (const n of m.removedNodes) if (n.nodeType === 1) (n.matches("video") ? [n] : n.querySelectorAll("video")).forEach((el) => { if (el._hls) { el._hls.destroy(); el._hls = null; } });
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true });
+
   // player com som (vídeo do site, YouTube ou Vimeo)
   function playerHTML(v, t, controls) {
     if (v.platform === "file")
-      return `<video src="${esc(v.src)}#t=${t.toFixed(2)}" ${controls ? "controls" : ""} autoplay loop playsinline preload="auto" poster="${esc(v.poster || "")}"></video>`;
+      return `<video ${vSrc(v, `#t=${t.toFixed(2)}`)} ${controls ? "controls" : ""} autoplay loop playsinline preload="auto" poster="${esc(v.poster || "")}"></video>`;
     const src = v.platform === "youtube"
       ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?rel=0&playsinline=1&autoplay=1&loop=1&playlist=${encodeURIComponent(v.id)}&start=${Math.floor(t)}`
       : `https://player.vimeo.com/video/${encodeURIComponent(v.id)}?title=0&byline=0&autoplay=1&loop=1#t=${Math.floor(t)}s`;
@@ -1121,7 +1140,7 @@
         t.className = "tile" + (r < 1 ? " tall" : ""); t.dataset.i = k;
         t.style.setProperty("--r", r.toFixed(4));
         t.setAttribute("aria-label", `${v.title || ""} — ${u("play")}`);
-        if (v.platform === "file") t.innerHTML = `<video src="${esc(v.src)}" poster="${esc(v.poster || "")}" muted autoplay loop playsinline preload="metadata"></video>`;
+        if (v.platform === "file") t.innerHTML = `<video ${vSrc(v)} poster="${esc(v.poster || "")}" muted autoplay loop playsinline preload="metadata"></video>`;
         else {
           const src = v.platform === "youtube"
             ? ytSrc(v, `&autoplay=1&mute=1&controls=0&loop=1&playlist=${encodeURIComponent(v.id)}&enablejsapi=1&modestbranding=1&cc_load_policy=0&iv_load_policy=3`)
@@ -1234,7 +1253,7 @@
     vCrumb.textContent = "";
     vStage.className = "vw-stage about";
     vStage.innerHTML = "";
-    vInfo.innerHTML = `<h2 class="vi-title">${esc(about.title)}</h2><p class="vi-text">${esc((lang === "en" && about.text_en) || about.text)}</p>`;
+    vInfo.innerHTML = `<h2 class="vi-title">${esc(about.title)}</h2><p class="vi-text">${esc((lang === "en" && about.text_en) || about.text).replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, (m) => `<a href="mailto:${m}">${m}</a>`)}</p>`;
   });
 
 

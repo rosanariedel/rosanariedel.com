@@ -1,6 +1,5 @@
 {
   "title": "CD Pamela Fom",
-  "title_en": "Pamela Fom · album art",
   "year": null,
   "placeholder": false,
   "hidden": false,
@@ -10,21 +9,22 @@
     "design": 3,
     "music": 3
   },
+  "title_en": "Pamela Fom · album art",
   "text": "Projeto gráfico e ilustrações para o CD da cantora Pamela Fom.",
   "text_en": "Art and illustrations for singer Pamela Fom's album.",
   "images": [
-    "images/pamela_05_600.jpg",
     "images/pamela_03_600.jpg",
-    "images/pamela_01_600.jpg",
-    "images/pamela_04_600.jpg",
-    "images/pamela_02_600.jpg",
+    "images/pamela_05_600.jpg",
+    "images/pam-fom_005_800.jpg",
     "images/pam-fom_006_800.jpg",
     "images/pam-fom_001_800.jpg",
-    "images/pam-fom_007_800.jpg",
-    "images/pam-fom_005_800.jpg",
     "images/pam-fom_004_800.jpg",
+    "images/pamela_01_600.jpg",
+    "images/pam-fom_007_800.jpg",
     "images/pam-fom_002_800.jpg",
-    "images/pam-fom_003_800.jpg"
+    "images/pam-fom_003_800.jpg",
+    "images/pamela_04_600.jpg",
+    "images/pamela_02_600.jpg"
   ],
   "videos": [],
   "links": [],

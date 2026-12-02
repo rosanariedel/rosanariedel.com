@@ -50,7 +50,8 @@
      "poster": "content/projects/amazing-life/videos/counterfeit-hight-school-bumper-v2.jpg",
      "title": "Counterfeit",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/b3cab95a-af7c-4e3e-b36e-f4d37a2c2079/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -58,7 +59,8 @@
      "poster": "content/projects/amazing-life/videos/make-memories-bumper.jpg",
      "title": "Make Memories",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c33a349d-210f-4fbb-9b35-b2ba6e675c94/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -66,7 +68,8 @@
      "poster": "content/projects/amazing-life/videos/social-cues-bumper-v2.jpg",
      "title": "Social Cues",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/290d29d1-868d-4274-8085-298d0f78d364/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -74,7 +77,8 @@
      "poster": "content/projects/amazing-life/videos/build-to-last-bumper.jpg",
      "title": "Build To Last",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/0b9e116d-0462-4373-9a00-3f000f43abe1/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -82,7 +86,8 @@
      "poster": "content/projects/amazing-life/videos/made-to-last-bumper.jpg",
      "title": "Made To Last",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/20a54723-a698-423b-9735-25251b61e787/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -90,7 +95,8 @@
      "poster": "content/projects/amazing-life/videos/level-up-ms-bumper.jpg",
      "title": "Level Up",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/e3ac07f7-4f92-4f2c-bde7-243d1ad8125b/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -98,7 +104,8 @@
      "poster": "content/projects/amazing-life/videos/make-space-ms-bumper.jpg",
      "title": "Make Space",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/85791b78-cd11-4abc-8162-6c8fc561d695/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -106,7 +113,8 @@
      "poster": "content/projects/amazing-life/videos/hey-god-ms-bumper.jpg",
      "title": "Hey God",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/b454529c-b256-4d2c-98b4-95cf09776659/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -114,7 +122,8 @@
      "poster": "content/projects/amazing-life/videos/beyond-hs-bumper.jpg",
      "title": "Beyond",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/9276a659-9044-4ea8-9983-748ad0bfa8e0/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -122,7 +131,8 @@
      "poster": "content/projects/amazing-life/videos/hs-choices-bumper.jpg",
      "title": "Choices",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/50e00a85-f590-47d7-8b21-53a94c7cefad/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -130,7 +140,8 @@
      "poster": "content/projects/amazing-life/videos/touch-grass-hs-loop.jpg",
      "title": "Touch Grass",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/2799c620-87ec-4426-89ab-157feee5b8db/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -138,7 +149,8 @@
      "poster": "content/projects/amazing-life/videos/closer-hs-bumper.jpg",
      "title": "Closer",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/ce53df8b-6f9d-4ab5-b9a0-83cc1ad406ba/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -146,7 +158,8 @@
      "poster": "content/projects/amazing-life/videos/1020-north-star-middle-school-ident-bumper.jpg",
      "title": "North Star",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/52ddbaba-66fb-495a-bdfa-c3730194d6ca/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -154,7 +167,8 @@
      "poster": "content/projects/amazing-life/videos/cr-loop.jpg",
      "title": "Cr",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/38db15db-d1e4-41ec-a7ad-943314dade83/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -191,7 +205,8 @@
      "poster": "content/projects/easter-jam/videos/trailer.jpg",
      "title": "Easter Jam 2025 · trailer",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/b29dc0c7-3eba-4e32-882d-ccaaeeda2ff6/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -432,7 +447,8 @@
      "poster": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.jpg",
      "title": "Stitch · ventilador tripé",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/93ee588d-9217-4b84-abef-f3b310fb9b29/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -440,7 +456,8 @@
      "poster": "content/projects/disney-ventiladores/videos/stitch-desk-fan.jpg",
      "title": "Stitch · ventilador de mesa",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/ffffec96-e807-4126-82e3-61587a4ed0a0/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -448,7 +465,8 @@
      "poster": "content/projects/disney-ventiladores/videos/pooh-desk-fan.jpg",
      "title": "Pooh · ventilador de mesa",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/b7bcbcee-155c-4c33-9e4d-657d4f885d9d/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -456,7 +474,8 @@
      "poster": "content/projects/disney-ventiladores/videos/neck-fan-stitch.jpg",
      "title": "Neck fan · Stitch",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/ff70b602-f3b4-4987-8f47-c7fa02fd0397/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -464,7 +483,8 @@
      "poster": "content/projects/disney-ventiladores/videos/neck-fan-pooh.jpg",
      "title": "Neck fan · Pooh",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/3cfe79eb-6e42-4f34-ba13-7e5ca3dc9849/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -472,7 +492,8 @@
      "poster": "content/projects/disney-ventiladores/videos/neck-fan-nbc.jpg",
      "title": "Neck fan · O Estranho Mundo de Jack",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/6fad91de-3d08-403a-bae3-ce12efdd4851/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -480,7 +501,8 @@
      "poster": "content/projects/disney-ventiladores/videos/neck-fan-how-to.jpg",
      "title": "Neck fan · como usar",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/3da36026-135e-42ec-9fec-8ab8dfd39706/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -521,7 +543,8 @@
      "poster": "content/projects/heidi-klum-roblox/videos/final.jpg",
      "title": "Vídeo final",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/61629972-7db7-419a-89e2-d408520d4617/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -530,7 +553,8 @@
      "title": "Making of",
      "mko": true,
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/9bdd1e30-fe53-4353-8c50-27f6043842a9/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -570,7 +594,8 @@
      "poster": "content/projects/i-see-stars/videos/final.jpg",
      "title": "I See Stars · render final",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c80f1472-061f-4008-9bfb-ae711cb4d768/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -578,7 +603,8 @@
      "poster": "content/projects/i-see-stars/videos/palco.jpg",
      "title": "Composição no palco",
      "w": 960,
-     "h": 398
+     "h": 398,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/062707c0-313d-4374-90b9-2a3a977c9c97/playlist.m3u8"
     }
    ],
    "cover": "content/projects/i-see-stars/images/capa.jpg",
@@ -663,7 +689,8 @@
      "title": "Apresentação do conceito",
      "start": 15,
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/8ae6be5a-d1d2-4689-b32b-206b8bdfee7b/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -672,7 +699,8 @@
      "title": "Making of",
      "mko": true,
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/79fa3a68-7622-4b42-9234-ca7315a0629c/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -720,7 +748,8 @@
      "poster": "content/projects/tiro-no-escuro/videos/reel.jpg",
      "title": "Reel",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/e9e6c4f1-a2cd-4b9b-8ce6-5562cd3d78cf/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -728,7 +757,8 @@
      "poster": "content/projects/tiro-no-escuro/videos/graficos.jpg",
      "title": "Gráficos",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/6f37d98b-231e-4ec5-91d5-ed4f0bc4f2cd/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -736,7 +766,8 @@
      "poster": "content/projects/tiro-no-escuro/videos/viela.jpg",
      "title": "Compra ilegal · viela",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/6cbd415f-7764-45c1-ac33-02e07372a8e5/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -772,7 +803,8 @@
      "poster": "content/projects/bbb-1000-bracos/videos/danca-2.jpg",
      "title": "Dança 2",
      "w": 720,
-     "h": 1280
+     "h": 1280,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/9fdcc00f-b2da-4381-839a-4aac337a68fa/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -780,7 +812,8 @@
      "poster": "content/projects/bbb-1000-bracos/videos/danca-1.jpg",
      "title": "Dança 1",
      "w": 480,
-     "h": 848
+     "h": 848,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/192e952c-d2cc-4cf1-937c-f880535bafa2/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -788,7 +821,8 @@
      "poster": "content/projects/bbb-1000-bracos/videos/danca-3.jpg",
      "title": "Dança 3",
      "w": 480,
-     "h": 848
+     "h": 848,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/46e715ec-351d-4d3e-b4dd-1b0c8560bda7/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -796,7 +830,8 @@
      "poster": "content/projects/bbb-1000-bracos/videos/story-tiago-leifert.jpg",
      "title": "Story do Tiago Leifert",
      "w": 720,
-     "h": 1280
+     "h": 1280,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c4aba099-eb4c-443c-ab59-081e1754da6f/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -832,7 +867,8 @@
      "poster": "content/projects/loreal/videos/effaclar.jpg",
      "title": "Effaclar · refil",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/2eeefc70-f9db-4736-9ef6-55fd530d4558/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -840,7 +876,8 @@
      "poster": "content/projects/loreal/videos/salicyli.jpg",
      "title": "Salicyli · pack reveal",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/13e4e233-c77b-4a81-9099-fb4fc1bba7e5/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -877,7 +914,8 @@
      "poster": "content/projects/mcdonalds/videos/gomc.jpg",
      "title": "McDonald's",
      "w": 1080,
-     "h": 1080
+     "h": 1080,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/5be036ca-b121-4cce-b2a2-26bd2db93101/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -913,7 +951,8 @@
      "poster": "content/projects/vtex-io/videos/vtex-io.jpg",
      "title": "VTEX IO",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/a5b87b91-dd02-460d-beb6-3b3935258c52/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -949,7 +988,8 @@
      "poster": "content/projects/vtex-ipo/videos/taurus-teaser.jpg",
      "title": "VTEX · Taurus teaser",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/8779ec96-6b0a-4c42-b7e3-4e37717fdfd2/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -984,7 +1024,8 @@
      "poster": "content/projects/xp-inc/videos/xp-inc.jpg",
      "title": "XP Inc.",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/5f22f064-bb23-486f-8de2-b11b0c8430a8/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -993,7 +1034,8 @@
      "title": "Making of · chroma",
      "mko": true,
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c2420a58-9cbc-429d-b812-63e5b0cb410d/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1042,7 +1084,8 @@
      "poster": "content/projects/bbb20-identidade/videos/id-visual.jpg",
      "title": "BBB20 · identidade visual",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/5c43fc97-140f-4ffd-9c1c-e1a3a0a96afd/playlist.m3u8"
     }
    ],
    "cover": "content/projects/bbb20-identidade/images/capa-bbb20.jpg",
@@ -1092,7 +1135,8 @@
      "poster": "content/projects/bbb20-nao-toque/videos/nao-toque.jpg",
      "title": "Não Toque · exposição de arte",
      "w": 1706,
-     "h": 960
+     "h": 960,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/0932b32e-0c6d-4082-9e91-51a5e48a4cb7/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1126,7 +1170,8 @@
      "poster": "content/projects/cultura-inglesa/videos/todos-os-publicos.jpg",
      "title": "Cultura Inglesa · Todos os públicos",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/bf46dbff-8c31-49dc-8eea-d33b8cc7bc74/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1162,7 +1207,8 @@
      "poster": "content/projects/bbb-estudio-virtual/videos/dancinha.jpg",
      "title": "Estúdio virtual · dancinha",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/4a7a8417-32bf-4746-80ea-a8ca20c466c3/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1170,7 +1216,8 @@
      "poster": "content/projects/bbb-estudio-virtual/videos/cubo.jpg",
      "title": "Estúdio virtual · cubo",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/8be3f1e5-26dc-46b7-bc32-d6cf1e5f92a0/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1178,7 +1225,8 @@
      "poster": "content/projects/bbb-estudio-virtual/videos/dia-errado.jpg",
      "title": "Efeito · dia errado",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/746cc05b-72d8-43b7-aeec-05d9995996e7/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1260,7 +1308,7 @@
      "thumbnail": "https://i.ytimg.com/vi/Oo8_tdjkVyM/hqdefault.jpg"
     }
    ],
-   "cover": "",
+   "cover": "content/projects/Motion-Design-Financial-Times-Series/images/capa-ft-gif.gif",
    "mko_show": false,
    "view": "grid",
    "rows": [
@@ -1297,7 +1345,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb17-super-pedro-world.jpg",
      "title": "BBB17 · Super Pedro World",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c4b5a598-b1d0-4d5d-b8f7-809bac1bb0d7/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1305,7 +1354,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb17-confination.jpg",
      "title": "BBB17 · Confination",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/8f71bd5d-d0c7-44a7-9598-0c679aeb85a3/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1313,7 +1363,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-criaturas-noturnas.jpg",
      "title": "BBB18 · Criaturas noturnas",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/cf6c5b64-854b-447a-962f-bc2d254fe730/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1321,7 +1372,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-la-casa-dos-pasteis.jpg",
      "title": "BBB18 · La Casa dos Pastéis",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/22141f4a-5df7-4c40-913d-31405df1bf48/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1329,7 +1381,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-parodias.jpg",
      "title": "BBB18 · Paródias de programas",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/81f8419f-493c-457b-924d-9260ebdf1dd0/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1337,7 +1390,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-trio-mandinga.jpg",
      "title": "BBB18 · Trio Mandinga",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/824cbc78-a18d-43f6-ad6f-fa0e20c52ec3/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1345,7 +1399,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-goiabada.jpg",
      "title": "BBB18 · Goiabada",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/f0a0b56e-5815-4207-92e7-d0357fef02c8/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1353,7 +1408,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-kaysan.jpg",
      "title": "BBB18 · Kaysan",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/e6710fb6-c089-4bd3-ac08-51a0061d48a2/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1361,7 +1417,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-primos.jpg",
      "title": "BBB18 · Primos",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/4191980d-35b1-4f9b-8170-c7e520dd617b/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1369,7 +1426,8 @@
      "poster": "content/projects/bbb-efeitos-visuais/videos/bbb18-jessica.jpg",
      "title": "BBB18 · Jéssica",
      "w": 960,
-     "h": 540
+     "h": 540,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/75bc8b51-91f0-48a8-a11b-4a0fa79c375e/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1481,7 +1539,8 @@
      "poster": "content/projects/mocap-bbb/videos/mocap-1.jpg",
      "title": "Motion capture 1",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/79677706-6aca-429d-848d-22ced67d7a51/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1489,7 +1548,8 @@
      "poster": "content/projects/mocap-bbb/videos/mocap-2.jpg",
      "title": "Motion capture 2",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/c7687e93-6ef2-49d3-887a-e4d0d6042f43/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -1633,7 +1693,20 @@
     "content/projects/bbb-2016-cenografia/images/slide-023.png",
     "content/projects/bbb-2016-cenografia/images/slide-086.jpg",
     "content/projects/bbb-2016-cenografia/images/slide-087.jpg",
-    "content/projects/bbb-2016-cenografia/images/slide-082.jpg"
+    "content/projects/bbb-2016-cenografia/images/slide-082.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-01.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-02.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-03.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-04.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-05.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-06.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-07.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-08.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-09.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-10.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-11.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-12.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-13.jpg"
    ],
    "videos": [],
    "cover": "",
@@ -1680,7 +1753,8 @@
      "poster": "content/projects/EXPO-Milano-2015/videos/wall-diversidade.jpg",
      "title": "Videowall · Diversidade",
      "w": 1920,
-     "h": 468
+     "h": 468,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/cef6903d-87f5-4d57-ad16-7c26f4b744e9/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1688,7 +1762,8 @@
      "poster": "content/projects/EXPO-Milano-2015/videos/lab.jpg",
      "title": "Lab",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/970bf2bb-09a1-49bb-8615-0fcc046f7234/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1696,7 +1771,8 @@
      "poster": "content/projects/EXPO-Milano-2015/videos/videowall-54m.jpg",
      "title": "Videowall de 54 m",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/0b732a13-e0b2-4d93-81b0-1cc73a1fa3c5/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1704,7 +1780,8 @@
      "poster": "content/projects/EXPO-Milano-2015/videos/videowall-comp.jpg",
      "title": "Videowall · composição",
      "w": 1280,
-     "h": 720
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/5e0ad8d5-72ab-4439-b2d5-57116e7654b2/playlist.m3u8"
     },
     {
      "platform": "file",
@@ -1712,10 +1789,11 @@
      "poster": "content/projects/EXPO-Milano-2015/videos/formas-verdeamarelo.jpg",
      "title": "Formas orgânicas",
      "w": 1920,
-     "h": 68
+     "h": 68,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/dd4983a6-e8fd-406f-a31b-4bb16c066d3d/playlist.m3u8"
     }
    ],
-   "cover": "",
+   "cover": "content/projects/EXPO-Milano-2015/images/capa-expo-milano-brasil-logo.gif",
    "mko_show": false,
    "view": "",
    "rows": [],
@@ -1964,7 +2042,8 @@
      "poster": "content/projects/malhacao-sonhos/videos/malhacao.jpg",
      "title": "Malhação Sonhos",
      "w": 1920,
-     "h": 1076
+     "h": 1076,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/6bf44295-afe3-4c88-823a-40c444f809c3/playlist.m3u8"
     }
    ],
    "cover": "",
@@ -2269,18 +2348,18 @@
    "text": "Projeto gráfico e ilustrações para o CD da cantora Pamela Fom.",
    "text_en": "Art and illustrations for singer Pamela Fom's album.",
    "images": [
-    "content/projects/cd-pamela-fom/images/pamela_05_600.jpg",
     "content/projects/cd-pamela-fom/images/pamela_03_600.jpg",
-    "content/projects/cd-pamela-fom/images/pamela_01_600.jpg",
-    "content/projects/cd-pamela-fom/images/pamela_04_600.jpg",
-    "content/projects/cd-pamela-fom/images/pamela_02_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_05_600.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_005_800.jpg",
     "content/projects/cd-pamela-fom/images/pam-fom_006_800.jpg",
     "content/projects/cd-pamela-fom/images/pam-fom_001_800.jpg",
-    "content/projects/cd-pamela-fom/images/pam-fom_007_800.jpg",
-    "content/projects/cd-pamela-fom/images/pam-fom_005_800.jpg",
     "content/projects/cd-pamela-fom/images/pam-fom_004_800.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_01_600.jpg",
+    "content/projects/cd-pamela-fom/images/pam-fom_007_800.jpg",
     "content/projects/cd-pamela-fom/images/pam-fom_002_800.jpg",
-    "content/projects/cd-pamela-fom/images/pam-fom_003_800.jpg"
+    "content/projects/cd-pamela-fom/images/pam-fom_003_800.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_04_600.jpg",
+    "content/projects/cd-pamela-fom/images/pamela_02_600.jpg"
    ],
    "videos": [],
    "cover": "",

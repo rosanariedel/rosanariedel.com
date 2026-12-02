@@ -271,6 +271,7 @@ body.linking .word { cursor: crosshair; }
 .vi-open { margin: 10px 0 0; font: 300 11px var(--font); letter-spacing: .1em; color: #6c6d74; text-transform: uppercase; }
 .vi-links { list-style: none; padding: 0; margin: 10px auto 0; font: 300 12.5px/1.6 var(--font); text-align: left; max-width: 620px; }
 .vi-links a { color: #ddd; }
+.vi-text a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* grade de vídeos (2-3-2, etc.): tudo tocando junto, sem som */
 .vgrid { display: flex; flex-direction: column; gap: 6px; max-height: 100%; }
