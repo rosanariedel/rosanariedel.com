@@ -1,0 +1,43 @@
+{
+ "title": "Disney · Ventiladores",
+ "year": 2025,
+ "placeholder": false,
+ "hidden": false,
+ "tags": {
+  "disney": 5,
+  "product": 4,
+  "packaging": 5,
+  "marketing-videos": 4,
+  "motion": 4,
+  "design": 4
+ },
+ "title_en": "Disney · Fans",
+ "text": "Ventiladores portáteis Disney. No Portable Tripod Fan (Stitch, Angel, Pooh e Mickey) fiz as embalagens e o vídeo de marketing. Nos Neck Fans, criei as estampas de alguns modelos e fiz os vídeos. Nos Desk Fans do Pooh e do Stitch, fiz os vídeos.\n\nOs vídeos tocam sem som no mosaico: clique num deles para ouvir.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+ "text_en": "Disney portable fans. For the Portable Tripod Fan (Stitch, Angel, Pooh and Mickey) I designed the packaging and made the marketing video. For the Neck Fans, I created the prints for some of the models and made the videos. For the Pooh and Stitch Desk Fans, I made the videos.\n\nThe videos play muted in the mosaic: click one to hear it.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+ "links": [],
+ "images": [
+  "@disney-ventiladores/videos/stitch-tripod-fan.mp4",
+  "images/disney-fans-tripod-01.jpg",
+  "images/disney-fans-tripod-02.jpg",
+  "images/disney-fans-tripod-03.jpg",
+  "images/disney-fans-tripod-04.jpg",
+  "images/disney-fans-tripod-05.jpg",
+  "images/disney-fans-tripod-06.jpg",
+  "images/disney-fans-tripod-07.jpg",
+  "images/disney-fans-tripod-08.jpg",
+  "images/disney-fans-tripod-09.jpg",
+  "@disney-ventiladores/videos/pooh-desk-fan.mp4",
+  "images/disney-fans-01.jpg",
+  "images/disney-fans-02.jpg",
+  "@disney-ventiladores/videos/stitch-desk-fan.mp4",
+  "@disney-ventiladores/videos/neck-fan-stitch.mp4",
+  "images/disney-fans-03.jpg",
+  "images/disney-fans-05.jpg",
+  "@disney-ventiladores/videos/neck-fan-nbc.mp4",
+  "@disney-ventiladores/videos/neck-fan-pooh.mp4",
+  "images/disney-fans-04.jpg"
+ ],
+ "videos": [],
+ "cover": "images/disney-fans-tripod-01.jpg",
+ "hearts": 3
+}

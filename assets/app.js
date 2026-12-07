@@ -27,11 +27,11 @@
   const UI = {
     pt: { hint: "passe o mouse · clique numa palavra", hintTouch: "toque numa palavra · toque de novo para abrir",
           soon: (n) => `Trabalhos de <b>${n}</b> chegando em breve ✦`, example: "em breve", here: "em breve",
-          phText: "Este trabalho chega em breve por aqui.", open: "clique no do meio para abrir ✦", openTouch: "toque no do meio para abrir ✦", works: "trabalho(s)", close: "Fechar", mkoPlay: "clique no do meio para assistir ▶", mkoPlayTouch: "toque no do meio para assistir ▶", seeWork: "ver o trabalho completo →",
+          phText: "Este trabalho chega em breve por aqui.", open: "clique no do meio para abrir ✦", openTouch: "toque no do meio para abrir ✦", works: "trabalho(s)", close: "Fechar", mkoPlay: "clique no do meio para assistir ▶", mkoPlayTouch: "toque no do meio para assistir ▶", seeWork: "ver o trabalho completo →", zoom: "ver a imagem maior", sound: "ligar ou desligar o som",
           prev: "Anterior", next: "Próxima", play: "Tocar vídeo", image: "imagem", sound: "Ligar ou desligar o som" },
     en: { hint: "hover around · click a word", hintTouch: "tap a word · tap again to open",
           soon: (n) => `<b>${n}</b> work coming soon ✦`, example: "coming soon", here: "coming soon",
-          phText: "This work is coming soon.", open: "click the center one to open ✦", openTouch: "tap the center one to open ✦", works: "project(s)", close: "Close", mkoPlay: "click the center one to watch ▶", mkoPlayTouch: "tap the center one to watch ▶", seeWork: "see the full project →",
+          phText: "This work is coming soon.", open: "click the center one to open ✦", openTouch: "tap the center one to open ✦", works: "project(s)", close: "Close", mkoPlay: "click the center one to watch ▶", mkoPlayTouch: "tap the center one to watch ▶", seeWork: "see the full project →", zoom: "see the image larger", sound: "turn the sound on or off",
           prev: "Previous", next: "Next", play: "Play video", image: "image", sound: "Sound on or off" },
   };
   let lang = (() => {
@@ -923,6 +923,9 @@
     viewer.querySelectorAll("video").forEach((v) => v.pause());
     viewer.querySelectorAll("iframe").forEach((f) => f.remove());
     const s = viewer.querySelector(".solo"); if (s) s.remove();
+    const lb = document.querySelector(".lightbox"); if (lb) lb.remove();
+    viewer.classList.remove("is-scroll");
+    vInfo.hidden = false;
   }
   viewer.querySelector(".vw-back").onclick = closeViewer;
   // clicar em qualquer espaço vazio (fora das imagens, vídeos e textos) também fecha
@@ -960,8 +963,13 @@
   }
 
   // nível 1: os trabalhos de uma tag
+  // conta no Umami o que a pessoa faz (só no site no ar; sem cookies)
+  function track(name, data) { try { if (window.umami) umami.track(name, data); } catch (_) { /* ok */ } }
+  addEventListener("click", (e) => { const a = e.target.closest && e.target.closest('a[href^="mailto:"]'); if (a) track("email"); }, true);
+
   function openTag(node, startAt = 0) {
     if (!node) return;
+    track("palavra", { palavra: node.id });
     setFocus(node);
     // na tag "making of", o vídeo de making of entra direto no carrossel (sem abrir o trabalho todo)
     const list = node.id === MKO
@@ -1015,6 +1023,7 @@
 
   // nível 2: um trabalho
   function openProject(p, node, fromIndex) {
+    track("trabalho", { trabalho: p.slug, palavra: node ? node.id : "" });
     stopMedia();
     showViewer();
     vState = { node, project: p, fromIndex: fromIndex || 0 };
@@ -1026,6 +1035,7 @@
     vStage.innerHTML = "";
     viewer.classList.toggle("is-grid", isGrid(p));
     if (isGrid(p)) return buildGrid(vStage, p);
+    return buildScroll(p);
     const items = [...mainVideos(p).map((v) => ({ type: "video", ...v })), ...p.images.map((src) => ({ type: "image", src }))];
     if (!items.length) {
       vStage.innerHTML = `<div class="cf"><div class="cf-card center solo-card" style="transform:translate(-50%,-50%)"><div class="cover"><div class="ph" style="--g:${gradOf(projectColors(p))}">${u("here")}</div></div></div></div>`;
@@ -1066,12 +1076,128 @@
     vState.cf = cf;
   }
 
+  /* ---- trabalho aberto: um painel que rola, vídeos primeiro, depois o texto e as imagens ---- */
+  function buildScroll(p) {
+    viewer.classList.add("is-scroll");
+    vInfo.hidden = true;
+    const vids = mainVideos(p), imgs = p.images;
+    const col = document.createElement("div");
+    col.className = "vp";
+    const vidHTML = (v, i) => `<div class="vp-video" data-i="${i}" style="--r:${ratioOf(v).toFixed(4)}">
+        ${posterOf(v) ? `<img src="${esc(posterOf(v))}" alt="" draggable="false">` : ""}<span class="play" aria-hidden="true"></span>
+        ${v.title && vids.length > 1 ? `<span class="vid-title">${esc(v.title)}</span>` : ""}</div>`;
+    col.innerHTML = (vids[0] ? vidHTML(vids[0], 0) : "")
+      + `<div class="vp-info">${infoHTML(p, false)}</div>`
+      + vids.slice(1).map((v, i) => vidHTML(v, i + 1)).join("")
+      + (imgs.length ? `<div class="vp-mosaic">${imgs.map((src, i) => {
+        const lv = (p.img_vid || [])[i];
+        if (lv) return `<button class="vp-img vp-loop" data-i="${i}" aria-label="${u("sound")}"><video ${vSrc(lv)} muted loop playsinline preload="none" poster="${esc(lv.poster || "")}"></video><span class="snd" aria-hidden="true"></span></button>`;
+        return `<button class="vp-img${p.look === "product" ? " product" : ""}" data-i="${i}" aria-label="${u("zoom")}"><img src="${esc(src)}" alt="" loading="${i < 6 ? "eager" : "lazy"}" draggable="false"></button>`;
+      }).join("")}</div>` : "")
+      + (!vids.length && !imgs.length ? `<div class="vp-ph"><div class="ph" style="--g:${gradOf(projectColors(p))}">${u("here")}</div></div>` : "");
+    vStage.appendChild(col);
+    vStage.scrollTop = 0;
+    col.querySelectorAll(".chip").forEach((c) => (c.onclick = () => openTag(byId[c.dataset.id])));
+    // vídeo: toca ali mesmo, com som (um por vez)
+    col.querySelectorAll(".vp-video").forEach((box) => (box.onclick = () => {
+      if (box.classList.contains("on")) return;
+      col.querySelectorAll(".vp-video.on").forEach((o) => { o.classList.remove("on"); o.innerHTML = o._html; });
+      const v = vids[+box.dataset.i];
+      box._html = box.innerHTML; box.classList.add("on");
+      box.innerHTML = playerHTML(v, startOf(v), true);
+      track("video", { trabalho: p.slug, video: v.title || v.src || v.id || "" });
+      const el = box.querySelector("video");
+      if (el) el.addEventListener("loadedmetadata", () => { if (startOf(v)) el.currentTime = startOf(v); el.play().catch(() => {}); }, { once: true });
+    }));
+    // imagem: abre grande
+    // (os vídeos do mosaico ficam fora da imagem grande)
+    const still = imgs.map((src, i) => ((p.img_vid || [])[i] ? null : src));
+    const stillList = still.filter(Boolean);
+    col.querySelectorAll(".vp-img").forEach((b) => {
+      const k = +b.dataset.i, wh = (p.img_wh || [])[k] || [4, 3];
+      b._r = wh[0] / wh[1];
+      if (b.classList.contains("vp-loop")) {
+        // vídeo do mosaico: toca mudo quando aparece na tela; clicar liga/desliga o som
+        const el = b.querySelector("video");
+        b.onclick = () => {
+          const on = el.muted;
+          col.querySelectorAll(".vp-loop video").forEach((o) => { o.muted = true; o.parentNode.classList.remove("loud"); });
+          if (on) { el.muted = false; b.classList.add("loud"); el.play().catch(() => {}); track("video", { trabalho: p.slug, video: imgs[k].split("/").pop() }); }
+        };
+        loopSeen.observe(el);
+      } else b.onclick = () => lightbox(stillList, still.slice(0, k).filter(Boolean).length, p.look === "product");
+    });
+    const m = col.querySelector(".vp-mosaic");
+    if (m) { layoutMosaic(m); vState.fit = () => layoutMosaic(m); }
+  }
+
+  const loopSeen = new IntersectionObserver((es) => es.forEach((e) => {
+    const el = e.target;
+    if (e.isIntersecting) { if (el.preload === "none") el.preload = "auto"; el.play().catch(() => {}); }
+    else el.pause();
+  }), { threshold: 0.25 });
+
+  // mosaico em fileiras justificadas: cada fileira tem uma altura só, as imagens mantêm o formato
+  // (nada é cortado) e juntas ocupam a largura toda; a última fileira não estica
+  function layoutMosaic(box) {
+    const W = box.clientWidth - 1;
+    if (W <= 0) return;
+    const phone = W < 520, gap = phone ? 4 : 6;
+    const H = phone ? 150 : Math.min(300, Math.max(200, W / 4));
+    let row = [], sum = 0;
+    const flush = (last) => {
+      let h = (W - gap * (row.length - 1)) / sum;
+      if (last && h > H * 1.3) h = H;
+      row.forEach((el) => { el.style.width = Math.floor(el._r * h * 100) / 100 + "px"; el.style.height = Math.floor(h * 100) / 100 + "px"; });
+      row = []; sum = 0;
+    };
+    for (const el of box.children) {
+      row.push(el); sum += el._r;
+      if (sum * H + gap * (row.length - 1) >= W) flush(false);
+    }
+    if (row.length) flush(true);
+  }
+
+  // imagem em tela cheia: setas, arrastar para os lados, Esc ou × para fechar
+  function lightbox(list, i, product) {
+    track("imagem", { trabalho: vState && vState.project ? vState.project.slug : "", n: i + 1 });
+    const old = document.querySelector(".lightbox"); if (old) old.remove();
+    const lb = document.createElement("div");
+    lb.className = "lightbox" + (product ? " product" : "");
+    lb.innerHTML = `<img alt="" draggable="false"><button class="vw-x lb-x" aria-label="${u("close")}">×</button>`
+      + (list.length > 1 ? `<button class="lb-nav prev" aria-label="←">‹</button><button class="lb-nav next" aria-label="→">›</button><span class="lb-n"></span>` : "");
+    document.body.appendChild(lb);
+    const img = lb.querySelector("img"), n = lb.querySelector(".lb-n");
+    const show = (k) => { i = (k + list.length) % list.length; img.src = list[i]; if (n) n.textContent = `${i + 1} / ${list.length}`; };
+    const close = () => { lb.remove(); removeEventListener("keydown", key, true); };
+    const key = (e) => {
+      if (e.key === "Escape") { e.stopPropagation(); close(); }
+      else if (e.key === "ArrowRight") { e.stopPropagation(); show(i + 1); }
+      else if (e.key === "ArrowLeft") { e.stopPropagation(); show(i - 1); }
+    };
+    addEventListener("keydown", key, true);
+    lb.querySelector(".lb-x").onclick = close;
+    if (list.length > 1) { lb.querySelector(".prev").onclick = () => show(i - 1); lb.querySelector(".next").onclick = () => show(i + 1); }
+    let x0 = null, y0 = 0, multi = false;
+    lb.addEventListener("touchstart", (e) => { multi = e.touches.length > 1; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    lb.addEventListener("touchend", (e) => {
+      if (x0 === null || multi) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) && list.length > 1) show(i + (dx < 0 ? 1 : -1));
+    });
+    lb.addEventListener("click", (e) => { if (e.target === lb) close(); });
+    show(i);
+    requestAnimationFrame(() => lb.classList.add("on"));
+  }
+
   // vídeo que já está no Bunny toca de lá (a qualidade se ajusta à internet); senão, o arquivo do site
   const vSrc = (v, frag = "") => (v.hls ? `data-hls="${esc(v.hls)}" data-src="${esc(v.src)}${frag}"` : `src="${esc(v.src)}${frag}"`);
   function hlsOn(el) {
     if (el._hls || el.getAttribute("src")) return;
     const url = el.dataset.hls;
-    if (window.Hls && Hls.isSupported()) {
+    // Safari e iPhone tocam esse formato sozinhos (mais confiável lá); os outros usam o hls.js
+    if (el.canPlayType("application/vnd.apple.mpegurl") && !/chrome|android|firefox/i.test(navigator.userAgent)) el.src = url;
+    else if (window.Hls && Hls.isSupported()) {
       const h = new Hls({ capLevelToPlayerSize: true, startLevel: -1, abrEwmaDefaultEstimate: 4e6 });
       h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) { h.destroy(); el._hls = null; el.src = el.dataset.src; } });
       h.loadSource(url); h.attachMedia(el); el._hls = h;
@@ -1188,6 +1314,7 @@
     showSolo(v, tv ? tv.currentTime : (tf && ytTime.get(tf.contentWindow)) || startOf(v));
   }
   function showSolo(v, t) {
+    track("video", { trabalho: vState && vState.project ? vState.project.slug : "making-of", video: v.title || v.src || v.id || "" });
     const old = viewer.querySelector(".solo"); if (old) old.remove();
     const s = document.createElement("div");
     s.className = "solo" + (ratioOf(v) < 1 ? " tall" : "");
@@ -1209,7 +1336,8 @@
   addEventListener("pointermove", (e) => { wm.x = e.clientX; wm.y = e.clientY; }, { passive: true });
   const vInner = viewer.querySelector(".vw-inner");
   function floatViewer(now) {
-    if (!viewer.hidden && !reduceMotion && innerWidth > 640) {
+    if (viewer.classList.contains("is-scroll")) vStage.style.translate = "";
+    else if (!viewer.hidden && !reduceMotion && innerWidth > 640) {
       const t = now / 1000;
       wm.sx += ((wm.x / innerWidth - 0.5) - wm.sx) * 0.03;
       wm.sy += ((wm.y / innerHeight - 0.5) - wm.sy) * 0.03;
@@ -1246,6 +1374,7 @@
 
   document.getElementById("about-btn").addEventListener("click", () => {
     if (!about) return;
+    track("sobre");
     stopMedia();
     showViewer();
     vState = { node: null, project: null };
@@ -1262,6 +1391,7 @@
     b.addEventListener("click", () => {
       if (b.dataset.l === lang) return;
       lang = b.dataset.l;
+      track("idioma", { idioma: lang });
       try { localStorage.setItem("site-lang", lang); } catch (e) { /* sem storage */ }
       setUIText();
       closeAll(true);

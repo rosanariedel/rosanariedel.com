@@ -1,0 +1,31 @@
+{
+ "title": "Disney · Mouse sem fio moldado",
+ "year": 2025,
+ "placeholder": false,
+ "hidden": false,
+ "tags": {
+  "disney": 5,
+  "product": 5,
+  "computer-accessories": 5,
+  "design": 4,
+  "packaging": 3
+ },
+ "title_en": "Disney · Molded wireless mouse",
+ "text": "Mouse sem fio com orelhas, antenas e asas moldadas: Stitch, Angel, Pooh e Jack & Sally, com as embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+ "text_en": "Wireless mice with molded ears, antennae and wings: Stitch, Angel, Pooh and Jack & Sally, with their packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+ "links": [],
+ "images": [
+  "images/disney-molded-mouse-01.jpg",
+  "images/disney-molded-mouse-02.jpg",
+  "images/disney-molded-mouse-03.jpg",
+  "images/disney-molded-mouse-04.jpg",
+  "images/disney-molded-mouse-05.jpg",
+  "images/disney-molded-mouse-06.jpg",
+  "images/disney-molded-mouse-07.jpg",
+  "images/disney-molded-mouse-08.jpg",
+  "images/disney-molded-mouse-09.jpg"
+ ],
+ "videos": [],
+ "cover": "images/disney-molded-mouse-01.jpg",
+ "hearts": 3
+}

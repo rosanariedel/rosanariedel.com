@@ -1,0 +1,40 @@
+{
+  "title": "Disney100 · Coleção 100 anos",
+  "year": 2023,
+  "placeholder": false,
+  "hidden": false,
+  "tags": {
+    "disney": 5,
+    "product": 5,
+    "phone-accessories": 5,
+    "packaging": 4,
+    "design": 4,
+    "power": 3
+  },
+  "title_en": "Disney100 · 100 Years Collection",
+  "text": "Coleção dos 100 anos da Disney: SpinPops holográficos com acabamento especial (a série Heritage Sketch, com 12 personagens, todos com samples aprovados), power banks com arte Heritage (Steamboat Willie, Pato Donald e Pateta), caixas de som do Mickey e da Minnie e suporte de celular, com as embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+  "text_en": "Disney's 100th anniversary collection: holographic SpinPops with a special finish (the Heritage Sketch series, 12 characters, all with approved samples), power banks with Heritage art (Steamboat Willie, Donald Duck and Goofy), Mickey and Minnie speakers and a phone stand, with their packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+  "images": [
+    "images/disney-100-01.jpg",
+    "images/disney-100-heritage-art.jpg",
+    "images/disney-100-heritage-samples.jpg",
+    "images/disney-100-02.jpg",
+    "images/disney-100-03.jpg",
+    "images/disney-100-04.jpg",
+    "images/disney-100-05.jpg",
+    "images/disney-100-06.jpg",
+    "images/disney-100-07.jpg",
+    "images/disney-100-08.jpg",
+    "images/disney-100-09.jpg",
+    "images/disney-100-10.jpg",
+    "images/disney-100-11.jpg",
+    "images/disney-100-13.jpg",
+    "images/disney-100-14.jpg",
+    "images/disney-100-15.jpg",
+    "images/disney-100-16.jpg"
+  ],
+  "videos": [],
+  "links": [],
+  "cover": "images/disney-100-01.jpg",
+  "hearts": 4
+}

@@ -17,6 +17,15 @@
    "images": [
     "content/projects/este-site/images/nuvem.jpg"
    ],
+   "img_wh": [
+    [
+     800,
+     500
+    ]
+   ],
+   "img_vid": [
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -43,6 +52,8 @@
    "text": "Vinhetas da série para estudantes da Orange / Amazing Life Foundation. Colaboração em motion design desde 2022, montando e gerenciando times para cada projeto. \"Pixels em movimento para mover pessoas.\"",
    "text_en": "Bumpers for the Orange / Amazing Life Foundation student series. An ongoing motion design collaboration since 2022, building and managing a team for each project. \"Moving pixels for the purpose of moving people.\"",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -182,6 +193,621 @@
    "links": []
   },
   {
+   "slug": "disney-fans",
+   "title": "Disney · Ventiladores",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "product": 4,
+    "packaging": 5,
+    "marketing-videos": 4,
+    "motion": 4,
+    "design": 4
+   },
+   "title_en": "Disney · Fans",
+   "text": "Ventiladores portáteis Disney. No Portable Tripod Fan (Stitch, Angel, Pooh e Mickey) fiz as embalagens e o vídeo de marketing. Nos Neck Fans, criei as estampas de alguns modelos e fiz os vídeos. Nos Desk Fans do Pooh e do Stitch, fiz os vídeos.\n\nOs vídeos tocam sem som no mosaico: clique num deles para ouvir.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "Disney portable fans. For the Portable Tripod Fan (Stitch, Angel, Pooh and Mickey) I designed the packaging and made the marketing video. For the Neck Fans, I created the prints for some of the models and made the videos. For the Pooh and Stitch Desk Fans, I made the videos.\n\nThe videos play muted in the mosaic: click one to hear it.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+   "images": [
+    "content/projects/disney-ventiladores/videos/stitch-tripod-fan.mp4",
+    "content/projects/disney-fans/images/disney-fans-tripod-01.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-02.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-03.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-04.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-05.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-06.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-07.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-08.jpg",
+    "content/projects/disney-fans/images/disney-fans-tripod-09.jpg",
+    "content/projects/disney-ventiladores/videos/pooh-desk-fan.mp4",
+    "content/projects/disney-fans/images/disney-fans-01.jpg",
+    "content/projects/disney-fans/images/disney-fans-02.jpg",
+    "content/projects/disney-ventiladores/videos/stitch-desk-fan.mp4",
+    "content/projects/disney-ventiladores/videos/neck-fan-stitch.mp4",
+    "content/projects/disney-fans/images/disney-fans-03.jpg",
+    "content/projects/disney-fans/images/disney-fans-05.jpg",
+    "content/projects/disney-ventiladores/videos/neck-fan-nbc.mp4",
+    "content/projects/disney-ventiladores/videos/neck-fan-pooh.mp4",
+    "content/projects/disney-fans/images/disney-fans-04.jpg"
+   ],
+   "img_wh": [
+    [
+     1280,
+     720
+    ],
+    [
+     912,
+     1600
+    ],
+    [
+     900,
+     1600
+    ],
+    [
+     934,
+     1600
+    ],
+    [
+     974,
+     1596
+    ],
+    [
+     1338,
+     2352
+    ],
+    [
+     1338,
+     2352
+    ],
+    [
+     1338,
+     2352
+    ],
+    [
+     1372,
+     1182
+    ],
+    [
+     1372,
+     1072
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     1098,
+     1596
+    ],
+    [
+     938,
+     1600
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     930,
+     1600
+    ],
+    [
+     1600,
+     1600
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     1280,
+     720
+    ],
+    [
+     1558,
+     1600
+    ]
+   ],
+   "img_vid": [
+    {
+     "src": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/stitch-tripod-fan.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/93ee588d-9217-4b84-abef-f3b310fb9b29/playlist.m3u8"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "src": "content/projects/disney-ventiladores/videos/pooh-desk-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/pooh-desk-fan.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/b7bcbcee-155c-4c33-9e4d-657d4f885d9d/playlist.m3u8"
+    },
+    null,
+    null,
+    {
+     "src": "content/projects/disney-ventiladores/videos/stitch-desk-fan.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/stitch-desk-fan.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/ffffec96-e807-4126-82e3-61587a4ed0a0/playlist.m3u8"
+    },
+    {
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-stitch.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-stitch.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/ff70b602-f3b4-4987-8f47-c7fa02fd0397/playlist.m3u8"
+    },
+    null,
+    null,
+    {
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-nbc.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-nbc.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/6fad91de-3d08-403a-bae3-ce12efdd4851/playlist.m3u8"
+    },
+    {
+     "src": "content/projects/disney-ventiladores/videos/neck-fan-pooh.mp4",
+     "poster": "content/projects/disney-ventiladores/videos/neck-fan-pooh.jpg",
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/3cfe79eb-6e42-4f34-ba13-7e5ca3dc9849/playlist.m3u8"
+    },
+    null
+   ],
+   "videos": [],
+   "cover": "content/projects/disney-fans/images/disney-fans-tripod-01.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "disney-molded-hubs",
+   "title": "Disney · Hubs USB moldados",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "product": 5,
+    "power": 5,
+    "design": 4,
+    "packaging": 3
+   },
+   "title_en": "Disney · Molded USB hubs",
+   "text": "Hubs USB com personagens moldados: Jack, Sally, Stitch (cabeça, deitado e no globo de discoteca) e Angel. O hub do Jack e o da cabeça do Stitch eu modelei no Blender, umas das minhas primeiras modelagens 3D.\n\nNas imagens: produtos finais, embalagens, amostras e, embaixo, os 3D e renders.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "USB hubs with molded characters: Jack, Sally, Stitch (head, lying down, and in a disco ball) and Angel. I modeled the Jack hub and the Stitch head hub in Blender, some of my first 3D models.\n\nIn the images: final products, packaging, samples and, at the bottom, the 3D models and renders.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+   "images": [
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m01.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m02.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m03.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m04.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m05.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m06.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m07.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m08.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m09.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m10.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m11.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m12.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m13.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-m14.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-01.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-02.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-03.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-04.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-05.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-06.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-07.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-08.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-09.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-10.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-11.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-13.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-14.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-15.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-3d-stitch.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-3d-angel.jpg",
+    "content/projects/disney-molded-hubs/images/disney-molded-hubs-3d-jack.jpg"
+   ],
+   "img_wh": [
+    [
+     1600,
+     1226
+    ],
+    [
+     1600,
+     1398
+    ],
+    [
+     1600,
+     1192
+    ],
+    [
+     1600,
+     1398
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1306,
+     974
+    ],
+    [
+     1600,
+     1226
+    ],
+    [
+     1600,
+     1426
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1550,
+     604
+    ],
+    [
+     1600,
+     840
+    ],
+    [
+     1600,
+     834
+    ],
+    [
+     1596,
+     1152
+    ],
+    [
+     1552,
+     742
+    ],
+    [
+     1420,
+     1600
+    ],
+    [
+     1234,
+     1462
+    ],
+    [
+     1198,
+     1430
+    ],
+    [
+     1600,
+     1460
+    ],
+    [
+     1524,
+     1600
+    ],
+    [
+     1276,
+     1600
+    ],
+    [
+     1548,
+     1600
+    ],
+    [
+     1600,
+     1600
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1538,
+     712
+    ],
+    [
+     1546,
+     832
+    ],
+    [
+     1388,
+     926
+    ],
+    [
+     1600,
+     1224
+    ],
+    [
+     892,
+     900
+    ],
+    [
+     1600,
+     1200
+    ],
+    [
+     1600,
+     1200
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "videos": [],
+   "cover": "content/projects/disney-molded-hubs/images/disney-molded-hubs-m01.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "disney-molded-keyboard",
+   "title": "Disney · Molded Buddy Keyboard",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "product": 5,
+    "computer-accessories": 5,
+    "design": 4,
+    "packaging": 3
+   },
+   "title_en": "Disney · Molded Buddy Keyboard",
+   "text": "Teclado sem fio com o personagem moldado “espiando” por cima das teclas: Stitch, Angel, Pooh e Jack. Fui a designer do projeto, do conceito à embalagem.\n\nO caminho até a prateleira foi longo: os primeiros 3D da fábrica vieram com mais do que o dobro do tamanho e fora da arte, então o time de design refez os modelos (Stitch e Pooh do zero). Depois, cada amostra voltou com correções de forma e de Pantone, a linha legal ©Disney foi para o próprio molde, e ajustamos com a Disney o que a fábrica conseguia produzir.\n\nNas imagens, de cima para baixo: produto final, embalagem, amostras com Pantone e os 3D.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "A wireless keyboard with a molded character peeking over the keys: Stitch, Angel, Pooh and Jack. I was the designer on the project, from concept to packaging.\n\nThe road to the shelf was long: the factory's first 3D models came back more than twice the size and off-art, so the design team rebuilt them (Stitch and Pooh from scratch). Every sample then came back with shape and Pantone fixes, the ©Disney legal line went into the mold itself, and we worked with Disney to fit the design to what the factory could produce.\n\nIn the images, top to bottom: final product, packaging, samples with Pantone, and the 3D models.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+   "images": [
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-01.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-02.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-03.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-04.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-05.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-06.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-07.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-08.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-09.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-10.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-11.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-12.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-13.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-14.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-15.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-16.jpg",
+    "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-17.jpg"
+   ],
+   "img_wh": [
+    [
+     1600,
+     934
+    ],
+    [
+     1600,
+     658
+    ],
+    [
+     1600,
+     998
+    ],
+    [
+     1600,
+     1028
+    ],
+    [
+     1600,
+     1598
+    ],
+    [
+     1600,
+     590
+    ],
+    [
+     1600,
+     770
+    ],
+    [
+     1600,
+     838
+    ],
+    [
+     1600,
+     566
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1402,
+     866
+    ],
+    [
+     1260,
+     900
+    ],
+    [
+     1134,
+     800
+    ],
+    [
+     1600,
+     719
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "videos": [],
+   "cover": "content/projects/disney-molded-keyboard/images/disney-molded-keyboard-01.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 5,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
+   "slug": "disney-molded-mouse",
+   "title": "Disney · Mouse sem fio moldado",
+   "year": 2025,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "product": 5,
+    "computer-accessories": 5,
+    "design": 4,
+    "packaging": 3
+   },
+   "title_en": "Disney · Molded wireless mouse",
+   "text": "Mouse sem fio com orelhas, antenas e asas moldadas: Stitch, Angel, Pooh e Jack & Sally, com as embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "Wireless mice with molded ears, antennae and wings: Stitch, Angel, Pooh and Jack & Sally, with their packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+   "images": [
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-01.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-02.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-03.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-04.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-05.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-06.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-07.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-08.jpg",
+    "content/projects/disney-molded-mouse/images/disney-molded-mouse-09.jpg"
+   ],
+   "img_wh": [
+    [
+     1600,
+     1600
+    ],
+    [
+     1600,
+     1278
+    ],
+    [
+     1570,
+     1600
+    ],
+    [
+     1554,
+     1600
+    ],
+    [
+     1016,
+     1600
+    ],
+    [
+     930,
+     1600
+    ],
+    [
+     1080,
+     1600
+    ],
+    [
+     900,
+     1600
+    ],
+    [
+     1080,
+     1600
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "videos": [],
+   "cover": "content/projects/disney-molded-mouse/images/disney-molded-mouse-01.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 3,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
    "slug": "easter-jam",
    "title": "Orange · Easter Jam 2025",
    "year": 2025,
@@ -197,6 +823,15 @@
    "text_en": "Project manager. A real, handmade rotating diorama shot in a studio in Atlanta, which we then recreated entirely in 3D, together with an amazing Brazilian 3D artist and animator.",
    "images": [
     "content/projects/easter-jam/images/slide-069.jpg"
+   ],
+   "img_wh": [
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null
    ],
    "videos": [
     {
@@ -235,6 +870,8 @@
    "text": "Clipe com a minha banda, Trippy Tones.",
    "text_en": "A music video with my band, Trippy Tones.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "youtube",
@@ -255,60 +892,313 @@
    "links": []
   },
   {
-   "slug": "disney-audio",
-   "title": "Disney · Áudio",
+   "slug": "disney-maze-grips",
+   "title": "Disney · Maze Grips",
    "year": 2024,
    "placeholder": false,
    "tags": {
-    "audio": 5,
-    "product": 4,
     "disney": 5,
+    "product": 5,
+    "phone-accessories": 5,
+    "packaging": 4,
     "design": 4
    },
-   "title_en": "Disney · Audio",
-   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
-   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "title_en": "Disney · Maze Grips",
+   "text": "Grips de celular com labirinto de bolinha no formato do Stitch, do Mickey, da Minnie e do Jack Skellington, com as embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "Phone grips with a ball maze shaped like Stitch, Mickey, Minnie and Jack Skellington, with their packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
    "images": [
-    "content/projects/disney-audio/images/slide-128.png"
+    "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-01.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-02.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-03.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-04.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-05.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-01.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-02.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-03.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-04.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-05.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-06.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-07.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-08.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-09.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-10.jpg",
+    "content/projects/disney-maze-grips/images/disney-maze-grips-jack.gif"
+   ],
+   "img_wh": [
+    [
+     1590,
+     1202
+    ],
+    [
+     1492,
+     1216
+    ],
+    [
+     1600,
+     1460
+    ],
+    [
+     1376,
+     1574
+    ],
+    [
+     1360,
+     2584
+    ],
+    [
+     974,
+     1038
+    ],
+    [
+     1600,
+     1424
+    ],
+    [
+     1592,
+     1600
+    ],
+    [
+     1600,
+     1572
+    ],
+    [
+     1482,
+     694
+    ],
+    [
+     978,
+     940
+    ],
+    [
+     1428,
+     680
+    ],
+    [
+     824,
+     1600
+    ],
+    [
+     828,
+     1600
+    ],
+    [
+     828,
+     1600
+    ],
+    [
+     532,
+     524
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
-   "cover": "",
+   "cover": "content/projects/disney-maze-grips/images/disney-maze-grips-stitch-01.jpg",
    "mko_show": false,
    "view": "",
    "rows": [],
-   "hearts": 2,
+   "hearts": 3,
    "award": "",
    "award_en": "",
-   "look": "product",
+   "look": "",
    "links": []
   },
   {
-   "slug": "disney-computer",
-   "title": "Disney · Mesa e computador",
+   "slug": "disney-molded-speakers",
+   "title": "Disney · Caixas de som",
    "year": 2024,
    "placeholder": false,
    "tags": {
-    "computer-accessories": 5,
-    "product": 4,
     "disney": 5,
-    "design": 4
+    "product": 5,
+    "audio": 5,
+    "design": 4,
+    "packaging": 4
    },
-   "title_en": "Disney · Desk & computer",
-   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
-   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
+   "title_en": "Disney · Speakers",
+   "text": "Caixas de som Bluetooth. A principal é a Floaty Speaker do Stitch, uma cabeça moldada que boia na água: fotos do produto final, embalagem e renders 3D. Também as shower speakers do Mickey, da Minnie, do Jack e do Stitch, e as Roar Speakers, cilíndricas, em que criei algumas das estampas e embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "Bluetooth speakers. The main one is the Stitch Floaty Speaker, a molded head that floats in water: final product photos, packaging and 3D renders. Also the Mickey, Minnie, Jack and Stitch shower speakers, and the cylindrical Roar Speakers, for which I created some of the prints and packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
    "images": [
-    "content/projects/disney-computer/images/slide-147.png",
-    "content/projects/disney-computer/images/slide-134.png"
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-01.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-02.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-01.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-02.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-03.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-04.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-07.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-08.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-05.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-06.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-07.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-floaty-08.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-03.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-04.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-05.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-06.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-09.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-10.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-01.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-02.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-03.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-04.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-05.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-06.jpg",
+    "content/projects/disney-molded-speakers/images/disney-molded-speakers-roar-07.jpg"
+   ],
+   "img_wh": [
+    [
+     1600,
+     1600
+    ],
+    [
+     1600,
+     1308
+    ],
+    [
+     1600,
+     1600
+    ],
+    [
+     1600,
+     1212
+    ],
+    [
+     1462,
+     1600
+    ],
+    [
+     1600,
+     1176
+    ],
+    [
+     1600,
+     1352
+    ],
+    [
+     1600,
+     1194
+    ],
+    [
+     1294,
+     1476
+    ],
+    [
+     986,
+     826
+    ],
+    [
+     1011,
+     956
+    ],
+    [
+     840,
+     586
+    ],
+    [
+     1316,
+     1222
+    ],
+    [
+     840,
+     1452
+    ],
+    [
+     820,
+     1414
+    ],
+    [
+     1018,
+     1600
+    ],
+    [
+     1348,
+     1600
+    ],
+    [
+     1284,
+     1600
+    ],
+    [
+     978,
+     1718
+    ],
+    [
+     1242,
+     2196
+    ],
+    [
+     520,
+     1136
+    ],
+    [
+     1242,
+     2196
+    ],
+    [
+     1242,
+     2196
+    ],
+    [
+     974,
+     2028
+    ],
+    [
+     1242,
+     2196
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
-   "cover": "",
+   "cover": "content/projects/disney-molded-speakers/images/disney-molded-speakers-01.jpg",
    "mko_show": false,
    "view": "",
    "rows": [],
-   "hearts": 2,
+   "hearts": 3,
    "award": "",
    "award_en": "",
-   "look": "product",
+   "look": "",
    "links": []
   },
   {
@@ -333,6 +1223,45 @@
     "content/projects/disney-packaging/images/slide-132.png",
     "content/projects/disney-packaging/images/slide-136.png",
     "content/projects/disney-packaging/images/slide-140.png"
+   ],
+   "img_wh": [
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1496,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
    "cover": "",
@@ -377,38 +1306,89 @@
     "content/projects/disney-phone/images/slide-135.png",
     "content/projects/disney-phone/images/slide-139.png"
    ],
-   "videos": [],
-   "cover": "",
-   "mko_show": false,
-   "view": "",
-   "rows": [],
-   "hearts": 3,
-   "award": "",
-   "award_en": "",
-   "look": "product",
-   "links": []
-  },
-  {
-   "slug": "disney-power",
-   "title": "Disney · Energia: hubs USB",
-   "year": 2024,
-   "placeholder": false,
-   "tags": {
-    "power": 5,
-    "product": 4,
-    "disney": 5,
-    "design": 4
-   },
-   "title_en": "Disney · Power: USB hubs",
-   "text": "Designer sênior de produtos e embalagens para licenciados ©Disney na Quest Basics NYC, desde 2022.",
-   "text_en": "Senior product and packaging designer for ©Disney licensed products at Quest Basics NYC, since 2022.",
-   "images": [
-    "content/projects/disney-power/images/slide-108.png",
-    "content/projects/disney-power/images/slide-114.png",
-    "content/projects/disney-power/images/slide-118.png",
-    "content/projects/disney-power/images/slide-119.png",
-    "content/projects/disney-power/images/slide-116.png",
-    "content/projects/disney-power/images/slide-109.png"
+   "img_wh": [
+    [
+     1800,
+     1800
+    ],
+    [
+     759,
+     800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     600,
+     589
+    ],
+    [
+     702,
+     696
+    ],
+    [
+     584,
+     503
+    ],
+    [
+     696,
+     611
+    ],
+    [
+     825,
+     784
+    ],
+    [
+     1000,
+     1000
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1800,
+     1800
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
    "cover": "",
@@ -440,6 +1420,8 @@
    "text": "Vídeos de marketing para produtos licenciados ©Disney na Quest Basics NYC: ventiladores de mesa, tripé e de pescoço do Stitch, do Pooh e d'O Estranho Mundo de Jack. Motion, edição e imagens com apoio de IA.",
    "text_en": "Marketing videos for ©Disney licensed products at Quest Basics NYC: Stitch, Pooh and Nightmare Before Christmas desk, tripod and neck fans. Motion, editing and AI-assisted imagery.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -536,6 +1518,15 @@
    "images": [
     "content/projects/heidi-klum-roblox/images/slide-070.jpg"
    ],
+   "img_wh": [
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null
+   ],
    "videos": [
     {
      "platform": "file",
@@ -587,6 +1578,20 @@
     "content/projects/i-see-stars/images/cena-final.gif",
     "content/projects/i-see-stars/images/slide-068.jpg"
    ],
+   "img_wh": [
+    [
+     1920,
+     1182
+    ],
+    [
+     1800,
+     748
+    ]
+   ],
+   "img_vid": [
+    null,
+    null
+   ],
    "videos": [
     {
      "platform": "file",
@@ -618,6 +1623,141 @@
    "links": []
   },
   {
+   "slug": "disney-100",
+   "title": "Disney100 · Coleção 100 anos",
+   "year": 2023,
+   "placeholder": false,
+   "tags": {
+    "disney": 5,
+    "product": 5,
+    "phone-accessories": 5,
+    "packaging": 4,
+    "design": 4,
+    "power": 3
+   },
+   "title_en": "Disney100 · 100 Years Collection",
+   "text": "Coleção dos 100 anos da Disney: SpinPops holográficos com acabamento especial (a série Heritage Sketch, com 12 personagens, todos com samples aprovados), power banks com arte Heritage (Steamboat Willie, Pato Donald e Pateta), caixas de som do Mickey e da Minnie e suporte de celular, com as embalagens.\n\nDesign de produto e embalagem para produtos licenciados ©Disney na Quest Basics NYC (2022–2026).",
+   "text_en": "Disney's 100th anniversary collection: holographic SpinPops with a special finish (the Heritage Sketch series, 12 characters, all with approved samples), power banks with Heritage art (Steamboat Willie, Donald Duck and Goofy), Mickey and Minnie speakers and a phone stand, with their packaging.\n\nProduct & packaging design for ©Disney licensed products at Quest Basics NYC (2022–2026).",
+   "images": [
+    "content/projects/disney-100/images/disney-100-01.jpg",
+    "content/projects/disney-100/images/disney-100-heritage-art.jpg",
+    "content/projects/disney-100/images/disney-100-heritage-samples.jpg",
+    "content/projects/disney-100/images/disney-100-02.jpg",
+    "content/projects/disney-100/images/disney-100-03.jpg",
+    "content/projects/disney-100/images/disney-100-04.jpg",
+    "content/projects/disney-100/images/disney-100-05.jpg",
+    "content/projects/disney-100/images/disney-100-06.jpg",
+    "content/projects/disney-100/images/disney-100-07.jpg",
+    "content/projects/disney-100/images/disney-100-08.jpg",
+    "content/projects/disney-100/images/disney-100-09.jpg",
+    "content/projects/disney-100/images/disney-100-10.jpg",
+    "content/projects/disney-100/images/disney-100-11.jpg",
+    "content/projects/disney-100/images/disney-100-13.jpg",
+    "content/projects/disney-100/images/disney-100-14.jpg",
+    "content/projects/disney-100/images/disney-100-15.jpg",
+    "content/projects/disney-100/images/disney-100-16.jpg"
+   ],
+   "img_wh": [
+    [
+     1554,
+     1592
+    ],
+    [
+     2060,
+     1548
+    ],
+    [
+     2060,
+     1548
+    ],
+    [
+     848,
+     1600
+    ],
+    [
+     852,
+     1600
+    ],
+    [
+     1278,
+     858
+    ],
+    [
+     754,
+     1542
+    ],
+    [
+     1288,
+     1282
+    ],
+    [
+     920,
+     1600
+    ],
+    [
+     802,
+     1600
+    ],
+    [
+     1600,
+     810
+    ],
+    [
+     816,
+     1600
+    ],
+    [
+     806,
+     1600
+    ],
+    [
+     1422,
+     1392
+    ],
+    [
+     656,
+     1552
+    ],
+    [
+     898,
+     1458
+    ],
+    [
+     876,
+     1320
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "videos": [],
+   "cover": "content/projects/disney-100/images/disney-100-01.jpg",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "",
+   "award_en": "",
+   "look": "",
+   "links": []
+  },
+  {
    "slug": "my-disney-influences",
    "title": "My Disney Influences · vídeo currículo",
    "year": 2022,
@@ -632,6 +1772,8 @@
    "text": "Usando as ferramentas disponíveis para contar uma história: um vídeo currículo, por que não?",
    "text_en": "Using the tools at hand to tell a story: a video résumé, why not?",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "youtube",
@@ -674,6 +1816,45 @@
     "content/projects/rio-carnaval/images/slide-065.png",
     "content/projects/rio-carnaval/images/slide-066.png",
     "content/projects/rio-carnaval/images/slide-067.png"
+   ],
+   "img_wh": [
+    [
+     1800,
+     1016
+    ],
+    [
+     1800,
+     1016
+    ],
+    [
+     1800,
+     1016
+    ],
+    [
+     1800,
+     1006
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     364
+    ],
+    [
+     1800,
+     1003
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [
     {
@@ -741,6 +1922,8 @@
    "text": "Documentário em longa-metragem, exibido no Festival do Rio 2022 e disponível no Globoplay. Fiz o motion design.\n\nO desafio: gráficos e informações precisos em cada quadro, tratando os dados com muito cuidado (o tema é político e sensível) sem perder a identidade visual. A parte boa: ver o próprio nome grandão na tela do cinema :)",
    "text_en": "Feature documentary, shown at the Rio Film Festival 2022 and streaming on Globoplay. I did the motion design.\n\nThe challenge: precise graphs and data in every single frame, handled with extreme care given the sensitive political subject, while keeping the visual identity. The best part: seeing my name on the big screen :)",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -796,6 +1979,8 @@
    "text": "O diretor do BBB pediu essa dança para o telão de LED de uma festa, e não achamos material pronto. A solução foi criar do zero: estudei a dança e, com uma ajudinha da maquiagem e do figurino do BBB, dirigi minha própria filmagem dançando. Depois foram keying, fundos e composição, tudo em uns 3 dias.",
    "text_en": "BBB's director asked for this dance on the party's LED screen, and there was no proper footage online. So we made it from scratch: I studied the dance and, with a little help from BBB's makeup and costume team, directed my own shoot while dancing. Then keying, backgrounds and compositing, all in about 3 days.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -845,6 +2030,51 @@
    "links": []
   },
   {
+   "slug": "bbb21-id-reel",
+   "title": "BBB21 · iD Reel",
+   "year": 2021,
+   "placeholder": false,
+   "tags": {
+    "bbb": 5,
+    "tv": 5,
+    "design": 4,
+    "motion": 4,
+    "art-direction": 4,
+    "visual-identity": 4
+   },
+   "title_en": "BBB21 · iD Reel",
+   "text": "O reel da identidade visual do BBB21, finalista no New York Festivals TV & Film Awards 2021, na categoria Best Production Design/Art Direction (Craft: Program). Inscrição do Globo Design Center para a TV Globo; estou na ficha como designer.\n\nA identidade do BBB21 continua a do BBB20 (a temporada do recorde no Guinness), que eu também criei: parecidas, mas são duas identidades diferentes.",
+   "text_en": "The BBB21 visual identity reel, a finalist at the 2021 New York Festivals TV & Film Awards in Best Production Design/Art Direction (Craft: Program). Entered by Globo Design Center for TV Globo; I'm credited as designer.\n\nThe BBB21 identity continues the BBB20 one (the Guinness World Record season), which I also created: similar, but two different identities.",
+   "images": [],
+   "img_wh": [],
+   "img_vid": [],
+   "videos": [
+    {
+     "platform": "file",
+     "src": "content/projects/bbb21-id-reel/videos/id-reel.mp4",
+     "poster": "content/projects/bbb21-id-reel/videos/id-reel.jpg",
+     "title": "iD Reel - BBB21",
+     "w": 1280,
+     "h": 720,
+     "hls": "https://vz-92de6ac4-e62.b-cdn.net/bf0409e5-f088-4dc9-894f-bd016430cf66/playlist.m3u8"
+    }
+   ],
+   "cover": "",
+   "mko_show": false,
+   "view": "",
+   "rows": [],
+   "hearts": 4,
+   "award": "Finalista · New York Festivals TV & Film Awards 2021",
+   "award_en": "Finalist · New York Festivals TV & Film Awards 2021",
+   "look": "",
+   "links": [
+    {
+     "text": "New York Festivals · iD Reel - BBB21",
+     "url": "https://tvfilm.newyorkfestivals.com/Winners/WinnerDetailsNew/dc0bf64f-b6d9-450d-9e0c-16ab97be74a0"
+    }
+   ]
+  },
+  {
    "slug": "loreal",
    "title": "L'Oréal · La Roche-Posay",
    "year": 2021,
@@ -860,6 +2090,8 @@
    "text": "Motion design e locução para La Roche-Posay (L'Oréal).",
    "text_en": "Motion design and voice-over for La Roche-Posay (L'Oréal).",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -907,6 +2139,8 @@
    "text": "Locução, direção de arte e motion para o McDonald's.",
    "text_en": "Voice talent, art direction and motion for McDonald's.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -944,6 +2178,8 @@
    "text": "Direção de arte e motion para a VTEX.",
    "text_en": "Art direction and motion for VTEX.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -981,6 +2217,8 @@
    "text": "Direção de arte e motion para o teaser da VTEX na época do IPO. Os gráficos animados do filme contém dados sensíveis que não podem ser mostrados aqui.",
    "text_en": "Art direction and motion for VTEX's IPO teaser. All graphs have sensitive data that can't be displayed here.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -1017,6 +2255,8 @@
    "text": "Motion e VFX para campanha da XP Inc., com o making of da filmagem em chroma.",
    "text_en": "Motion and VFX for an XP Inc. campaign, plus the making of the chroma-key shoot.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -1063,7 +2303,7 @@
     "visual-identity": 5
    },
    "title_en": "BBB · Visual identity (BBB19–21)",
-   "text": "Criei o redesign completo da identidade visual do Big Brother Brasil, estreado no BBB20 com enorme sucesso, e fui responsável pelo guia e pelos assets do BBB21. Foi a temporada do recorde no Guinness: mais de 1,5 bilhão de votos.\n\nAntes disso, no BBB19, a transição do visual \"hubs de tecnologia\" para uma identidade Pop Bold, e a identidade do casting. Também: conceitos de produtos da marca.",
+   "text": "Criei o redesign completo da identidade visual do Big Brother Brasil, estreado no BBB20 com enorme sucesso, e fui responsável pelo guia e pelos assets do BBB20 e 21. Foi a temporada do recorde no Guinness: mais de 1,5 bilhão de votos.\n\nAntes disso, no BBB19, a transição do visual \"hubs de tecnologia\" para uma identidade Pop Bold, e a identidade do casting. Também: conceitos de produtos da marca.",
    "text_en": "I created the full redesign of Big Brother Brasil's visual identity, premiered on BBB20 to huge success, and was responsible for the guidelines and assets for BBB21. That season set a Guinness World Record: 1.5+ billion votes.\n\nBefore that, on BBB19, the shift from the \"technology hubs\" look to a Pop Bold identity, plus the casting identity. Also: product design concepts for the brand.",
    "images": [
     "content/projects/bbb20-identidade/images/slide-035.gif",
@@ -1072,10 +2312,58 @@
     "content/projects/bbb20-identidade/images/slide-102.jpg",
     "content/projects/bbb20-identidade/images/slide-094.jpg",
     "content/projects/bbb20-identidade/images/slide-097.jpg",
-    "content/projects/bbb20-identidade/images/slide-098.jpg",
     "content/projects/bbb20-identidade/images/slide-017.png",
     "content/projects/bbb20-identidade/images/slide-019.jpg",
     "content/projects/bbb20-identidade/images/slide-018.jpg"
+   ],
+   "img_wh": [
+    [
+     1920,
+     1080
+    ],
+    [
+     1920,
+     1080
+    ],
+    [
+     1920,
+     1080
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1012,
+     1800
+    ],
+    [
+     1350,
+     1800
+    ],
+    [
+     1352,
+     1800
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [
     {
@@ -1128,6 +2416,60 @@
     "content/projects/bbb20-nao-toque/images/slide-043.jpg",
     "content/projects/bbb20-nao-toque/images/slide-045.jpg"
    ],
+   "img_wh": [
+    [
+     1800,
+     1161
+    ],
+    [
+     1256,
+     706
+    ],
+    [
+     1800,
+     858
+    ],
+    [
+     1800,
+     1023
+    ],
+    [
+     1012,
+     1800
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1800
+    ],
+    [
+     1012,
+     1800
+    ],
+    [
+     1012,
+     1800
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [
     {
      "platform": "file",
@@ -1163,6 +2505,8 @@
    "text": "Motion design para a Cultura Inglesa.",
    "text_en": "Motion design for Cultura Inglesa.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -1185,61 +2529,6 @@
    "links": []
   },
   {
-   "slug": "bbb-estudio-virtual",
-   "title": "BBB · Estúdio virtual",
-   "year": 2019,
-   "placeholder": false,
-   "tags": {
-    "tv": 4,
-    "motion": 4,
-    "stages": 3,
-    "scenography": 3,
-    "bbb": 3
-   },
-   "title_en": "BBB · Virtual studio",
-   "text": "Cenografia digital e efeitos para o estúdio virtual do Big Brother Brasil.",
-   "text_en": "Digital scenography and effects for Big Brother Brasil's virtual studio.",
-   "images": [],
-   "videos": [
-    {
-     "platform": "file",
-     "src": "content/projects/bbb-estudio-virtual/videos/dancinha.mp4",
-     "poster": "content/projects/bbb-estudio-virtual/videos/dancinha.jpg",
-     "title": "Estúdio virtual · dancinha",
-     "w": 1280,
-     "h": 720,
-     "hls": "https://vz-92de6ac4-e62.b-cdn.net/4a7a8417-32bf-4746-80ea-a8ca20c466c3/playlist.m3u8"
-    },
-    {
-     "platform": "file",
-     "src": "content/projects/bbb-estudio-virtual/videos/cubo.mp4",
-     "poster": "content/projects/bbb-estudio-virtual/videos/cubo.jpg",
-     "title": "Estúdio virtual · cubo",
-     "w": 1280,
-     "h": 720,
-     "hls": "https://vz-92de6ac4-e62.b-cdn.net/8be3f1e5-26dc-46b7-bc32-d6cf1e5f92a0/playlist.m3u8"
-    },
-    {
-     "platform": "file",
-     "src": "content/projects/bbb-estudio-virtual/videos/dia-errado.mp4",
-     "poster": "content/projects/bbb-estudio-virtual/videos/dia-errado.jpg",
-     "title": "Efeito · dia errado",
-     "w": 1280,
-     "h": 720,
-     "hls": "https://vz-92de6ac4-e62.b-cdn.net/746cc05b-72d8-43b7-aeec-05d9995996e7/playlist.m3u8"
-    }
-   ],
-   "cover": "",
-   "mko_show": false,
-   "view": "",
-   "rows": [],
-   "hearts": 2,
-   "award": "",
-   "award_en": "",
-   "look": "",
-   "links": []
-  },
-  {
    "slug": "Motion-Design-Financial-Times-Series",
    "title": "Financial Times · The Future of Capital",
    "year": 2018,
@@ -1256,6 +2545,15 @@
    "text_en": "Art direction and motion design for The Future of Capital, a video series by the Financial Times (London). Freelance, 2017–2018.\n\nThe challenge: turning dense, technical content into something fresh and easy to watch, keeping every graph accurate without losing the looks.",
    "images": [
     "content/projects/Motion-Design-Financial-Times-Series/images/FT-gif.gif"
+   ],
+   "img_wh": [
+    [
+     640,
+     360
+    ]
+   ],
+   "img_vid": [
+    null
    ],
    "videos": [
     {
@@ -1338,6 +2636,8 @@
    "text": "VTs do Big Brother Brasil 2017 e 2018: motion design, efeitos visuais e storytelling na tela durante toda a temporada. Fiz parte do BBB de 2016 a 2021 (e em 2011), de designer a líder de equipe.",
    "text_en": "Big Brother Brasil 2017 and 2018 VTs: motion design, visual effects and on-screen storytelling for the whole season. I was part of BBB from 2016 to 2021 (and in 2011), from designer to team leader.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -1468,6 +2768,45 @@
     "content/projects/bbb-social-media/images/slide-052.jpg",
     "content/projects/bbb-social-media/images/slide-053.gif"
    ],
+   "img_wh": [
+    [
+     1800,
+     1012
+    ],
+    [
+     1348,
+     1800
+    ],
+    [
+     1800,
+     1351
+    ],
+    [
+     1800,
+     1350
+    ],
+    [
+     1790,
+     1800
+    ],
+    [
+     1381,
+     1800
+    ],
+    [
+     1840,
+     308
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -1501,6 +2840,30 @@
     "content/projects/bbb-teloes/images/slide-033.jpg",
     "content/projects/bbb-teloes/images/slide-034.jpg"
    ],
+   "img_wh": [
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     1350
+    ],
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -1531,6 +2894,20 @@
    "images": [
     "content/projects/mocap-bbb/images/slide-091.jpg",
     "content/projects/mocap-bbb/images/slide-090.jpg"
+   ],
+   "img_wh": [
+    [
+     1012,
+     1800
+    ],
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null,
+    null
    ],
    "videos": [
     {
@@ -1585,6 +2962,40 @@
     "content/projects/the-voice/images/slide-015.gif",
     "content/projects/the-voice/images/slide-016.jpg"
    ],
+   "img_wh": [
+    [
+     924,
+     519
+    ],
+    [
+     600,
+     338
+    ],
+    [
+     1000,
+     612
+    ],
+    [
+     1350,
+     1800
+    ],
+    [
+     600,
+     338
+    ],
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [
     {
      "platform": "youtube",
@@ -1622,6 +3033,20 @@
    "images": [
     "content/projects/Motion-Design/images/563872_368458369894759_2009682720_n.jpg",
     "content/projects/Motion-Design/images/chamada_2o_lote.jpg"
+   ],
+   "img_wh": [
+    [
+     403,
+     403
+    ],
+    [
+     670,
+     374
+    ]
+   ],
+   "img_vid": [
+    null,
+    null
    ],
    "videos": [
     {
@@ -1687,13 +3112,11 @@
    "text_en": "BBB16: set design. Graphics for the house's spaces, atmosphere and physical environment: games, parties and branded events. For example, the Mythical Elf Forest party, with huge printed panels made in Photoshop to dress the walls and furniture.\n\nBBB17: the shift from printed to LED-panel scenography, including a 3D preview of all 7 screen combinations for a FIAT event.",
    "images": [
     "content/projects/bbb-2016-cenografia/images/slide-020.png",
-    "content/projects/bbb-2016-cenografia/images/slide-083.png",
     "content/projects/bbb-2016-cenografia/images/slide-022.jpg",
     "content/projects/bbb-2016-cenografia/images/slide-021.png",
     "content/projects/bbb-2016-cenografia/images/slide-023.png",
     "content/projects/bbb-2016-cenografia/images/slide-086.jpg",
-    "content/projects/bbb-2016-cenografia/images/slide-087.jpg",
-    "content/projects/bbb-2016-cenografia/images/slide-082.jpg",
+    "content/projects/bbb-2016-cenografia/images/bbb16-festa-09.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-01.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-02.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-03.jpg",
@@ -1702,11 +3125,104 @@
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-06.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-07.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-08.jpg",
-    "content/projects/bbb-2016-cenografia/images/bbb16-festa-09.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-10.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-11.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-12.jpg",
     "content/projects/bbb-2016-cenografia/images/bbb16-festa-13.jpg"
+   ],
+   "img_wh": [
+    [
+     1800,
+     938
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1800,
+     275
+    ],
+    [
+     1800,
+     295
+    ],
+    [
+     1800,
+     1012
+    ],
+    [
+     1600,
+     1200
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1066
+    ],
+    [
+     1600,
+     1200
+    ],
+    [
+     1600,
+     1200
+    ],
+    [
+     1600,
+     1200
+    ],
+    [
+     1600,
+     1222
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
    "cover": "",
@@ -1738,6 +3254,25 @@
     "content/projects/EXPO-Milano-2015/images/slide-056.png",
     "content/projects/EXPO-Milano-2015/images/slide-055.png",
     "content/projects/EXPO-Milano-2015/images/slide-059.jpg"
+   ],
+   "img_wh": [
+    [
+     1800,
+     1117
+    ],
+    [
+     1800,
+     1117
+    ],
+    [
+     1800,
+     1012
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null
    ],
    "videos": [
     {
@@ -1850,6 +3385,8 @@
    "text": "Making of dos efeitos visuais da novela Malhação 2014/15, na Rede Globo.",
    "text_en": "Making of the visual effects for the TV series Malhação 2014/15, at Rede Globo.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -1885,6 +3422,8 @@
    "text": "Filme publicitário do jornal O Globo para o Rock in Rio 2015, produzido pela Kombat Films.",
    "text_en": "Commercial for O Globo newspaper for Rock in Rio 2015, produced by Kombat Films.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -1932,6 +3471,70 @@
     "content/projects/Bettersweet/images/IMG_4841.JPG",
     "content/projects/Bettersweet/images/t-shirts.jpg"
    ],
+   "img_wh": [
+    [
+     1181,
+     1181
+    ],
+    [
+     1634,
+     520
+    ],
+    [
+     1634,
+     520
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     3264,
+     2448
+    ],
+    [
+     2448,
+     2670
+    ],
+    [
+     2448,
+     3264
+    ],
+    [
+     2300,
+     2415
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [
     {
      "platform": "youtube",
@@ -1967,6 +3570,8 @@
    "text": "Trabalhos de 2012 ao fim de 2014: Malhação 2012/13 (passagens, compositing, backprojection), Prêmio CGP, vinhetas GNT e PUC-PR pela Koi Factory, stop-motion para a Prefeitura de Salvador pela Kombat Films e a vinheta do INSERT.",
    "text_en": "Work from 2012 to late 2014: Malhação 2012/13 (transitions, compositing, back projection), the CGP Awards, GNT and PUC-PR spots with Koi Factory, a stop-motion film for Salvador City Hall with Kombat Films, and the INSERT conference ident.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2001,6 +3606,8 @@
    "text": "Vinhetas dos programas Santa Ajuda, Decora e Socorro, Meu Filho Não Come, do canal GNT, pela Koi Factory.",
    "text_en": "Show openers for Santa Ajuda, Decora and Socorro, Meu Filho Não Come on the GNT channel, made at Koi Factory.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2035,6 +3642,8 @@
    "text": "Efeitos visuais e motion design para a novela Malhação Sonhos (2014), na TV Globo. A temporada foi indicada ao Emmy Internacional. O casal \"Perina\" (Pedro & Karina) foi um grande sucesso nas redes. Pra mim, uma grande responsabilidade representar de forma lúdica a primeira vez deles. Todos os desenhos foram feitos e animados à mão.",
    "text_en": "Visual effects and motion design for the TV series Malhação Sonhos (2014), at TV Globo. The season was nominated for an International Emmy. The couple\"Perina\"(Pedro & Karina) was a big social media hit. MY rola was to help portrait their first time in a poetic playful way. Every drawing and animation was made by hand.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "file",
@@ -2072,6 +3681,8 @@
    "text": "Uma pequena animação em loop sobre Brasil, Argentina e o amor pela música e pela dança. 1º lugar no concurso INSERT / PLENTY.",
    "text_en": "A small looping animation about Brazil, Argentina and a love for music and dance. First place in the INSERT / PLENTY contest.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2105,6 +3716,8 @@
    "text": "Passagens de tempo da 20ª temporada da novela Malhação (2012/13), com fotos lindas do Rio cedidas por Eduardo Moscoso. Direção: Luiz Henrique Rios, Marcus Figueiredo e Tande Bressane. Produção de efeitos visuais: Danielle Ferrari. Motion: Rosana Riedel.",
    "text_en": "Time-lapse transitions for the 20th season of the soap opera Malhação (2012/13), with beautiful photos of Rio by Eduardo Moscoso. Directed by Luiz Henrique Rios, Marcus Figueiredo and Tande Bressane. VFX producer: Danielle Ferrari. Motion: Rosana Riedel.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "youtube",
@@ -2138,6 +3751,8 @@
    "text": "Artes para o Prêmio CGP (Central Globo de Produção): vinheta do prêmio, cartelas animadas para apresentar cada categoria e outras peças.\n\nDireção: Luiz Gleiser · Produção de efeitos visuais: Danielle Ferrari · Videografismo: Danielle Ferrari e Rosana Riedel",
    "text_en": "Artwork for the CGP Awards (Central Globo de Produção): the awards ident, animated cards introducing each category, and more.\n\nDirector: Luiz Gleiser · VFX producer: Danielle Ferrari · Motion graphics: Danielle Ferrari and Rosana Riedel",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2174,6 +3789,8 @@
    "text": "Uma amostra dos trabalhos de novembro de 2010 a abril de 2011 na Rede Globo: BBB, Caldeirão do Huck (Lata Velha e Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão e Show da Virada.",
    "text_en": "A sample of my work at Rede Globo from November 2010 to April 2011: BBB, Caldeirão do Huck (Lata Velha and Soletrando), Fantástico (Cupido), Xuxa Internacional, Faustão and Show da Virada.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2231,8 +3848,117 @@
     "content/projects/Cantao/images/postal_jeans_frente.jpg",
     "content/projects/Cantao/images/banner_cantao_f-brilho_baixa.jpg"
    ],
+   "img_wh": [
+    [
+     1800,
+     1201
+    ],
+    [
+     1197,
+     1800
+    ],
+    [
+     1278,
+     1800
+    ],
+    [
+     1635,
+     1800
+    ],
+    [
+     1757,
+     1800
+    ],
+    [
+     1800,
+     1179
+    ],
+    [
+     1800,
+     1198
+    ],
+    [
+     1297,
+     1800
+    ],
+    [
+     1800,
+     1209
+    ],
+    [
+     1736,
+     1800
+    ],
+    [
+     670,
+     439
+    ],
+    [
+     426,
+     591
+    ],
+    [
+     577,
+     591
+    ],
+    [
+     537,
+     591
+    ],
+    [
+     670,
+     583
+    ],
+    [
+     670,
+     450
+    ],
+    [
+     484,
+     591
+    ],
+    [
+     360,
+     591
+    ],
+    [
+     670,
+     517
+    ],
+    [
+     670,
+     446
+    ],
+    [
+     394,
+     787
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
-   "cover": "",
+   "cover": "content/projects/Cantao/images/slide-004.png",
    "mko_show": false,
    "view": "",
    "rows": [],
@@ -2288,6 +4014,155 @@
     "content/projects/Ilustracoes/images/partitura-passaros-arte-02.jpg",
     "content/projects/Ilustracoes/images/menina-bolhas_sabao_copy.jpg"
    ],
+   "img_wh": [
+    [
+     905,
+     553
+    ],
+    [
+     599,
+     600
+    ],
+    [
+     601,
+     600
+    ],
+    [
+     800,
+     921
+    ],
+    [
+     595,
+     842
+    ],
+    [
+     595,
+     842
+    ],
+    [
+     670,
+     275
+    ],
+    [
+     595,
+     2653
+    ],
+    [
+     595,
+     842
+    ],
+    [
+     591,
+     591
+    ],
+    [
+     591,
+     591
+    ],
+    [
+     591,
+     591
+    ],
+    [
+     591,
+     591
+    ],
+    [
+     591,
+     591
+    ],
+    [
+     591,
+     827
+    ],
+    [
+     591,
+     826
+    ],
+    [
+     670,
+     491
+    ],
+    [
+     670,
+     487
+    ],
+    [
+     670,
+     473
+    ],
+    [
+     670,
+     473
+    ],
+    [
+     670,
+     473
+    ],
+    [
+     670,
+     446
+    ],
+    [
+     546,
+     787
+    ],
+    [
+     546,
+     787
+    ],
+    [
+     670,
+     476
+    ],
+    [
+     670,
+     476
+    ],
+    [
+     557,
+     787
+    ],
+    [
+     633,
+     787
+    ],
+    [
+     572,
+     787
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2314,6 +4189,8 @@
    "text": "Vídeo feito para a aula de Mídia Digital na UFRJ, com o Prof. Leonardo Ventapane. Agosto de 2010.",
    "text_en": "A video made for the Digital Media class at UFRJ, with Prof. Leonardo Ventapane. August 2010.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [
     {
      "platform": "vimeo",
@@ -2360,6 +4237,70 @@
     "content/projects/cd-pamela-fom/images/pam-fom_003_800.jpg",
     "content/projects/cd-pamela-fom/images/pamela_04_600.jpg",
     "content/projects/cd-pamela-fom/images/pamela_02_600.jpg"
+   ],
+   "img_wh": [
+    [
+     600,
+     620
+    ],
+    [
+     600,
+     600
+    ],
+    [
+     800,
+     450
+    ],
+    [
+     800,
+     693
+    ],
+    [
+     800,
+     450
+    ],
+    [
+     800,
+     551
+    ],
+    [
+     600,
+     823
+    ],
+    [
+     800,
+     510
+    ],
+    [
+     800,
+     701
+    ],
+    [
+     800,
+     684
+    ],
+    [
+     600,
+     559
+    ],
+    [
+     600,
+     589
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "videos": [],
    "cover": "",
@@ -2409,6 +4350,115 @@
     "content/projects/estampas/images/docinhos-aplicacao-frente.jpg",
     "content/projects/estampas/images/docinhos-aplicacao-costas.jpg"
    ],
+   "img_wh": [
+    [
+     670,
+     502
+    ],
+    [
+     426,
+     591
+    ],
+    [
+     537,
+     591
+    ],
+    [
+     577,
+     591
+    ],
+    [
+     527,
+     788
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     527,
+     788
+    ],
+    [
+     425,
+     585
+    ],
+    [
+     527,
+     788
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     591,
+     787
+    ],
+    [
+     670,
+     670
+    ],
+    [
+     569,
+     787
+    ],
+    [
+     645,
+     787
+    ],
+    [
+     645,
+     787
+    ],
+    [
+     670,
+     781
+    ],
+    [
+     670,
+     781
+    ],
+    [
+     527,
+     787
+    ],
+    [
+     527,
+     787
+    ],
+    [
+     527,
+     787
+    ],
+    [
+     527,
+     787
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2453,6 +4503,100 @@
     "content/projects/ilustracoes-vetoriais/images/transpetro03.jpg",
     "content/projects/ilustracoes-vetoriais/images/CD_canos-02.jpg"
    ],
+   "img_wh": [
+    [
+     670,
+     715
+    ],
+    [
+     670,
+     692
+    ],
+    [
+     394,
+     533
+    ],
+    [
+     670,
+     287
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     629,
+     866
+    ],
+    [
+     612,
+     866
+    ],
+    [
+     670,
+     451
+    ],
+    [
+     567,
+     866
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2478,6 +4622,8 @@
    "text": "Em breve: o timelapse do palco.",
    "text_en": "Coming soon: the stage timelapse.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2532,6 +4678,150 @@
     "content/projects/outros/images/tigrinho.jpg",
     "content/projects/outros/images/zebrinha.jpg"
    ],
+   "img_wh": [
+    [
+     670,
+     775
+    ],
+    [
+     670,
+     775
+    ],
+    [
+     601,
+     850
+    ],
+    [
+     670,
+     487
+    ],
+    [
+     670,
+     487
+    ],
+    [
+     567,
+     802
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     792
+    ],
+    [
+     312,
+     787
+    ],
+    [
+     670,
+     670
+    ],
+    [
+     524,
+     787
+    ],
+    [
+     292,
+     787
+    ],
+    [
+     474,
+     787
+    ],
+    [
+     670,
+     605
+    ],
+    [
+     670,
+     709
+    ],
+    [
+     670,
+     692
+    ],
+    [
+     394,
+     533
+    ],
+    [
+     670,
+     287
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ],
+    [
+     567,
+     567
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2559,6 +4849,8 @@
    "text": "Trabalho voluntário como princesa da Disney em escolas carentes.",
    "text_en": "Volunteer work as a Disney princess in underprivileged schools.",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2606,6 +4898,120 @@
     "content/projects/trabalhos-academicos-ufrj/images/boook_foto3.jpg",
     "content/projects/trabalhos-academicos-ufrj/images/boook_foto2aaaa.jpg"
    ],
+   "img_wh": [
+    [
+     394,
+     470
+    ],
+    [
+     394,
+     470
+    ],
+    [
+     394,
+     470
+    ],
+    [
+     394,
+     470
+    ],
+    [
+     670,
+     389
+    ],
+    [
+     670,
+     443
+    ],
+    [
+     670,
+     304
+    ],
+    [
+     670,
+     464
+    ],
+    [
+     670,
+     480
+    ],
+    [
+     670,
+     383
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     571
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     359
+    ],
+    [
+     630,
+     569
+    ],
+    [
+     630,
+     569
+    ],
+    [
+     630,
+     569
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     503
+    ],
+    [
+     670,
+     503
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2635,6 +5041,30 @@
     "content/projects/transpetro/images/vista03.jpg",
     "content/projects/transpetro/images/vista04.jpg"
    ],
+   "img_wh": [
+    [
+     630,
+     769
+    ],
+    [
+     630,
+     769
+    ],
+    [
+     670,
+     436
+    ],
+    [
+     670,
+     436
+    ]
+   ],
+   "img_vid": [
+    null,
+    null,
+    null,
+    null
+   ],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2660,32 +5090,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
-   "videos": [],
-   "cover": "",
-   "mko_show": false,
-   "view": "",
-   "rows": [],
-   "hearts": 0,
-   "award": "",
-   "award_en": "",
-   "look": "",
-   "links": []
-  },
-  {
-   "slug": "exemplo-disney",
-   "title": "Exemplo · disney",
-   "year": null,
-   "placeholder": true,
-   "tags": {
-    "disney": 5,
-    "acting": 4,
-    "performing-arts": 4,
-    "dance": 3
-   },
-   "title_en": "",
-   "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
-   "text_en": "",
-   "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2712,6 +5118,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2738,6 +5146,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2765,6 +5175,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2790,6 +5202,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2814,6 +5228,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2840,6 +5256,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2865,6 +5283,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2890,6 +5310,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2916,6 +5338,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
@@ -2941,6 +5365,8 @@
    "text": "Espaço reservado. Aqui entra um trabalho de verdade — apague este exemplo no painel quando subir os seus.",
    "text_en": "",
    "images": [],
+   "img_wh": [],
+   "img_vid": [],
    "videos": [],
    "cover": "",
    "mko_show": false,
